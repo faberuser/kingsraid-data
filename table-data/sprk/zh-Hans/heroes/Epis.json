@@ -25,14 +25,14 @@
   "skills": {
     "1": {
       "name": "精华吸吮",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "10",
       "description": "造成无视敌人防御力的871 + 871 * 等级缩放(技能等级) * 觉醒系数 + 500.2% × M.ATK魔法伤害，并恢复所造成伤害25%的生命值。",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "梦靥拥抱",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "8",
       "description": "移动至最远敌人身后，造成484 + 484 * 等级缩放(技能等级) * 觉醒系数 + 278% × M.ATK魔法伤害。在10秒内增加命中敌人30%所受魔法伤害。",
       "thumbnail": "heroes/Epis/skills/2.png"
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "魔力消耗量减少1。",
+          "effect": "魔法防御穿透力变更为500。",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "每10秒触发一次[灵魂丰穰]。",
+          "effect": "每10秒触发一次[灵魂丰穰]，冷却时间减少效果变更为20%。",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
-          "effect": "当堆叠数高于5时，魔力持续处于100%且冷却时间每秒降低额外1秒。",
+          "effect": "当堆叠数高于5时，魔力持续处于100%，对不是英雄的敌人造成的伤害提高至35%，且冷却时间每秒降低额外1秒。",
           "thumbnail": "heroes/Epis/perks/s4d.png"
         }
       }
@@ -155,7 +155,7 @@
   "uts": {
     "1": {
       "name": "绿色妖精",
-      "description": "[吸收打击]伤害增加{0}%。击杀敌人时增加20%攻击力，持续10秒。攻击力增加效果最多叠加3次。",
+      "description": "[吸收打击]伤害增加{0}%。击杀敌人时暴击伤害量增加40%，持续10秒。暴击伤害量增加效果最多叠加3次。",
       "value": {
         "0": {
           "0": "20",

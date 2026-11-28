@@ -25,14 +25,14 @@
   "skills": {
     "1": {
       "name": "Lebensraub",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "10",
       "description": "Verursacht 871 + 871 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 500.2% von M.ATK Magieschaden, der die gegnerische VTD ignoriert, und heilt LP in Höhe von 25% des verursachten Schadens.",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "Alptraum",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "8",
       "description": "Bewegt sich hinter den entferntesten Gegner und verursacht 484 + 484 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 278% von M.ATK Magieschaden. Getroffene Gegner erleiden für 10 Sek. 30% mehr Magieschaden.",
       "thumbnail": "heroes/Epis/skills/2.png"
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "Verringert die Manakosten um 1.",
+          "effect": "Die Mag. VERT-Durchdr. wird auf 500 geändert.",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Löst alle 10 Sek. [Seelenernte] aus.",
+          "effect": "Löst alle 10 Sek. [Seelenernte] aus, und die Verringerung der Abklingzeiten wird auf 20 % geändert.",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
-          "effect": "Solange der Stapel höher als 5 ist, ist Mana immer auf 100 %. Cooldowns werden pro Sek. um je eine Sek. reduziert.",
+          "effect": "Solange der Stapel höher als 5 ist, ist Mana immer auf 100 % und der Schaden gegen Feinde, die keine Helden sind, steigt auf 35 %. Cooldowns werden pro Sek. um je eine Sek. reduziert.",
           "thumbnail": "heroes/Epis/perks/s4d.png"
         }
       }
@@ -155,7 +155,7 @@
   "uts": {
     "1": {
       "name": "Grüne Fee",
-      "description": "[Absorbierender Schlag] Erhöht den Schaden um {0}%. Beim Töten eines Gegners steigt der ANG für 10 Sek. um 20%. Der ANG-Bonus ist bis zu 3-mal stapelbar.",
+      "description": "[Absorbierender Schlag] Erhöht den Schaden um {0}%. Beim Töten eines Gegners steigt der Krit. Schaden für 10 Sek. um 40%. Der Krit.-Schaden-Bonus ist bis zu 3-mal stapelbar.",
       "value": {
         "0": {
           "0": "20",

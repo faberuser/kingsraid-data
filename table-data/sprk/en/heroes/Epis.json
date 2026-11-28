@@ -25,14 +25,14 @@
   "skills": {
     "1": {
       "name": "Absorbing Blow",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "10",
       "description": "Deals [ffc800]871 + 871 * Level Scaling(Skill Level) * Awakening Coefficient + 500.2% of M.ATK[-] M.DMG that ignores enemy DEF, and heals [64ff64]25[-] % of DMG as HP.",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "Nightmare",
-      "cost": "1",
+      "cost": "2",
       "cooldown": "8",
       "description": "Moves behind the furthest enemy and deals [ffc800]484 + 484 * Level Scaling(Skill Level) * Awakening Coefficient + 278% of M.ATK[-] M.DMG. Hit enemies take 30% increased M.DMG for 10 sec.",
       "thumbnail": "heroes/Epis/skills/2.png"
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "Mana cost is reduced by 1.",
+          "effect": "M. DEF Penetration is changed to 500.",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Triggers [Soul Harvest] every 10 sec.",
+          "effect": "Triggers [Soul Harvest] every 10 sec, and the cooldown reduction effect is changed to 20%.",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
-          "effect": "While stack number is higher than 5, Mana is always at 100% and cooldowns are decreased by an additional 1 sec per each sec.",
+          "effect": "While stack number is higher than 5, Mana is always at 100%, DMG dealt to Non-Hero enemies is increased to 35%, and cooldowns are decreased by an additional 1 sec per each sec.",
           "thumbnail": "heroes/Epis/perks/s4d.png"
         }
       }
@@ -155,7 +155,7 @@
   "uts": {
     "1": {
       "name": "Green Fairy",
-      "description": "[Absorbing Blow] Increases DMG by {0}%. Upon killing an enemy, increases ATK by 20% for 10 sec. The ATK Boost effect can be stacked up to max 3 times.",
+      "description": "[Absorbing Blow] Increases DMG by {0}%. Upon killing an enemy, increases Crit DMG by 40% for 10 sec. The Crit DMG Boost effect can be stacked up to max 3 times.",
       "value": {
         "0": {
           "0": "20",
