@@ -34,21 +34,21 @@
       "name": "Zerstörungsstrahl",
       "cost": "2",
       "cooldown": "13",
-      "description": "Fügt Feinden in einer geraden Linie alle 0,5 Sek. 290 + 290 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 120.8% von M.ATK Mag. Schaden zu. Nach 5 Sek. wird alle 0,5 Sek. 3 % Mana verbraucht, und der Schaden steigt um 100 %. Maximale Dauer: 10 Sek.",
+      "description": "Fügt Feinden in einer geraden Linie alle 0,5 Sek. 580 + 580 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 241.6% von M.ATK Mag. Schaden zu. Nach 2,5 Sek. wird alle 0,5 Sek. 6 % Mana verbraucht, und der Schaden steigt um 100 %. Maximale Dauer: 5 Sek.",
       "thumbnail": "heroes/Aisha/skills/2.png"
     },
     "3": {
       "name": "Reißender Regenfall",
       "cost": "3",
       "cooldown": "17",
-      "description": "Fügt Feinden zufällig [64ffff]3[-] Sek. lang [ffc800](55 + 55 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 22.6% von M.ATK) * 30[-] Mag. Schaden zu und reduziert ihre Mag. VERT um 5 %. Kann bis zu 5-mal gestapelt werden.",
+      "description": "Fügt Feinden zufällig [64ffff]3[-] Sek. lang [ffc800](55 + 55 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 22.6% von M.ATK) * 30[-] Mag. Schaden zu und reduziert ihre Mag. VERT um 5 %. Kann bis zu 10-mal gestapelt werden.",
       "thumbnail": "heroes/Aisha/skills/3.png"
     },
     "4": {
       "name": "Mystischer Boost",
       "cost": null,
       "cooldown": null,
-      "description": "Fügt dem Feind bei einem Krit. Treffer [ffc800]91 + 91 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 38.2% von M.ATK[-] zusätzlichen Mag. Schaden zu.",
+      "description": "Fügt dem Feind bei einem Krit. Treffer [ffc800]127 + 127 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 53.5% von M.ATK[-] zusätzlichen Mag. Schaden zu.\nBei Einsatz eines Skills steigt die MP-Regeneration/Sek. um 20 % und der Krit. Schaden um 14 %. Dieser Effekt kann bis zu 10 Mal gestapelt werden und kann nicht entfernt werden.",
       "thumbnail": "heroes/Aisha/skills/4.png"
     }
   },
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Aisha/perks/s3l.png"
         },
         "dark": {
-          "effect": "Mag. VERT-Reduzierungseffekt kann bis zu 10-mal gestapelt werden.",
+          "effect": "Erhöht die Manakosten um 1 und die Anzahl der Treffer um 30.",
           "thumbnail": "heroes/Aisha/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Erhöht Schaden um 40 %.",
+          "effect": "Erhöht Schaden um 100 %, wenn nur 1 Feind auf dem Schlachtfeld ist.",
           "thumbnail": "heroes/Aisha/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Aisha/perks/light.png"
       },
       "dark": {
-        "effect": "Bei Einsatzes des Skills steigt die MP-Regeneration/Sek. um 10 % und der Krit. Schaden um 7 %. Dieser Effekt kann bis zu 20 Mal gestapelt werden und kann nicht entfernt werden.",
+        "effect": "Beim Zufügen von Schaden wird [Mystischer Boost] 2-mal ausgelöst. Dieser Effekt hat eine Abklingzeit von 0,5 Sek.",
         "thumbnail": "heroes/Aisha/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Nobles Schicksal, Mahitra",
-    "description": "Erhöht den eigenen Krit. Schaden um {0} % und die VERT-Durchdr. um {1}. Nachdem sie Gegnern 500-mal Schaden zugefügt hat, werden alle Effekte auf das 2-Fache erhöht.",
+    "description": "Erhöht den eigenen Krit. Schaden um {0} % und die VERT-Durchdr. um {1}. Nachdem sie Gegnern 100-mal Schaden zugefügt hat, werden alle Effekte auf das 2-Fache erhöht. Nachdem sie Gegnern 300-mal Schaden zugefügt hat, werden alle Effekte stattdessen auf das 4-Fache erhöht.",
     "value": {
       "0": {
         "0": "10",

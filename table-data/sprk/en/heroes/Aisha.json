@@ -34,21 +34,21 @@
       "name": "Destruction Ray",
       "cost": "2",
       "cooldown": "13",
-      "description": "Every 0.5 sec, deals [ffc800]290 + 290 * Level Scaling(Skill Level) * Awakening Coefficient + 120.8% of M.ATK[-] M.DMG to enemies in a straight line. After 5 sec, consumes 3% of mana every 0.5 sec while DMG is increased by 100%. Max duration is 10 sec.",
+      "description": "Every 0.5 sec, deals [ffc800]580 + 580 * Level Scaling(Skill Level) * Awakening Coefficient + 241.6% of M.ATK[-] M.DMG to enemies in a straight line. After 2.5 sec, consumes 6% of mana every 0.5 sec while DMG is increased by 100%. Max duration is 5 sec.",
       "thumbnail": "heroes/Aisha/skills/2.png"
     },
     "3": {
       "name": "Torrential Rainfall",
       "cost": "3",
       "cooldown": "17",
-      "description": "Deals [ffc800](55 + 55 * Level Scaling(Skill Level) * Awakening Coefficient + 22.6% of M.ATK) * 30[-] M.DMG to random enemies for [64ffff]3[-] sec, and reduces target's M.DEF by 5%. Can be stacked up to max 5 times.",
+      "description": "Deals [ffc800](55 + 55 * Level Scaling(Skill Level) * Awakening Coefficient + 22.6% of M.ATK) * 30[-] M.DMG to random enemies for [64ffff]3[-] sec, and reduces target's M.DEF by 5%. Can be stacked up to max 10 times.",
       "thumbnail": "heroes/Aisha/skills/3.png"
     },
     "4": {
       "name": "Mystic Boost",
       "cost": null,
       "cooldown": null,
-      "description": "Upon a Crit Hit, deals extra [ffc800]91 + 91 * Level Scaling(Skill Level) * Awakening Coefficient + 38.2% of M.ATK[-] M.DMG to the enemy.",
+      "description": "Upon a Crit Hit, deals extra [ffc800]127 + 127 * Level Scaling(Skill Level) * Awakening Coefficient + 53.5% of M.ATK[-] M.DMG to the enemy.\nUpon using a Skill, increases Mana Recovery/Sec by 20% and Crit DMG by 14%. This effect stacks up to 10 times and is irremovable.",
       "thumbnail": "heroes/Aisha/skills/4.png"
     }
   },
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Aisha/perks/s3l.png"
         },
         "dark": {
-          "effect": "M.DEF reduction effect now stacks up to 10 times max.",
+          "effect": "Increases Mana Cost by 1 and the number of hits by 30.",
           "thumbnail": "heroes/Aisha/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "DMG is increased by 40%.",
+          "effect": "If there is 1 enemy, DMG is increased by 100%.",
           "thumbnail": "heroes/Aisha/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Aisha/perks/light.png"
       },
       "dark": {
-        "effect": "Upon using a Skill, increases Mana Recovery/Sec by 10% and Crit DMG by 7%. This effect stacks up to 20 times and is irremovable.",
+        "effect": "Upon dealing DMG, triggers [Mystic Boost] 2 times. This effect has a Cooldown of 0.5 sec.",
         "thumbnail": "heroes/Aisha/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Noble Fate, Mahitra",
-    "description": "Increases own Crit DMG by {0}% and DEF Penetration by {1}. Upon dealing DMG to an enemy 500 times, increases all effects by x2.",
+    "description": "Increases own Crit DMG by {0}% and DEF Penetration by {1}. Upon dealing DMG to an enemy 100 times, increases all effects by x2. Upon dealing DMG to an enemy 300 times, increases all effects by x4 instead.",
     "value": {
       "0": {
         "0": "10",

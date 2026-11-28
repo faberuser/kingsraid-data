@@ -25,30 +25,30 @@
   "skills": {
     "1": {
       "name": "Souffle absorbant",
-      "cost": "2",
-      "cooldown": "12",
+      "cost": "1",
+      "cooldown": "10",
       "description": "Inflige 871 + 871 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 500.2% de M.ATK DEG M ignorant la DEF ennemie et récupère des PV égaux à 25% des dégâts infligés.",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "Cauchemar",
-      "cost": "2",
+      "cost": "1",
       "cooldown": "8",
       "description": "Se déplace derrière l'ennemi le plus éloigné et inflige 484 + 484 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 278% de M.ATK DEG M. Les ennemis touchés subissent 30% de DEG M supplémentaires pendant 10 sec.",
       "thumbnail": "heroes/Epis/skills/2.png"
     },
     "3": {
       "name": "Bal du Diable",
-      "cost": "4",
-      "cooldown": "20",
-      "description": "Inflige 4 * (458 + 458 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 263.6% de M.ATK) DEG M aux ennemis dans la zone. Tous les sorts de Contrôles sont résistés pendant l'utilisation de cette compétence.",
+      "cost": "3",
+      "cooldown": "18",
+      "description": "Inflige 4 * (458 + 458 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 263.6% de M.ATK) DEG M aux ennemis dans la zone à 4 reprises. Tous les sorts de Contrôles sont résistés et la Pénétration DEF M augmente de 300 pendant l'utilisation de cette compétence.",
       "thumbnail": "heroes/Epis/skills/3.png"
     },
     "4": {
-      "name": "Moisson",
+      "name": "Moisson des âmes",
       "cost": null,
       "cooldown": null,
-      "description": "Lorsqu'elle tue un ennemi, son ATQ augmente de 69 + 69 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil pendant 12 sec et les temps de recharge de toutes ses compétences diminuent de 30%.",
+      "description": "Lorsqu'elle tue un ennemi, son ATQ augmente de 69 + 69 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil pendant 12 sec et les temps de recharge de toutes ses compétences diminuent de 30%. Ce boost d'ATQ est cumulable jusqu'à 100 fois et ne peut être dissipé.\nAugmente de 25% les DEG infligés aux ennemis non-héros.",
       "thumbnail": "heroes/Epis/skills/4.png"
     }
   },
@@ -88,7 +88,7 @@
       },
       "2": {
         "light": {
-          "effect": "Réduit le coût en PM de 1.",
+          "effect": "Augmente le coût en PM de 1 et dissipe tous ses effets négatifs lors de l'utilisation.",
           "thumbnail": "heroes/Epis/perks/s2l.png"
         },
         "dark": {
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "Le DEG reçus sont réduits de 50% lorsque cette compétence est utilisée.",
+          "effect": "Réduit le coût en PM de 1.",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Chaque charge augmente de 50% la récupération PM/sec.",
+          "effect": "Déclenche [Moisson des âmes] toutes les 10 sec.",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Epis/perks/light.png"
       },
       "dark": {
-        "effect": "Toutes les attaques d'Epis réduisent la DEF M de 20% des ennemis touchés pendant 10 sec. L'ATQ augmente de 2% pour chaque ennemi touché. Cumulable 10 fois.",
+        "effect": "Au début du combat, obtient [Rêve de succube], augmentant les DEG infligés aux Boss de 20%. [Rêve de succube] ne peut être dissipé.",
         "thumbnail": "heroes/Epis/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Guillotine fascinante",
-    "description": "Lors d'une attaque, donne 25% de chances d'infliger des DEG M équivalents à {0}% de l'ATQ et augmente l'ATQ de {1}%. Ce boost d'ATQ est cumulable 10 fois.",
+    "description": "Lors d'une attaque, donne 50% de chances d'infliger des DEG M équivalents à {0}% de l'ATQ et augmente l'ATQ de {1}%. Ce boost d'ATQ est cumulable 5 fois et ne peut être dissipé.",
     "value": {
       "0": {
         "0": "80",
@@ -141,12 +141,12 @@
         "5": "200"
       },
       "1": {
-        "0": "2",
-        "1": "2.4",
-        "2": "2.9",
-        "3": "3.5",
-        "4": "4.2",
-        "5": "5"
+        "0": "7",
+        "1": "7.4",
+        "2": "7.9",
+        "3": "8.5",
+        "4": "9.2",
+        "5": "10"
       }
     },
     "thumbnail": "heroes/Epis/uw.png",
@@ -203,7 +203,7 @@
     },
     "4": {
       "name": "Souvenir onirique",
-      "description": "[Moisson] Augmente le boost d'ATQ de 50 %. Chaque ennemi vaincu augmente la Vitesse d'ATQ de {0} points. Cet effet peut se cumuler jusqu'à 10 fois.",
+      "description": "[Moisson des âmes] Augmente le boost d'ATQ de 50 %. Chaque ennemi vaincu augmente la Vitesse d'ATQ de {0} points. Cet effet peut se cumuler jusqu'à 10 fois.",
       "value": {
         "0": {
           "0": "20",

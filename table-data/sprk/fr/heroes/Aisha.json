@@ -34,21 +34,21 @@
       "name": "Rayon de Destruction",
       "cost": "2",
       "cooldown": "13",
-      "description": "Inflige [ffc800]290 + 290 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 120.8% de M.ATK[-] DEG M aux ennemis, en ligne droite, toutes les 0,5 sec. Après 5 sec, consomme 3% de PM toutes les 0,5 sec, augmentant les DEG de 100%. Dure 10 sec.",
+      "description": "Inflige [ffc800]580 + 580 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 241.6% de M.ATK[-] DEG M aux ennemis, en ligne droite, toutes les 0,5 sec. Après 2,5 sec, consomme 6% de PM toutes les 0,5 sec, augmentant les DEG de 100%. Dure 5 sec.",
       "thumbnail": "heroes/Aisha/skills/2.png"
     },
     "3": {
       "name": "Pluie Torrentielle",
       "cost": "3",
       "cooldown": "17",
-      "description": "Inflige [ffc800](55 + 55 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 22.6% de M.ATK) * 30[-] points de DEG M à des ennemis aléatoires pendant [64ffff]3[-] sec et réduit la DEF M de l'ennemi de 5%. Cette réduction est cumulable 5 fois.",
+      "description": "Inflige [ffc800](55 + 55 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 22.6% de M.ATK) * 30[-] points de DEG M à des ennemis aléatoires pendant [64ffff]3[-] sec et réduit la DEF M de l'ennemi de 5%. Cette réduction est cumulable 10 fois.",
       "thumbnail": "heroes/Aisha/skills/3.png"
     },
     "4": {
       "name": "Boost Mystique",
       "cost": null,
       "cooldown": null,
-      "description": "Un coup critique inflige [ffc800]91 + 91 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 38.2% de M.ATK[-] DEG M supplémentaires à l'ennemi.",
+      "description": "Un coup critique inflige [ffc800]127 + 127 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 53.5% de M.ATK[-] DEG M supplémentaires à l'ennemi.\nLors de l'utilisation d'une compétence, augmente la récupération PM/sec de 20% et les DEG Crit de 14%. Cet effet peut se cumuler jusqu'à 10 fois, et ne peut pas être dissipé.",
       "thumbnail": "heroes/Aisha/skills/4.png"
     }
   },
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Aisha/perks/s3l.png"
         },
         "dark": {
-          "effect": "La réduction de la DEF M se cumule maintenant jusqu'à 10 fois.",
+          "effect": "Augmente le coût en PM de 1 et le nombre de coups de 30.",
           "thumbnail": "heroes/Aisha/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Les DEG sont augmentés de 40%.",
+          "effect": "S'il y a 1 ennemi, les DEG sont augmentés de 100%.",
           "thumbnail": "heroes/Aisha/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Aisha/perks/light.png"
       },
       "dark": {
-        "effect": "Lors de l'utilisation de la compétence, augmente la récupération PM/sec de 10% et les DEG Crit de 7%. Cet effet peut se cumuler jusqu'à 20 fois, et ne peut pas être dissipé.",
+        "effect": "En infligeant des DEG, déclenche [Boost Mystique] 2 fois. Cet effet a un temps de recharge de 0,5 sec.",
         "thumbnail": "heroes/Aisha/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Mahitra, le Destin noble",
-    "description": "Augmente les DEG Crit du lanceur de {0}% et la Pénétration DEF de {1}. Multiplie ces effets par 2 s'il inflige des DEG aux ennemis 500 fois.",
+    "description": "Augmente les DEG Crit du lanceur de {0}% et la Pénétration DEF de {1}. Multiplie ces effets par 2 s'il inflige des DEG aux ennemis 100 fois, puis par 4 à la place s'il inflige des DEG aux ennemis 300 fois.",
     "value": {
       "0": {
         "0": "10",

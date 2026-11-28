@@ -25,30 +25,30 @@
   "skills": {
     "1": {
       "name": "Absorbing Blow",
-      "cost": "2",
-      "cooldown": "12",
+      "cost": "1",
+      "cooldown": "10",
       "description": "Deals [ffc800]871 + 871 * Level Scaling(Skill Level) * Awakening Coefficient + 500.2% of M.ATK[-] M.DMG that ignores enemy DEF, and heals [64ff64]25[-] % of DMG as HP.",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "Nightmare",
-      "cost": "2",
+      "cost": "1",
       "cooldown": "8",
       "description": "Moves behind the furthest enemy and deals [ffc800]484 + 484 * Level Scaling(Skill Level) * Awakening Coefficient + 278% of M.ATK[-] M.DMG. Hit enemies take 30% increased M.DMG for 10 sec.",
       "thumbnail": "heroes/Epis/skills/2.png"
     },
     "3": {
       "name": "Devil's Prom",
-      "cost": "4",
-      "cooldown": "20",
-      "description": "Deals [ffc800]4 * (458 + 458 * Level Scaling(Skill Level) * Awakening Coefficient + 263.6% of M.ATK)[-] M.DMG to all enemies in range. Gains CC immunity while using this skill.",
+      "cost": "3",
+      "cooldown": "18",
+      "description": "Attacks 4 times, dealing [ffc800]4 * (458 + 458 * Level Scaling(Skill Level) * Awakening Coefficient + 263.6% of M.ATK)[-] M.DMG to all enemies in range. Gains CC immunity and 300 M. DEF Penetration while using this skill.",
       "thumbnail": "heroes/Epis/skills/3.png"
     },
     "4": {
-      "name": "Harvest",
+      "name": "Soul Harvest",
       "cost": null,
       "cooldown": null,
-      "description": "When an enemy is killed by this hero, ATK is increased by [ffc800]69 + 69 * Level Scaling(Skill Level) * Awakening Coefficient[-] for [64ffff]12[-] sec, and all skill cooldown is reduced by 30%.",
+      "description": "When an enemy is killed by this hero, ATK is increased by [ffc800]69 + 69 * Level Scaling(Skill Level) * Awakening Coefficient[-] for [64ffff]12[-] sec, and all skill cooldown is reduced by 30%. ATK boost can be stacked up to max 100 times and is irremovable.\nIncreases DMG dealt to Non-Hero enemies by 25%.",
       "thumbnail": "heroes/Epis/skills/4.png"
     }
   },
@@ -88,7 +88,7 @@
       },
       "2": {
         "light": {
-          "effect": "Mana cost is reduced by 1.",
+          "effect": "Mana cost is increased by 1, and dispels all negative effects on self upon use.",
           "thumbnail": "heroes/Epis/perks/s2l.png"
         },
         "dark": {
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "DMG taken is reduced by 50% while skill is in use.",
+          "effect": "Mana cost is reduced by 1.",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Each stack increases Mana recovery per sec by 50%.",
+          "effect": "Triggers [Soul Harvest] every 10 sec.",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Epis/perks/light.png"
       },
       "dark": {
-        "effect": "All of Epis's attacks decrease the M.DEF of hit enemies by 20% for 10 sec. ATK rises by 2% per each enemy hit. Maximum stack number is 10.",
+        "effect": "At the start of battle, gains [Succubus Dream], increasing DMG dealt to Bosses by 20%. [Succubus Dream] is irremovable.",
         "thumbnail": "heroes/Epis/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "The Seductress, Guillotine",
-    "description": "Upon attacking, there is a 25% chance of dealing {0}% of ATK as extra M.DMG, and ATK being increased by {1}%. ATK boost can be stacked up to 10 times max.",
+    "description": "Upon attacking, there is a 50% chance of dealing {0}% of ATK as extra M.DMG, and ATK being increased by {1}%. ATK boost can be stacked up to 5 times max and is irremovable.",
     "value": {
       "0": {
         "0": "80",
@@ -141,12 +141,12 @@
         "5": "200"
       },
       "1": {
-        "0": "2",
-        "1": "2.4",
-        "2": "2.9",
-        "3": "3.5",
-        "4": "4.2",
-        "5": "5"
+        "0": "7",
+        "1": "7.4",
+        "2": "7.9",
+        "3": "8.5",
+        "4": "9.2",
+        "5": "10"
       }
     },
     "thumbnail": "heroes/Epis/uw.png",
@@ -203,7 +203,7 @@
     },
     "4": {
       "name": "Memory of Dream",
-      "description": "[Harvest] Increases ATK boost by 50%. Killing an enemy increases ATK Spd by {0}. This effect can be stacked up to max 10 times.",
+      "description": "[Soul Harvest] Increases ATK boost by 50%. Killing an enemy increases ATK Spd by {0}. This effect can be stacked up to max 10 times.",
       "value": {
         "0": {
           "0": "20",

@@ -27,21 +27,21 @@
       "name": "Larmes de Mr. Python!",
       "cost": "2",
       "cooldown": "10",
-      "description": "Attaque 2 ennemis et inflige [ffc800]600 + 600 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 375.8% de P.ATK[-] DEG P, en les empoisonnant avec [64ffff]Larmes de Mr. Python[-] pendant 4.5 sec. Cet effet ne peut être dissipé. Les ennemis affectés par [64ffff]Larmes de Mr. Python[-] ne peuvent plus récupérer de PM et subissent 30% de DEG additionnels. Réduit également leur Blocage de 500.",
+      "description": "Attaque 2 ennemis et inflige [ffc800]600 + 600 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 375.8% de P.ATK[-] DEG P, plus des DEG P à hauteur de 5% de l'ATQ par charge de Potion Guili-Guili sur la cible, en les empoisonnant avec [64ffff]Larmes de Mr. Python[-] pendant 4.5 sec. Les ennemis affectés par [64ffff]Larmes de Mr. Python[-] ne peuvent plus récupérer de PM et subissent 30% de DEG additionnels. Réduit également leur Blocage de 500.",
       "thumbnail": "heroes/Requina/skills/1.png"
     },
     "2": {
       "name": "Extrait d'Herbe Stridente!",
       "cost": "3",
       "cooldown": "10",
-      "description": "Attaque à 3 reprises des ennemis aléatoires, leur inflige un total de [ffc800]3 * (381 + 381 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 239.2% de P.ATK)[-] DEG et les empoisonne avec [64ffff]Extrait d'Herbe Stridente[-] pendant 6 sec. Les ennemis affectés par [64ffff]Extrait d'Herbe Stridente[-] voient leur ATQ réduite de 30% et leur Crit de 500.",
+      "description": "Attaque à 3 reprises des ennemis aléatoires, leur inflige un total de [ffc800]3 * (381 + 381 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 239.2% de P.ATK)[-] DEG et les empoisonne avec [64ffff]Extrait d'Herbe Stridente[-] pendant 6 sec. Chaque coup inflige des DEG P supplémentaires à hauteur de 5% de l'ATQ par charge de Potion Guili-Guili sur la cible. Les ennemis affectés par [64ffff]Extrait d'Herbe Stridente[-] voient leur ATQ réduite de 30% et leur Crit de 500.",
       "thumbnail": "heroes/Requina/skills/2.png"
     },
     "3": {
       "name": "Plus! Plus fort!",
       "cost": "3",
-      "cooldown": "25",
-      "description": "L'ATQ du Héros est augmentée de [64ff64]189 + 189 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] pendant 20 sec et l'effet de [64ffff][Larmes de Mr. Python], [Extrait d'Herbe Stridente], [Potion Guili-Guili][-] est doublé. Augmente également de 1 le nombre de cibles de [Larmes de Mr. Python], [Extrait d'Herbe Stridente], [Potion Guili-Guili]",
+      "cooldown": "20",
+      "description": "L'ATQ du Héros est augmentée de [64ff64]189 + 189 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] pendant 20 sec et l'effet de [64ffff][Larmes de Mr. Python], [Extrait d'Herbe Stridente], [Potion Guili-Guili][-] est doublé. Augmente également de 1 le nombre de cibles de [Larmes de Mr. Python], [Extrait d'Herbe Stridente], [Potion Guili-Guili] Augmente le Crit de 250 pendant la durée.",
       "thumbnail": "heroes/Requina/skills/3.png"
     },
     "4": {
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Réduit le coût en PM de 1.",
+          "effect": "La durée de [Larmes de Mr. Python] passe à 10 sec.",
           "thumbnail": "heroes/Requina/perks/s1l.png"
         },
         "dark": {
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Requina/perks/s2l.png"
         },
         "dark": {
-          "effect": "Applique Étourdissement sur la cible pendant 1 sec.",
+          "effect": "La durée de [Extrait d'Herbe Stridente] passe à 10 sec.",
           "thumbnail": "heroes/Requina/perks/s2d.png"
         }
       },
@@ -112,7 +112,7 @@
           "thumbnail": "heroes/Requina/perks/s4l.png"
         },
         "dark": {
-          "effect": "La cible reçoit 20% de DEG P supplémentaires.",
+          "effect": "Les DEG sont augmentés de 20%.",
           "thumbnail": "heroes/Requina/perks/s4d.png"
         }
       }
@@ -123,30 +123,30 @@
         "thumbnail": "heroes/Requina/perks/light.png"
       },
       "dark": {
-        "effect": "Les attaques auto sur un ennemi avec 50 charges ou plus de Potion Guili-Guili infligent des DEG P supplémentaires à hauteur de 200% de l'ATQ et qui ignorent la DEF.",
+        "effect": "Les attaques auto sur un ennemi avec 50 charges ou plus de Potion Guili-Guili infligent des DEG P supplémentaires à hauteur de 300% de l'ATQ et qui ignorent la DEF.",
         "thumbnail": "heroes/Requina/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Rakshathar, la Flûte des Vents silencieux",
-    "description": "Le nombre maximum de charges de Potion Guili-Guili est maintenant de {0}. Chaque attaque auto a 10% de chances d'attaquer un ennemi aléatoire, d'infliger des DEG à hauteur de {1}% de l'ATQ et d'appliquer Silence pendant 1 sec.",
+    "description": "Le nombre maximum de charges de Potion Guili-Guili est maintenant de {0}. Augmente les DEG de Potion Guili-Guili de {1}% pour chaque tranche de 50% de DEG Crit possédée au début du combat.",
     "value": {
       "0": {
-        "0": "55",
-        "1": "60",
-        "2": "65",
-        "3": "70",
-        "4": "75",
-        "5": "80"
+        "0": "60",
+        "1": "70",
+        "2": "80",
+        "3": "90",
+        "4": "100",
+        "5": "110"
       },
       "1": {
-        "0": "20",
-        "1": "24",
-        "2": "29",
-        "3": "35",
-        "4": "42",
-        "5": "50"
+        "0": "2",
+        "1": "2.4",
+        "2": "2.9",
+        "3": "3.5",
+        "4": "4.2",
+        "5": "5"
       }
     },
     "thumbnail": "heroes/Requina/uw.png",
@@ -155,15 +155,15 @@
   "uts": {
     "1": {
       "name": "Larme de venin",
-      "description": "[Larmes de Mr. Python!] Confère l'immunité contre les contrôles pendant la durée de la compétence et augmente cette dernière de {0} sec.",
+      "description": "[Larmes de Mr. Python!] Réduit le coût en PM de 1. Les ennemis affectés par [Larmes de Mr. Python] subissent {0}% de DEG additionnels à la place.",
       "value": {
         "0": {
-          "0": "0.8",
-          "1": "1",
-          "2": "1.2",
-          "3": "1.4",
-          "4": "1.7",
-          "5": "2"
+          "0": "34",
+          "1": "39",
+          "2": "45",
+          "3": "52",
+          "4": "60",
+          "5": "70"
         }
       },
       "thumbnail": "heroes/Requina/ut/1.png",
@@ -171,15 +171,15 @@
     },
     "2": {
       "name": "Croc venimeux de basilic",
-      "description": "[Extrait d'herbe stridente !] Le temps de recharge des compétences diminue de 30% et vous infligez {0}% de l'ATQ en guise de DEG P pour chaque potion Guili-Guili ! que possède la cible.",
+      "description": "[Extrait d'herbe stridente !] Le temps de recharge des compétences diminue de 30% et le Taux de soin des ennemis affectés par [Extrait d'Herbe Stridente] est réduit de {0}%.",
       "value": {
         "0": {
-          "0": "3",
-          "1": "3.6",
-          "2": "4.3",
-          "3": "5.2",
-          "4": "6.2",
-          "5": "7.5"
+          "0": "30",
+          "1": "34",
+          "2": "39",
+          "3": "45",
+          "4": "52",
+          "5": "60"
         }
       },
       "thumbnail": "heroes/Requina/ut/2.png",
@@ -187,15 +187,15 @@
     },
     "3": {
       "name": "Potion étincelante",
-      "description": "[Plus! Plus fort!] Attaque 1 cible supplémentaire et augmente la Vitesse d'ATQ de {0} pendant la durée.",
+      "description": "[Plus! Plus fort!] Attaque {0} cible(s) supplémentaire(s).",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "1",
+          "1": "1",
+          "2": "2",
+          "3": "2",
+          "4": "3",
+          "5": "3"
         }
       },
       "thumbnail": "heroes/Requina/ut/3.png",
@@ -203,15 +203,15 @@
     },
     "4": {
       "name": "Rire de la mort",
-      "description": "[Potion Guili-Guili !] Augmente les DEG de {0} % et réduit la Résistance Crit P des ennemis touchés de 250 points.",
+      "description": "[Potion Guili-Guili !] Augmente les DEG de {0}% par charge de Potion Guili-Guili sur la cible.",
       "value": {
         "0": {
-          "0": "20",
-          "1": "24",
-          "2": "29",
-          "3": "35",
-          "4": "42",
-          "5": "50"
+          "0": "0.5",
+          "1": "0.6",
+          "2": "0.7",
+          "3": "0.8",
+          "4": "0.9",
+          "5": "1"
         }
       },
       "thumbnail": "heroes/Requina/ut/4.png",
@@ -220,13 +220,13 @@
   },
   "sw": {
     "requirement": "Vous devez infliger des DEG à 70 reprises pour recharger l'âme et l'utiliser.",
-    "description": "Invoque l'âme de Rakshathar, la Flûte des Vents silencieux, pendant [64ffff]10[-] sec. Pendant la durée de l'invocation de l'âme, toutes les secondes, inflige [ffc800]((1200 + 12 * Cumuls) / 10)% de P.ATK[-] DEG P + [ffc800]1.2% de P.ATK[-] DEG P par [64ffff]1[-] charge de Potion Guili-Guili appliquée sur la cible. Pétrifie la cible touchée pendant [64ffff]1[-] sec.",
+    "description": "Invoque l'âme de Rakshathar, la Flûte des Vents silencieux, pendant [64ffff]10[-] sec. Pendant la durée de l'invocation de l'âme, toutes les secondes, inflige [ffc800]((1200 + 20 * Cumuls) / 10)% de P.ATK[-] DEG P + [ffc800]2% de P.ATK[-] DEG P par [64ffff]1[-] charge de Potion Guili-Guili appliquée sur la cible. Pétrifie la cible touchée pendant [64ffff]1[-] sec. Toutes les 3 sec, inflige des DEG P supplémentaires à hauteur de 30% de l'ATQ par charge de Potion Guili-Guili appliquée sur la cible.",
     "cooldown": "20",
     "uses": "6",
     "thumbnail": "heroes/Requina/sw.png",
     "advancement": {
-      "1": "Augmente tous les DEG reçus par l'ennemi touché de 30% pendant 10 sec.",
-      "2": "Augmente la durée de l'invocation de l'âme de 5 sec."
+      "1": "Augmente tous les DEG reçus par l'ennemi touché de 30% pendant 10 sec et augmente la durée de l'invocation de l'âme de 5 sec.",
+      "2": "Les DEG de l'âme ignorent la DEF."
     },
     "story": "Requina comprit que la résonnance de l'intérieur de la flûte était devenue quelque peu différente.\nC'était comme si elle réagissait au poison de Requina. Chaque fois que le poison coulait, un son sombre et bas brisait la placidité propre à la flûte.\nAlors que Requina s'inquiétait en croyant que la flûte pourrait être détruite, ne supportant pas le poison,\nle conseil de l'élémentaliste, qui avait béni sa flûte, lui revint en mémoire...\n\n- Cet enfant n'a-t-il pas encore de nom ?\nDans ce cas, nommez-le avec prudence.\nTout objet s'efforce de mériter le nom donné par son propriétaire.\n\nRequina comprit ce qui se passait avec sa flûte.\nEnfin, il était là !\nPour ce visiteur qui lui était cher, elle versa sur la flûte le venin mortel qu'elle gardait précieusement : les larmes du serpent-roi.\n\nLa flûte lui répondit en produisant un son assourdissant, et une forme de serpent entortillé apparut devant ses yeux.\n\nLe serpent-roi, qu'elle avait rêvé toute sa vie.\nCe fut la renaissance de la flûte nommée Rakshathar, vipère de légende."
   },

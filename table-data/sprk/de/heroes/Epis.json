@@ -25,30 +25,30 @@
   "skills": {
     "1": {
       "name": "Lebensraub",
-      "cost": "2",
-      "cooldown": "12",
+      "cost": "1",
+      "cooldown": "10",
       "description": "Verursacht 871 + 871 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 500.2% von M.ATK Magieschaden, der die gegnerische VTD ignoriert, und heilt LP in Höhe von 25% des verursachten Schadens.",
       "thumbnail": "heroes/Epis/skills/1.png"
     },
     "2": {
       "name": "Alptraum",
-      "cost": "2",
+      "cost": "1",
       "cooldown": "8",
       "description": "Bewegt sich hinter den entferntesten Gegner und verursacht 484 + 484 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 278% von M.ATK Magieschaden. Getroffene Gegner erleiden für 10 Sek. 30% mehr Magieschaden.",
       "thumbnail": "heroes/Epis/skills/2.png"
     },
     "3": {
       "name": "Des Teufels Ball",
-      "cost": "4",
-      "cooldown": "20",
-      "description": "Fügt Feinden in Reichw. 4 * (458 + 458 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 263.6% von M.ATK) mag. Schaden zu. Bei der Verwendung des Skills wirkt Massenkontroll nicht.",
+      "cost": "3",
+      "cooldown": "18",
+      "description": "Fügt Feinden in Reichw. 4-mal 4 * (458 + 458 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 263.6% von M.ATK) mag. Schaden zu. Bei der Verwendung des Skills wirkt Massenkontroll nicht und die Mag. VERT-Durchdr. steigt um 300.",
       "thumbnail": "heroes/Epis/skills/3.png"
     },
     "4": {
-      "name": "Ernte",
+      "name": "Seelenernte",
       "cost": null,
       "cooldown": null,
-      "description": "Wenn sie einen Gegner tötet, steigt ihr ANG für 12 Sek. um 69 + 69 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient, und alle Fähigkeitsabklingzeiten sinken um 30%.",
+      "description": "Wenn sie einen Gegner tötet, steigt ihr ANG für 12 Sek. um 69 + 69 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient, und alle Fähigkeitsabklingzeiten sinken um 30%. Dieser ANG-Boost kann bis zu 100-mal gestapelt werden und kann nicht entfernt werden.\nErhöht den Schaden gegen Feinde, die keine Helden sind, um 25 %.",
       "thumbnail": "heroes/Epis/skills/4.png"
     }
   },
@@ -88,7 +88,7 @@
       },
       "2": {
         "light": {
-          "effect": "Verringert die Manakosten um 1.",
+          "effect": "Erhöht die Manakosten um 1 und entfernt bei der Verwendung alle eigenen negativen Effekte.",
           "thumbnail": "heroes/Epis/perks/s2l.png"
         },
         "dark": {
@@ -102,13 +102,13 @@
           "thumbnail": "heroes/Epis/perks/s3l.png"
         },
         "dark": {
-          "effect": "Reduziert erlittenen Schaden um 50 %, solange der Skill aktiv ist.",
+          "effect": "Verringert die Manakosten um 1.",
           "thumbnail": "heroes/Epis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Jeder Stapel erhöht die MP-Regeneration pro Sek. um 50 %.",
+          "effect": "Löst alle 10 Sek. [Seelenernte] aus.",
           "thumbnail": "heroes/Epis/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Epis/perks/light.png"
       },
       "dark": {
-        "effect": "Alle Angriffe von Epis verringern 10 Sek. lang die Mag. VERT getroffener Feinde um 20 %. Erhöht ANG um 2 % für jeden Treffer. Kann bis zu 10-mal gestapelt werden.",
+        "effect": "Erhält zu Kampfbeginn [Sukkubustraum], wodurch der Schaden gegen Bossmonster um 20 % steigt. [Sukkubustraum] kann nicht entfernt werden.",
         "thumbnail": "heroes/Epis/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Verführerin, Guillotine",
-    "description": "25%ige Chance beim Angriff Mag. Schaden in Höhe von {0}% des ANG anzurichten und den eigenen ANG um {1}% zu erhöhen. Dieser ANG-Boost kann sich bis zu 10 Mal kumulieren.",
+    "description": "50%ige Chance beim Angriff Mag. Schaden in Höhe von {0}% des ANG anzurichten und den eigenen ANG um {1}% zu erhöhen. Dieser ANG-Boost kann sich bis zu 5 Mal kumulieren und kann nicht entfernt werden.",
     "value": {
       "0": {
         "0": "80",
@@ -141,12 +141,12 @@
         "5": "200"
       },
       "1": {
-        "0": "2",
-        "1": "2.4",
-        "2": "2.9",
-        "3": "3.5",
-        "4": "4.2",
-        "5": "5"
+        "0": "7",
+        "1": "7.4",
+        "2": "7.9",
+        "3": "8.5",
+        "4": "9.2",
+        "5": "10"
       }
     },
     "thumbnail": "heroes/Epis/uw.png",
@@ -203,7 +203,7 @@
     },
     "4": {
       "name": "Traumerinnerung",
-      "description": "[Ernte] erhöht den ANG-Boost um 50 %. Das Töten eines Feindes erhöht die ANG-GESCHW. um {0}. Dieser Effekt kann bis zu 10-mal gestapelt werden.",
+      "description": "[Seelenernte] erhöht den ANG-Boost um 50 %. Das Töten eines Feindes erhöht die ANG-GESCHW. um {0}. Dieser Effekt kann bis zu 10-mal gestapelt werden.",
       "value": {
         "0": {
           "0": "20",
