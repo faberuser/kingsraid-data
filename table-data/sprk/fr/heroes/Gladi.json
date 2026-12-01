@@ -41,7 +41,7 @@
       "name": "Coup de poing ultime!",
       "cost": "4",
       "cooldown": "20",
-      "description": "Le Héros se charge d'énergie et sprinte frontalement vers les ennemis, inflige [ffc800]1573 + 1573 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 690.6% de P.ATK[-] points de DEG P aux ennemis à portée et applique Étourdissement pendant 3 sec. Si la cible est un Boss, les attaques ignorent la DEF de la cible et les DEG sont augmentés de 100%.",
+      "description": "Le Héros se charge d'énergie et sprinte frontalement vers les ennemis, inflige [ffc800]1573 + 1573 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 690.6% de P.ATK[-] points de DEG P aux ennemis à portée et applique Étourdissement pendant 3 sec. Si la cible est un Boss, les attaques ignorent la DEF de la cible. Éliminer un Boss réduit le temps de recharge de cette compétence de 10 sec.",
       "thumbnail": "heroes/Gladi/skills/3.png"
     },
     "4": {
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Lorsque 1 seul ennemi est présent, les DEG sont augmentés de 100%.",
+          "effect": "Réduit le temps de recharge de 2 sec.",
           "thumbnail": "heroes/Gladi/perks/s1l.png"
         },
         "dark": {
@@ -98,7 +98,7 @@
       },
       "3": {
         "light": {
-          "effect": "Augmente le coût en PM de 1 et les DEG de 100%.",
+          "effect": "DEG augmentés de 60%.",
           "thumbnail": "heroes/Gladi/perks/s3l.png"
         },
         "dark": {
@@ -187,15 +187,15 @@
     },
     "3": {
       "name": "Lauriers de champion",
-      "description": "[Coup de poing ultime!] Le temps de recharge de la compétence est réduit de 30%, les DEG ignorent l'effet Blocage de la cible et pour chaque activation, les DEG sont augmentés de {0}%. Cumulable 10 fois.",
+      "description": "[Coup de poing ultime!] Le temps de recharge de la compétence est réduit de 30%, les DEG ignorent l'effet Blocage de la cible et pour chaque activation, les DEG sont augmentés de {0}%. Cumulable 15 fois.",
       "value": {
         "0": {
-          "0": "4",
-          "1": "4.8",
-          "2": "5.8",
-          "3": "7",
-          "4": "8.4",
-          "5": "10"
+          "0": "8",
+          "1": "10",
+          "2": "12",
+          "3": "14",
+          "4": "17",
+          "5": "20"
         }
       },
       "thumbnail": "heroes/Gladi/ut/3.png",
@@ -219,14 +219,14 @@
     }
   },
   "sw": {
-    "requirement": "Utilisez les compétences du Héros 3 fois pour recharger l'âme avant de pouvoir l'utiliser.",
+    "requirement": "Utilisez les compétences du Héros 4 fois pour recharger l'âme avant de pouvoir l'utiliser.",
     "description": "Invoque l'âme de Mastra, le Poing-de-Bête, ce qui inflige [ffc800]300% de P.ATK[-] DEG P ignorant la DEF à l'ennemi à l'ATQ la plus élevée et augmente le taux d'ATQ du Héros de [64ff64]50[-]% pendant [64ffff]10[-] sec. Pendant la durée de l'invocation, augmente les DEG infligés par [Coup de poing ultime !] de [64ff64]50[-]% et lors de l'activation de la compétence [Ça va faire mal !], inflige [ffc800]200% de P.ATK[-] DEG P supplémentaires ignorant la DEF à la cible.",
     "cooldown": "20",
     "uses": "6",
     "thumbnail": "heroes/Gladi/sw.png",
     "advancement": {
       "1": "Pendant la durée de l'invocation, lors de l'utilisation de la compétence [Coup de poing ultime !], applique l'effet des DEG ignorant la DEF même à la cible qui n'est pas un boss.",
-      "2": "Augmente les DEG infligés de 100% et modifie l'augmentation des DEG infligés par la compétence [Coup de poing ultime !] à 100%."
+      "2": "Augmente les DEG infligés de 100% et modifie l'augmentation des DEG infligés par la compétence [Coup de poing ultime !] à 100%. À l'activation, récupère 2000 PM."
     },
     "story": "Galdi, qui avait reçu une grande récompense en tant que champion de l'arène, avait du souci. Mastra, qu'il avait reçu comme la preuve de sa victoire, lui donnait une impression insolite. Bien qu'il pensât au début qu'il maniait Mastra à son gré, peu à peu, il eut l'impression que Mastra 'accordait' ses mouvements aux siens. Pour trouver la réponse à cette question, Gladi réfléchit longuement, Mastra placé devant lui, avant de s'endormir.\nIl rêva d'un immense lion qui le scrutait. Ravi de cette rencontre sans trop savoir pourquoi, Gladi le salua des mains, mais en retour, il eut droit aux paroles glaciales.\n\n- Comment un blanc-bec comme toi, qui n'est même pas prêt, ose me saluer ?\n\nCela mit Gladi de mauvaise humeur, qui lui demanda la signification de la question. Mais le lion ironisa en disant que 'c'est une question qui ne mérite pas de réponse'. Afin de lui extorquer la réponse, Gladi défia le lion. Ils luttèrent de longues heures, et Gladi parvint à défaire son adversaire.\n\n- Et si tu me répondais, maintenant ?\n- Cette question aussi ne mérite pas de réponse.\n\nSur ces propos énigmatiques, Gladi émergea du sommeil. Le rêve était si réaliste qu'il lui resta longtemps à l'esprit. Afin de chasser ces pensées, Gladi enfila Mastra et commença à s'entraîner. Et il ne mit pas longtemps avant de comprendre les derniers mots du lion."
   },

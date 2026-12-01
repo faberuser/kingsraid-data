@@ -41,7 +41,7 @@
       "name": "Ultimativschlag!",
       "cost": "4",
       "cooldown": "20",
-      "description": "Sammle Energie, um die Gegnerfront zu durchbrechen und verursache dabei [ffc800]1573 + 1573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 690.6% von P.ATK[-] Körp. Schaden an allen Gegnern im Umkreis, sowie Betäubung für 3 Sek. Wenn der Gegner ein Boss ist, ignoriert dieser Effekt die VERT und der Schaden wird um 100 % erhöht.",
+      "description": "Sammle Energie, um die Gegnerfront zu durchbrechen und verursache dabei [ffc800]1573 + 1573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 690.6% von P.ATK[-] Körp. Schaden an allen Gegnern im Umkreis, sowie Betäubung für 3 Sek. Wenn der Gegner ein Boss ist, ignoriert dieser Effekt die VERT. Beim Töten eines Bosses wird der Cooldown dieses Skills um 10 Sek. verringert.",
       "thumbnail": "heroes/Gladi/skills/3.png"
     },
     "4": {
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Ist nur noch 1 Feind auf dem Schlachtfeld, wird der Schaden um 100 % erhöht.",
+          "effect": "Reduziert Cooldown um 2 Sek.",
           "thumbnail": "heroes/Gladi/perks/s1l.png"
         },
         "dark": {
@@ -98,7 +98,7 @@
       },
       "3": {
         "light": {
-          "effect": "Erhöht die Manakosten um 1 und den Schaden um 100 %.",
+          "effect": "Erhöht Schaden um 60 %.",
           "thumbnail": "heroes/Gladi/perks/s3l.png"
         },
         "dark": {
@@ -187,15 +187,15 @@
     },
     "3": {
       "name": "Lorbeerkranz des Champions",
-      "description": "[Ultimativschlag!] verringert Skill-Cooldown um 30 %, ignoriert feindliche Blockeffekte und erhöht den Schaden um {0} % bei jeder Aktivierung. Effekt kann sich bis zu max. 10-mal gestapelt werden.",
+      "description": "[Ultimativschlag!] verringert Skill-Cooldown um 30 %, ignoriert feindliche Blockeffekte und erhöht den Schaden um {0} % bei jeder Aktivierung. Effekt kann sich bis zu max. 15-mal gestapelt werden.",
       "value": {
         "0": {
-          "0": "4",
-          "1": "4.8",
-          "2": "5.8",
-          "3": "7",
-          "4": "8.4",
-          "5": "10"
+          "0": "8",
+          "1": "10",
+          "2": "12",
+          "3": "14",
+          "4": "17",
+          "5": "20"
         }
       },
       "thumbnail": "heroes/Gladi/ut/3.png",
@@ -219,14 +219,14 @@
     }
   },
   "sw": {
-    "requirement": "Wenn der Skill 3-mal verwendet wird, kann es aufgeladen und verwendet werden.",
+    "requirement": "Wenn der Skill 4-mal verwendet wird, kann es aufgeladen und verwendet werden.",
     "description": "Beschwört die Seele von Biestpranke, Mastra und fügt dem Gegner mit dem höchsten ANG [ffc800]300% von P.ATK[-] VERT-ignorierender Körp. Schaden zu. Zusätzlich wird der eigene ANG [64ffff]10[-] Sek. lang um [64ff64]50[-] % erhöht. Während der Wirkungsdauer wird der Schaden des [Ultimativschlag!] Skills um [64ff64]50[-] % erhöht und bei Aktivierung des [Es wird schmerzhaft!] Skills wird dem Gegner zus. [ffc800]200% von P.ATK[-] VERT-ignorierender Körp. Schaden zugefügt.",
     "cooldown": "20",
     "uses": "6",
     "thumbnail": "heroes/Gladi/sw.png",
     "advancement": {
       "1": "Während der Wirkungsdauer wird bei [Ultimativschlag!] Skill-Aktivierung dem Gegner, der kein Bossmonster ist, VERT-ignorierender Schaden zugefügt.",
-      "2": "Erhöht den Schaden um 100 % und ändert den Schaden-Boost des [Ultimativschlag!] Skills auf 100 %."
+      "2": "Erhöht den Schaden um 100 % und ändert den Schaden-Boost des [Ultimativschlag!] Skills auf 100 %. Bei Aktivierung werden 2000 Mana wiederhergestellt."
     },
     "story": "Obwohl Gladi eine große Belohnung für die Eroberung der Arena erhielt, machte er sich Sorgen um etwas. Gladi konnte nicht anders, als etwas Fremdes an Mastra zu spüren, der Waffe, die er als Zeichen eines Champions erhalten hatte. Anfangs dachte Gladi, dass es seine Fähigkeit war, die es ihm ermöglichte, Mastra frei zu verwenden, aber in einem Moment begann Gladi zu spüren, dass Mastra sich von selbst bewegte, um seiner Bewegung „zu entsprechen“. Gladi suchte die ganze Nacht nach der Antwort, schlief aber schließlich mit Mastra an seiner Seite ein.\nIn seinem Traum sah Gladi einen massiven Löwen, der ihn anstarrte. Gladi wusste nicht warum, aber er freute sich, den Löwen zu sehen. Als er jedoch mit der Hand winkte, reagierte der Löwe kalt.\n\n- Wie wagst du es, ein kleiner Schwächling, mich zu begrüßen?\n\nGladi war von der Antwort verwirrt und fragte den Löwen, was los sei. Wieder sagte der Löwe kalt: \"Ich muss deine Frage nicht beantworten.\" Gladi kämpfte mit dem Löwen, wütend auf den abweisenden Löwen, um seine Antwort zu hören. Nach einem langen Kampf gelang es Gladi, den Löwen zu besiegen.\n\n- Ich würde jetzt gerne eine Antwort hören.\n- Diese Frage muss ich auch nicht beantworten.\n\nNachdem er die mysteriöse Antwort des Löwen gehört hatte, erwachte Gladi aus dem Traum. Der Traum fühlte sich zu real an und das Nachbild hielt eine ganze Weile an. Gladi setzte Mastra auf und begann zu stoßen, um das Bild zu vergessen. Es dauerte jedoch nicht lange, bis Gladi die letzten Worte des Löwen verstanden hatte."
   },
