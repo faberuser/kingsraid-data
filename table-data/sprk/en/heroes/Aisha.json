@@ -48,7 +48,7 @@
       "name": "Mystic Boost",
       "cost": null,
       "cooldown": null,
-      "description": "Upon a Crit Hit, deals extra [ffc800]127 + 127 * Level Scaling(Skill Level) * Awakening Coefficient + 38.2% of M.ATK[-] M.DMG to the enemy.\nUpon using a Skill, increases Mana Recovery/Sec by 20% and Crit DMG by 14%. This effect stacks up to 10 times and is irremovable.",
+      "description": "Upon a Crit Hit, deals extra [ffc800]127 + 127 * Level Scaling(Skill Level) * Awakening Coefficient + 38.2% of M.ATK[-] M.DMG to the enemy.\nIf there is 1 enemy, DMG is increased by 40%.\nUpon using a Skill, increases Mana Recovery/Sec by 20% and Crit DMG by 14%. This effect stacks up to 10 times and is irremovable.",
       "thumbnail": "heroes/Aisha/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Aisha/perks/s2l.png"
         },
         "dark": {
-          "effect": "Mana cost is increased by 1 and DMG dealt to Non-Hero enemies is increased by 100%.",
+          "effect": "The mana cost of the Boosted Ray is doubled and the DMG increase is boosted from 100% to 200%.",
           "thumbnail": "heroes/Aisha/perks/s2d.png"
         }
       },
@@ -108,7 +108,7 @@
       },
       "4": {
         "light": {
-          "effect": "If there is 1 enemy, DMG is increased by 40%.",
+          "effect": "Recovers 20 Mana upon a Crit Hit.",
           "thumbnail": "heroes/Aisha/perks/s4l.png"
         },
         "dark": {
