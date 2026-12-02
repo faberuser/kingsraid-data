@@ -34,21 +34,21 @@
       "name": "Obsidian-Brüllen",
       "cost": "3",
       "cooldown": "15",
-      "description": "Erhöht ANG, alle VERT aller Verbündeter für [64ffff]15[-] Sek. um [ffc800]64 + 64 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-].\nVerursacht an allen Feinden [ffc800]572 + 572 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 361.5% von M.ATK[-] Mag. Schaden und verringert ihren ANG für [64ffff]15[-] Sek. um [ff6464]30 %[-].",
+      "description": "Erhöht ANG, alle VERT aller Verbündeter für [64ffff]15[-] Sek. um [ffc800]64 + 64 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-].\nVerursacht an allen Feinden [ffc800]572 + 572 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 361.5% von M.ATK[-] Mag. Schaden und verringert ihren ANG für [64ffff]15[-] Sek. um [ff6464]30 %[-] und ihre ANG-GESCHW. um [ff6464]300[-].",
       "thumbnail": "heroes/Neraxis/skills/2.png"
     },
     "3": {
       "name": "Atem der Zerstörung",
       "cost": "4",
       "cooldown": "20",
-      "description": "Verursacht [ffc800]6[-]-mal insgesamt [ffc800](154 + 154 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 89.6% von M.ATK) * 6[-] Mag. Schaden an Feinden in einem großen Bereich rund um das Ziel und verringert ihre Mag. VERT für [64ffff]15[-] Sek. um [ff6464]20 %[-]. Jeder Treffer betäubt den Fein für [64ffff]1[-] Sek.",
+      "description": "Verursacht [ffc800]6[-]-mal insgesamt [ffc800](154 + 154 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 89.6% von M.ATK) * 6[-] Mag. Schaden an Feinden in einem großen Bereich rund um das Ziel und verringert ihre Mag. VERT für [64ffff]15[-] Sek. um [ff6464]30 %[-]. Jeder Treffer betäubt den Fein für [64ffff]1[-] Sek.",
       "thumbnail": "heroes/Neraxis/skills/3.png"
     },
     "4": {
       "name": "Schwarzdrachenhaut",
       "cost": null,
       "cooldown": null,
-      "description": "Erhöht alle VERT um [ffc800]90 + 90 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und erleidet um [ff6464]15 %[-] weniger Körp. Schaden und Mag. Schaden.",
+      "description": "Erhöht alle VERT um [ffc800]90 + 90 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-].\nGewährt [Schwarzdrachenschuppe], wodurch die ANG-GESCHW. um 200 erhöht und der erlittene Schaden um 10 % verringert wird. Bei jedem geblockten Angriff wird dieser Effekt um 5 % verstärkt (max. 20-mal).",
       "thumbnail": "heroes/Neraxis/skills/4.png"
     }
   },
@@ -82,17 +82,17 @@
           "thumbnail": "heroes/Neraxis/perks/s1l.png"
         },
         "dark": {
-          "effect": "Erhöht den Mag. Schaden, den der getroffene Feind erleidet, für 10 Sek. um 25 %.",
+          "effect": "Verringert die Blockchance des getroffenen Feindes für 10 Sek. um 250. Ist das Ziel ein Boss, wird seine Blockchance stattdessen auf 0 gesetzt.",
           "thumbnail": "heroes/Neraxis/perks/s1d.png"
         }
       },
       "2": {
         "light": {
-          "effect": "Erhöht die Manakosten um 1 sowie den ANG und den VERT-Boost um 100 %.",
+          "effect": "Erhöht die Manakosten um 1 und hebt die positiven Effekte von allen Feinden auf.",
           "thumbnail": "heroes/Neraxis/perks/s2l.png"
         },
         "dark": {
-          "effect": "Verringert die ANG-GESCHW. des getroffenen Feindes für 15 Sek. um 300.",
+          "effect": "Erhöht den Schaden, den alle Verbündeten Bossen zufügen, für 15 Sek. um 8 %. Gegen [Drachen]-Feinde wird dieser Effekt verdreifacht.",
           "thumbnail": "heroes/Neraxis/perks/s2d.png"
         }
       },
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Neraxis/perks/s3l.png"
         },
         "dark": {
-          "effect": "Verändert die Mag. VERT-Reduktion auf 30 %.",
+          "effect": "Ändert die Mag. VERT-Reduktion zu einer Erhöhung des erlittenen Mag. Schadens um 30 %.",
           "thumbnail": "heroes/Neraxis/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "ANG-GESCHW. wird um 300 erhöht.",
+          "effect": "Alle Effekte von [Schwarzdrachenschuppe] gelten auch für den Verbündeten mit dem höchsten ANG.",
           "thumbnail": "heroes/Neraxis/perks/s4l.png"
         },
         "dark": {
-          "effect": "Wenn die TP unter 50 % fallen, werden die Skilleffekte um 50 % erhöht.",
+          "effect": "50 % der Effekte von [Schwarzdrachenschuppe] gelten auch für alle Verbündeten.",
           "thumbnail": "heroes/Neraxis/perks/s4d.png"
         }
       }
@@ -123,22 +123,22 @@
         "thumbnail": "heroes/Neraxis/perks/light.png"
       },
       "dark": {
-        "effect": "Verringert zu Beginn jedes Kampfes 60 Sek. lang den Schaden, den Feinde, die keine Helden sind, an allen Verbündeten außer Neraxis verursachen, um 5 % und verringert den erhaltenen Schaden um 5 %. Dieser Effekt kann bis zu 3-mal gestapelt werden und kann nicht entfernt werden.",
+        "effect": "Erhöht zu Beginn jedes Kampfes den Schaden, den alle Verbündeten außer Neraxis Feinden zufügen, die keine Helden sind, um 7 % und verringert ihren erlittenen Schaden um 7 %. Dieser Effekt kann bis zu 2-mal gestapelt werden und kann nicht entfernt werden.",
         "thumbnail": "heroes/Neraxis/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Tosender Drachenschlund, Acravita",
-    "description": "Verursacht an 2 zufälligen Feinden nach {0} normalen Angriffen Mag. Schaden in Höhe von 100% des ANG, betäubt sie für 0.5 Sek. und erhält für 10 Sek. „Sturm von Neraxis“. Erhöht während der Wirkungsdauer von „Sturm von Neraxis“ die Körp. VERT aller Verbündeten um {1}% der Körp. VERT des Wirkers sowie die Mag. VERT um {2}% der Mag. VERT des Wirkers. Erhöht auch den ANG um {3}%.",
+    "description": "Erhält zu Beginn des Kampfes „Sturm von Neraxis“. Erhöht die Körp. VERT aller Verbündeten um {0}% der Körp. VERT des Wirkers, die Mag. VERT um {1}% der Mag. VERT des Wirkers, den Krit. Schaden um {2} % und die PRÄZ um {3}. Verursacht nach 25 Angriffen (inklusive Skills) am Ziel 2-mal zusätzlichen Mag. Schaden in Höhe von 100% des ANG, hebt seine positiven Effekte auf und betäubt es für 0.5 Sek.",
     "value": {
       "0": {
-        "0": "20",
-        "1": "19",
-        "2": "18",
-        "3": "17",
-        "4": "16",
-        "5": "15"
+        "0": "4",
+        "1": "4.8",
+        "2": "5.7",
+        "3": "6.9",
+        "4": "8.3",
+        "5": "10"
       },
       "1": {
         "0": "4",
@@ -149,20 +149,20 @@
         "5": "10"
       },
       "2": {
-        "0": "4",
-        "1": "4.8",
-        "2": "5.7",
-        "3": "6.9",
-        "4": "8.3",
-        "5": "10"
+        "0": "24",
+        "1": "28",
+        "2": "32",
+        "3": "40",
+        "4": "48",
+        "5": "60"
       },
       "3": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "170",
+        "4": "210",
+        "5": "250"
       }
     },
     "thumbnail": "heroes/Neraxis/uw.png",
@@ -171,7 +171,7 @@
   "uts": {
     "1": {
       "name": "Patrone der Schwarzen Blitze",
-      "description": "[Schwarze Blitzklaue] stellt bei jedem Treffer 100 Mana wieder her und erhöht alle eigenen VERT. 10 Sek. lang um {0} %.",
+      "description": "[Schwarze Blitzklaue] stellt bei jedem Treffer 100 Mana wieder her und erhöht den von getroffenen Gegnern erlittenen Mag. Schaden 10 Sek. lang um {0} %.",
       "value": {
         "0": {
           "0": "10",
@@ -187,7 +187,7 @@
     },
     "2": {
       "name": "Erinnerungen des blauen Gottdrachens",
-      "description": "[Obsidian-Brüllen] erhöht bei der Verwendung den VERT-Boost von Verbündeten um {0} % und hebt die positiven Effekte von allen Feinden auf.",
+      "description": "[Obsidian-Brüllen] erhöht bei der Verwendung den VERT-Boost von Verbündeten um {0} % und hebt die negativen Effekte von sich selbst auf.",
       "value": {
         "0": {
           "0": "20",
@@ -219,15 +219,15 @@
     },
     "4": {
       "name": "Ashen Nova",
-      "description": "[Schwarzdrachenhaut] stellt alle 10 Sek. 1 Mana-Kugel wieder her, während sich bei allen Verbündeten die Blockchance für 5 Sek. um {0} erhöht.",
+      "description": "[Schwarzdrachenhaut] stellt alle 10 Sek. 1 Mana-Kugel wieder her, während sich bei allen Verbündeten die Blockchance für 10 Sek. um {0} erhöht.",
       "value": {
         "0": {
-          "0": "200",
-          "1": "240",
-          "2": "290",
-          "3": "350",
-          "4": "420",
-          "5": "500"
+          "0": "80",
+          "1": "100",
+          "2": "120",
+          "3": "140",
+          "4": "170",
+          "5": "200"
         }
       },
       "thumbnail": "heroes/Neraxis/ut/4.png",
@@ -235,14 +235,14 @@
     }
   },
   "sw": {
-    "requirement": "Pro Sekunde und pro zugefügten Schaden wird sie geladen und bei 80 Ladungen kann es verwendet werden.",
-    "description": "Beschwört die Seele von Tosender Drachenschlund, Acravita und fügt den Gegnern an der Front basierend auf die eigenen VERT [ffc800]30 * (M.DEF + P.DEF) / 2 + 0% von M.ATK[-] Mag. Schaden zu. Zusätzlich werden die Gegner [64ffff]4[-] Sek. lang betäubt und für [64ffff]10[-] Sek. wird der gegn. ANG um [ff6464]35[-] % verringert.",
-    "cooldown": "18",
+    "requirement": "Wird pro Sekunde geladen und kann bei 15 Ladungen verwendet werden.",
+    "description": "Beschwört die Seele von Tosender Drachenschlund, Acravita und fügt den Gegnern an der Front basierend auf die eigenen VERT [ffc800]30 * (M.DEF + P.DEF) / 2 + 0% von M.ATK[-] Mag. Schaden zu. Zusätzlich werden die Gegner [64ffff]4[-] Sek. lang betäubt und für [64ffff]10[-] Sek. wird der gegn. ANG um [ff6464]35[-] % verringert. Hebt die positiven Effekte getroffener Gegner auf und belegt sie für 15 Sek. mit [Fluch von Acravita]. Gegner unter [Fluch von Acravita] können keine positiven Effekte erhalten und erleiden 20 % mehr Schaden. Dieser Effekt kann entfernt werden.",
+    "cooldown": "24",
     "uses": "5",
     "thumbnail": "heroes/Neraxis/sw.png",
     "advancement": {
-      "1": "Positive Effekte aller Gegner in Reichweite werden entfernt.",
-      "2": "Verwendungsbedingungen werden auf 50 geändert und 10 Sek. lang wird der erhaltene Mag. Schaden getroffener Gegner um 25 % erhöht."
+      "1": "Gewährt bei Aktivierung allen Verbündeten für 15 Sek. [Segen von Acravita], der den an Feinden verursachten Schaden um 10 % erhöht. Gegen [Drachen]-Feinde wird dieser Effekt verdreifacht. Dieser Effekt kann entfernt werden.",
+      "2": "[Segen von Acravita] erhöht außerdem den Krit. Schaden aller Verbündeten um 60 %."
     },
     "story": "Der Drache, der die Rolle als Stimmer der Welt spielt, hat normalerweise eine mächtige Kraft. Wenn dieser Drache stirbt und zu einer Seele wird, hat er eine stärkere Macht als die der normalen Seelen. Unter ihnen gibt es auch Wesen, die Drachenseelen in Acravita verinnerlicht haben. Er hielt den starken Groll und Fluch der Seelen der Schwarzdrachen in sich. Je stärker der Zorn der rachsüchtigen Geister wird, desto größer wird der Groll in Acravita. Mit der Zeit wurde es zu einer beängstigenden Waffe, und die Leute um ihn herum machten sich Sorgen um Neraxis. Aber Neraxis war es egal und sagte den rachsüchtigen Geistern, sie sollten sich vor ihn knien, weil Acravita seine ist. Er ist jung, aber immer noch ein Schwarzdrache. Sein Ego ist höher als jeder andere. Und dank des guten Beispiels von Armata lernte er, seine Arroganz zu mildern. Die Konfrontation zwischen dem jungen Schwarzdrachen und den rachsüchtigen Geistern des Schwarzdrachen über die Führung der Waffe war intensiv. Aber Neraxis, der sich gut vorbereitet hat, hat gewonnen. Jetzt verstärken die rachsüchtigen Geister der Schwarzdrachen den Donner und töten die Feinde als Anreiz für Neraxis."
   },
