@@ -27,21 +27,21 @@
       "name": "Grüne Naturmelodie",
       "cost": "2",
       "cooldown": "28",
-      "description": "Heilt 8-mal insgesamt [ffc800](152 + 152 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 80% von M.ATK) * 8[-] TP aller Verbündeten und verringert 8 Sek. lang den erhaltenen Schaden aller Verbündete um [ff6464]35[-] %. Die Heilungsrate erhöht sich um 100 % und der Schadenverringerungs-Effekt ändert sich auf [ff6464]70[-] %, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird.",
+      "description": "Heilt 8-mal insgesamt [ffc800](152 + 152 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 80% von M.ATK) * 8[-] TP aller Verbündeten und verringert 12 Sek. lang den erhaltenen Schaden aller Verbündete um [ff6464]35[-] %. Die Heilungsrate erhöht sich um 100 % und der Schadenverringerungs-Effekt ändert sich auf [ff6464]70[-] %, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird.",
       "thumbnail": "heroes/Shea/skills/1.png"
     },
     "2": {
       "name": "Blauer Windgesang",
       "cost": "3",
       "cooldown": "28",
-      "description": "Regeneriert 8-mal insgesamt [ffc800]640[-] MP aller Verbündeten, stellt [ffc800]190 + 190 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 100% von M.ATK[-] TP eines Ziels mit max. MP wieder und reduziert die Massenkontroll-Wirkungsdauer 8 Sek. lang um [ff6464]50[-] %. Die MP-Regeneration und Heilungsrate erhöhen sich um 50 % und alle Verbündeten sind 8 Sek. lang immun gegenüber Massenkontrolle, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird.",
+      "description": "Regeneriert 8-mal insgesamt [ffc800]640[-] MP aller Verbündeten, stellt [ffc800]190 + 190 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 100% von M.ATK[-] TP eines Ziels mit max. MP wieder und reduziert die Massenkontroll-Wirkungsdauer 12 Sek. lang um [ff6464]50[-] %. Die MP-Regeneration und Heilungsrate erhöhen sich um 50 % und alle Verbündeten sind 12 Sek. lang immun gegenüber Massenkontrolle, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird.",
       "thumbnail": "heroes/Shea/skills/2.png"
     },
     "3": {
       "name": "Roter Leidenschaftstanz",
       "cost": "3",
       "cooldown": "28",
-      "description": "Fügt 8-mal allen Feinden insgesamt [ffc800](103 + 103 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 54.6% von M.ATK) * 8[-] Mag. Schaden zu und erhöht ANG aller Verbündeten 8 Sek. lang um [ff6464]300 + 300 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Der Schaden und ANG-Boost erhöhen sich um 100 %, und gleichzeitig werden die Buffs aller Feinde entfernt, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird.",
+      "description": "Fügt 8-mal allen Feinden insgesamt [ffc800](103 + 103 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 54.6% von M.ATK) * 8[-] Mag. Schaden zu und erhöht ANG aller Verbündeten 12 Sek. lang um [ff6464]300 + 300 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Der Schaden und ANG-Boost erhöhen sich um 100 %, und gleichzeitig werden die Buffs aller Feinde entfernt, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird. Alle Gegner erleiden für 12 Sek. 15 % mehr Schaden. Wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird, erhöht sich außerdem 12 Sek. lang der Schaden aller Verbündeten gegen Bosse um 20 %.",
       "thumbnail": "heroes/Shea/skills/3.png"
     },
     "4": {
@@ -82,7 +82,7 @@
           "thumbnail": "heroes/Shea/perks/s1l.png"
         },
         "dark": {
-          "effect": "Erhöht 8 Sek. lang den Schaden aller Verbündete gegen Feinde, die keine Helden sind, um 20 %.",
+          "effect": "Wenn diese Fähigkeit unter [Trance] aktiviert wird, ist der Verbündete mit dem höchsten ANG 1 Sek. lang immun gegen Schaden.",
           "thumbnail": "heroes/Shea/perks/s1d.png"
         }
       },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Shea/perks/s2l.png"
         },
         "dark": {
-          "effect": "Erhöht den ANG-GESCHW. aller Verbündeten für 8 Sek. um 250.",
+          "effect": "Die MP-Regeneration und Heilungsrate dieser Fähigkeit erhöhen sich um 100 %.",
           "thumbnail": "heroes/Shea/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Shea/perks/s3l.png"
         },
         "dark": {
-          "effect": "Alle Gegner erleiden für 8 Sek. 15 % mehr Schaden.",
+          "effect": "Erhöht 12 Sek. lang den Schaden aller Verbündete gegen Feinde, die keine Helden sind, um 20 %.",
           "thumbnail": "heroes/Shea/perks/s3d.png"
         }
       },
@@ -112,7 +112,7 @@
           "thumbnail": "heroes/Shea/perks/s4l.png"
         },
         "dark": {
-          "effect": "Wenn [Trance] aktiviert wird, wird statt die Heilungsrate von Verbündeten Feinden Mag. Schaden zugefügt und ihre VERT 10 Sek. lang um 20 % verringert.",
+          "effect": "Wenn [Trance] aktiviert wird, wird die VERT aller Feinde 12 Sek. lang um 20 % verringert.",
           "thumbnail": "heroes/Shea/perks/s4d.png"
         }
       }
@@ -163,15 +163,15 @@
   "uts": {
     "1": {
       "name": "Blume des Lebens",
-      "description": "[Grüne Naturmelodie] erhöht die Heilungsrate um 50 % und den Massenkontroll-Widerstand des Ziels 8 Sek. lang um {0}.",
+      "description": "[Grüne Naturmelodie] erhöht die Heilungsrate um 50 % und die Blockchance des Ziels 12 Sek. lang um {0}.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "200",
+          "1": "240",
+          "2": "290",
+          "3": "350",
+          "4": "420",
+          "5": "500"
         }
       },
       "thumbnail": "heroes/Shea/ut/1.png",
@@ -179,7 +179,7 @@
     },
     "2": {
       "name": "Windblume",
-      "description": "[Blauer Windgesang] erhöht 8 Sek. lang die PRÄZ um 250 und stellt jedes Mal {0} MP her, wenn ein Verbündeter einen Skill einsetzt.",
+      "description": "[Blauer Windgesang] erhöht 12 Sek. lang die PRÄZ und ANG-GESCHW. aller Verbündeten um 250 und stellt jedes Mal {0} MP her, wenn ein Verbündeter einen Skill einsetzt.",
       "value": {
         "0": {
           "0": "160",
@@ -195,7 +195,7 @@
     },
     "3": {
       "name": "Feenkrone",
-      "description": "[Roter Leidenschaftstanz] bei Wirkung werden Feinde 2 Sek. lang zum Schweigen gebracht und Krit. Schaden aller Verbündeter ist während der Wirkungsdauer um {0} % erhöht.",
+      "description": "[Roter Leidenschaftstanz] bei Wirkung werden Feinde 2 Sek. lang zum Schweigen gebracht und Krit. Schaden aller Verbündeter ist 12 Sek. lang um {0} % erhöht.",
       "value": {
         "0": {
           "0": "20",
@@ -227,8 +227,8 @@
     }
   },
   "sw": {
-    "requirement": "Wenn der Skill 7-mal verwendet wird, kann es aufgeladen und verwendet werden.",
-    "description": "Beschwört [64ffff]20[-] Sek. lang die Seele von Bezaubernde Melodie, Schwanheite und erhöht den ANG aller Verbündeten um [64ff64]25[-] % und die VERT um [64ff64]25[-] %. Stellt jede Sek. [ffc800]100[-] eigene MP wieder.",
+    "requirement": "Wenn der Skill 6-mal verwendet wird, kann es aufgeladen und verwendet werden.",
+    "description": "Beschwört [64ffff]20[-] Sek. lang die Seele von Bezaubernde Melodie, Schwanheite und erhöht den ANG aller Verbündeten um [64ff64]25[-] % und die VERT um [64ff64]25[-] %. Stellt jede Sek. [ffc800]100[-] eigene MP wieder. Bei der Beschwörung wird sofort [fa96fa][Trance][-] aktiviert.",
     "cooldown": "30",
     "uses": "6",
     "thumbnail": "heroes/Shea/sw.png",

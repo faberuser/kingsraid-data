@@ -27,21 +27,21 @@
       "name": "Mélodie de la nature verte",
       "cost": "2",
       "cooldown": "28",
-      "description": "Restaure un total de [ffc800](152 + 152 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 80% de M.ATK) * 8[-] PV à tous les alliés en 8 reprises et réduit les DEG reçus par tous les alliés de [ff6464]35[-]% pendant 8 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente les soins de cette compétence de 100% et modifie la réduction des DEG à [ff6464]70[-]%.",
+      "description": "Restaure un total de [ffc800](152 + 152 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 80% de M.ATK) * 8[-] PV à tous les alliés en 8 reprises et réduit les DEG reçus par tous les alliés de [ff6464]35[-]% pendant 12 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente les soins de cette compétence de 100% et modifie la réduction des DEG à [ff6464]70[-]%.",
       "thumbnail": "heroes/Shea/skills/1.png"
     },
     "2": {
       "name": "Chant du vent bleu",
       "cost": "3",
       "cooldown": "28",
-      "description": "Restaure un total de [ffc800]640[-] PM à tous les alliés en 8 reprises et restaure [ffc800]190 + 190 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 100% de M.ATK[-] PV de la cible dont les PM sont déjà au max, et réduit la durée des Contrôles de [ff6464]50[-]% pendant 8 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente la récupération des PM et les soins de cette compétence de 50%, et confère à tous les alliés une immunité aux Contrôles pendant 8 sec.",
+      "description": "Restaure un total de [ffc800]640[-] PM à tous les alliés en 8 reprises et restaure [ffc800]190 + 190 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 100% de M.ATK[-] PV de la cible dont les PM sont déjà au max, et réduit la durée des Contrôles de [ff6464]50[-]% pendant 12 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente la récupération des PM et les soins de cette compétence de 50%, et confère à tous les alliés une immunité aux Contrôles pendant 12 sec.",
       "thumbnail": "heroes/Shea/skills/2.png"
     },
     "3": {
       "name": "Danse de la passion rouge",
       "cost": "3",
       "cooldown": "28",
-      "description": "Inflige un total de [ffc800](103 + 103 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 54.6% de M.ATK) * 8[-] DEG M à tous les ennemis à 8 reprises et augmente l'ATQ de tous les alliés de [ff6464]300 + 300 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] pendant 8 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente les DEG et l'augmentation d'ATQ de cette compétence de 100% et dissipe en continu l'effet positif de tous les ennemis.",
+      "description": "Inflige un total de [ffc800](103 + 103 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 54.6% de M.ATK) * 8[-] DEG M à tous les ennemis à 8 reprises et augmente l'ATQ de tous les alliés de [ff6464]300 + 300 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] pendant 12 sec. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente les DEG et l'augmentation d'ATQ de cette compétence de 100% et dissipe en continu l'effet positif de tous les ennemis. Les ennemis subissent 15% de dégâts supplémentaires pendant 12 secondes. En utilisant la compétence à l'état de [fa96fa][Transe][-], augmente aussi les DEG infligés aux Boss par tous les alliés de 20% pendant 12 sec.",
       "thumbnail": "heroes/Shea/skills/3.png"
     },
     "4": {
@@ -82,7 +82,7 @@
           "thumbnail": "heroes/Shea/perks/s1l.png"
         },
         "dark": {
-          "effect": "Augmente les DEG infligés par tous les alliés à l'ennemi non-Héros de 20% pendant 8 sec.",
+          "effect": "En utilisant la compétence à l'état de [Transe], l'allié à l'ATQ la plus élevée devient immunisé contre les DEG pendant 1 sec.",
           "thumbnail": "heroes/Shea/perks/s1d.png"
         }
       },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Shea/perks/s2l.png"
         },
         "dark": {
-          "effect": "Augmente la Vitesse d'ATQ des alliés de 250 pendant 8 secondes.",
+          "effect": "Augmente la récupération des PM et les soins de cette compétence de 100%.",
           "thumbnail": "heroes/Shea/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Shea/perks/s3l.png"
         },
         "dark": {
-          "effect": "Les ennemis subissent 15% de dégâts supplémentaires pendant 8 secondes.",
+          "effect": "Augmente les DEG infligés par tous les alliés à l'ennemi non-Héros de 20% pendant 12 sec.",
           "thumbnail": "heroes/Shea/perks/s3d.png"
         }
       },
@@ -112,7 +112,7 @@
           "thumbnail": "heroes/Shea/perks/s4l.png"
         },
         "dark": {
-          "effect": "À l'état de [Transe], inflige à tous les ennemis des DEG M à hauteur des soins qui auraient dû être donnés aux alliés, sans toutefois les soigner. De plus, réduit la DEF de 20% pendant 10 sec.",
+          "effect": "À l'entrée dans l'état de [Transe], réduit la DEF de tous les ennemis de 20% pendant 12 sec.",
           "thumbnail": "heroes/Shea/perks/s4d.png"
         }
       }
@@ -163,15 +163,15 @@
   "uts": {
     "1": {
       "name": "Fleur de la vie",
-      "description": "[Mélodie de la nature verte] Accélère les soins de 50 % et augmente la résistance aux contrôles de la cible de {0} points pendant 8 sec.",
+      "description": "[Mélodie de la nature verte] Accélère les soins de 50 % et augmente le Blocage de la cible de {0} points pendant 12 sec.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "200",
+          "1": "240",
+          "2": "290",
+          "3": "350",
+          "4": "420",
+          "5": "500"
         }
       },
       "thumbnail": "heroes/Shea/ut/1.png",
@@ -179,7 +179,7 @@
     },
     "2": {
       "name": "Fleur venteuse",
-      "description": "[Chant du vent bleu] Augmente la Précision de 250 pendant 8 sec et récupère {0} PM chaque fois qu'un allié utilise une compétence.",
+      "description": "[Chant du vent bleu] Augmente la Précision et la Vitesse d'ATQ de tous les alliés de 250 pendant 12 sec et récupère {0} PM chaque fois qu'un allié utilise une compétence.",
       "value": {
         "0": {
           "0": "160",
@@ -195,7 +195,7 @@
     },
     "3": {
       "name": "Couronne de fée",
-      "description": "[Danse de la Passion Rouge] Applique Silence pendant 2 sec sur les ennemis et les DEG Crit de tous les alliés sont augmentés de {0}% pendant la durée de la compétence.",
+      "description": "[Danse de la Passion Rouge] Applique Silence pendant 2 sec sur les ennemis et les DEG Crit de tous les alliés sont augmentés de {0}% pendant 12 sec.",
       "value": {
         "0": {
           "0": "20",
@@ -227,8 +227,8 @@
     }
   },
   "sw": {
-    "requirement": "Utilisez les compétences du Héros 7 fois pour recharger l'âme avant de pouvoir l'utiliser.",
-    "description": "Invoque l'âme de Schwanheite, la Mélodie charmante, pendant [64ffff]20[-] sec, ce qui augmente l'ATQ de tous les alliés de [64ff64]25[-]% et leur DEF de [64ff64]25[-]%. Récupère toutes les sec [ffc800]100[-] de ses PM.",
+    "requirement": "Utilisez les compétences du Héros 6 fois pour recharger l'âme avant de pouvoir l'utiliser.",
+    "description": "Invoque l'âme de Schwanheite, la Mélodie charmante, pendant [64ffff]20[-] sec, ce qui augmente l'ATQ de tous les alliés de [64ff64]25[-]% et leur DEF de [64ff64]25[-]%. Récupère toutes les sec [ffc800]100[-] de ses PM. À l'invocation, entre immédiatement dans l'état de [fa96fa][Transe][-].",
     "cooldown": "30",
     "uses": "6",
     "thumbnail": "heroes/Shea/sw.png",

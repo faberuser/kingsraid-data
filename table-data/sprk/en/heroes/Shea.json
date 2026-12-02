@@ -27,21 +27,21 @@
       "name": "Green Nature's Melody",
       "cost": "2",
       "cooldown": "28",
-      "description": "Heals all allies' HP by a total of [ffc800](152 + 152 * Level Scaling(Skill Level) * Awakening Coefficient + 80% of M.ATK) * 8[-] over 8 times, and reduces All DMG all allies take by [ff6464]35[-]% for 8 sec. If used during [fa96fa][Trance][-] state, this Skill's Heal Rate increases by 100% and changes the DMG Reduction effect to [ff6464]70[-]%.",
+      "description": "Heals all allies' HP by a total of [ffc800](152 + 152 * Level Scaling(Skill Level) * Awakening Coefficient + 80% of M.ATK) * 8[-] over 8 times, and reduces All DMG all allies take by [ff6464]35[-]% for 12 sec. If used during [fa96fa][Trance][-] state, this Skill's Heal Rate increases by 100% and changes the DMG Reduction effect to [ff6464]70[-]%.",
       "thumbnail": "heroes/Shea/skills/1.png"
     },
     "2": {
       "name": "Blue Wind's Song",
       "cost": "3",
       "cooldown": "28",
-      "description": "Recovers all allies' Mana by a total of [ffc800]640[-] over 8 times, heals HP of a target with max Mana by [ffc800]190 + 190 * Level Scaling(Skill Level) * Awakening Coefficient + 100% of M.ATK[-], and reduces the duration of CC effects by [ff6464]50[-]% for 8 sec. If used during [fa96fa][Trance][-] state, this Skill's Mana Recovery and Heal Rate increase by 50%, and all allies gain immunity to CC for 8 sec.",
+      "description": "Recovers all allies' Mana by a total of [ffc800]640[-] over 8 times, heals HP of a target with max Mana by [ffc800]190 + 190 * Level Scaling(Skill Level) * Awakening Coefficient + 100% of M.ATK[-], and reduces the duration of CC effects by [ff6464]50[-]% for 12 sec. If used during [fa96fa][Trance][-] state, this Skill's Mana Recovery and Heal Rate increase by 50%, and all allies gain immunity to CC for 12 sec.",
       "thumbnail": "heroes/Shea/skills/2.png"
     },
     "3": {
       "name": "Dance of Red Passion",
       "cost": "3",
       "cooldown": "28",
-      "description": "Deals a total of [ffc800](103 + 103 * Level Scaling(Skill Level) * Awakening Coefficient + 54.6% of M.ATK) * 8[-] M.DMG to all enemies over 8 times, and increases ATK of all allies by [ff6464]300 + 300 * Level Scaling(Skill Level) * Awakening Coefficient[-] for 8 sec. If used during [fa96fa][Trance][-] state, this Skill's DMG and ATK Boost increase by 100%, and continuously dispels all enemies' positive effects.",
+      "description": "Deals a total of [ffc800](103 + 103 * Level Scaling(Skill Level) * Awakening Coefficient + 54.6% of M.ATK) * 8[-] M.DMG to all enemies over 8 times, and increases ATK of all allies by [ff6464]300 + 300 * Level Scaling(Skill Level) * Awakening Coefficient[-] for 12 sec. If used during [fa96fa][Trance][-] state, this Skill's DMG and ATK Boost increase by 100%, and continuously dispels all enemies' positive effects. All enemies take 15% more DMG for 12 seconds. If used during [fa96fa][Trance][-] state, also increases all allies' DMG dealt to Bosses by 20% for 12 sec.",
       "thumbnail": "heroes/Shea/skills/3.png"
     },
     "4": {
@@ -82,7 +82,7 @@
           "thumbnail": "heroes/Shea/perks/s1l.png"
         },
         "dark": {
-          "effect": "Increases all allies' DMG dealt to Non-Hero enemies by 20% for 8 sec.",
+          "effect": "If used during [Trance] state, the ally with the highest ATK becomes immune to DMG for 1 sec.",
           "thumbnail": "heroes/Shea/perks/s1d.png"
         }
       },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Shea/perks/s2l.png"
         },
         "dark": {
-          "effect": "Increases ATK Spd of all allies by 250 for 8 seconds.",
+          "effect": "This Skill's Mana Recovery and Heal Rate increase by 100%.",
           "thumbnail": "heroes/Shea/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Shea/perks/s3l.png"
         },
         "dark": {
-          "effect": "All enemies take 15% more DMG for 8 seconds.",
+          "effect": "Increases all allies' DMG dealt to Non-Hero enemies by 20% for 12 sec.",
           "thumbnail": "heroes/Shea/perks/s3d.png"
         }
       },
@@ -112,7 +112,7 @@
           "thumbnail": "heroes/Shea/perks/s4l.png"
         },
         "dark": {
-          "effect": "Instead of healing allies, Shea deals M.DMG equal to Heal Rate to all enemies and reduces their All DEF by 20% for 10 sec when she enters [Trance] state.",
+          "effect": "When Shea enters [Trance] state, reduces all enemies' All DEF by 20% for 12 sec.",
           "thumbnail": "heroes/Shea/perks/s4d.png"
         }
       }
@@ -163,15 +163,15 @@
   "uts": {
     "1": {
       "name": "Flower of Life",
-      "description": "[Green Nature's Melody] Increases Heal Rate by 50%, and for 8 sec, increases the target's CC Resist by {0}.",
+      "description": "[Green Nature's Melody] Increases Heal Rate by 50%, and for 12 sec, increases the target's All Block by {0}.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "200",
+          "1": "240",
+          "2": "290",
+          "3": "350",
+          "4": "420",
+          "5": "500"
         }
       },
       "thumbnail": "heroes/Shea/ut/1.png",
@@ -179,7 +179,7 @@
     },
     "2": {
       "name": "Windy Flower",
-      "description": "[Blue Wind's Song] Increases ACC by 250 for 8 sec and recovers {0} MP every time an ally uses a skill.",
+      "description": "[Blue Wind's Song] Increases ACC and ATK Spd of all allies by 250 for 12 sec and recovers {0} MP every time an ally uses a skill.",
       "value": {
         "0": {
           "0": "160",
@@ -195,7 +195,7 @@
     },
     "3": {
       "name": "Fairy's Crown",
-      "description": "[Dance of Red Passion] Upon activation, enemies are inflicted with Silence for 2 sec, and all allies' Crit DMG is increased by {0}% for the duration of skill.",
+      "description": "[Dance of Red Passion] Upon activation, enemies are inflicted with Silence for 2 sec, and all allies' Crit DMG is increased by {0}% for 12 sec.",
       "value": {
         "0": {
           "0": "20",
@@ -227,8 +227,8 @@
     }
   },
   "sw": {
-    "requirement": "Charges up upon using Skills 7 times.",
-    "description": "Summons the soul of Charming Melody, Schwanheite for [64ffff]20[-] sec, increasing all allies' ATK by [64ff64]25[-]%, DEF by [64ff64]25[-]%, and recovering own Mana by [ffc800]100[-] every sec.",
+    "requirement": "Charges up upon using Skills 6 times.",
+    "description": "Summons the soul of Charming Melody, Schwanheite for [64ffff]20[-] sec, increasing all allies' ATK by [64ff64]25[-]%, DEF by [64ff64]25[-]%, and recovering own Mana by [ffc800]100[-] every sec. Upon summoning, instantly enters [fa96fa][Trance][-] state.",
     "cooldown": "30",
     "uses": "6",
     "thumbnail": "heroes/Shea/sw.png",
