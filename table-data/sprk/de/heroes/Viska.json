@@ -27,7 +27,7 @@
       "name": "Zeit zum Essen!",
       "cost": "2",
       "cooldown": "8",
-      "description": "Fügt Feinden in Reichw. [ffc800]573 + 573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 363.3% von M.ATK[-] Mag. Schaden zu und verringert ihre ANG 10 Sek. lang um [ff6464]25[-] %, während die eigene ANG um [64ff64]180 + 180 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] steigt. Ist der Held im Besitz von 3 Seelen, wird der Feind für 3 Sek. gefesselt.",
+      "description": "Fügt Feinden in Reichw. [ffc800]573 + 573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 363.3% von M.ATK[-] Mag. Schaden zu und fesselt sie 3 Sek. lang. Verringert ihre ANG 10 Sek. lang um [ff6464]25[-] %, während die eigene ANG um [64ff64]225 + 225 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] steigt. Mit 2 oder mehr Seelen erhält der Held 15 Sek. lang einen Stapel [Seelenschmaus], der pro Stapel jede Sek. 0,1 % der max. LP wiederherstellt. [Seelenschmaus] kann bis zu 5-mal gestapelt und entfernt werden.",
       "thumbnail": "heroes/Viska/skills/1.png"
     },
     "2": {
@@ -41,7 +41,7 @@
       "name": "Ich reiß' dich in Stücke!",
       "cost": "4",
       "cooldown": "13",
-      "description": "Fügt Feinden in einem großen, kreisförmigen Gebiet [ffc800]1023 + 1023 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 448.8% von M.ATK[-] Mag. Schaden zu und betäubt sie für 3 Sek. Sind 5 Seelen im Besitz, werden alle Seelen verbraucht und der Cooldown-Timer zurückgesetzt.",
+      "description": "Zieht Feinde in der Nähe heran und fügt dann Feinden in einem großen, kreisförmigen Gebiet [ffc800]1023 + 1023 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 448.8% von M.ATK[-] Mag. Schaden zu und betäubt sie für 3 Sek. Feinde, die keine Helden sind, erleiden einen zusätzlichen Treffer Mag. Schaden in Höhe von 1023 (steigt mit der Skillstufe) + 300 % der Mag. ANG. Jeder Treffer stellt 150 Mana wieder her. Sind 5 Seelen im Besitz, werden alle Seelen verbraucht und der Cooldown-Timer zurückgesetzt.",
       "thumbnail": "heroes/Viska/skills/3.png"
     },
     "4": {
@@ -56,7 +56,7 @@
     "1": {
       "II": "Erhöht Schaden um 10 %.",
       "III": "Erhöht Schaden um 15 %.",
-      "IV": "Erhöht ANG-Boost um 25 %."
+      "IV": "Erhöht Schaden um 25 %."
     },
     "2": {
       "II": "Erhöht Schaden um 10 %.",
@@ -66,7 +66,7 @@
     "3": {
       "II": "Erhöht Schaden um 10 %.",
       "III": "Erhöht Schaden um 15 %.",
-      "IV": "Feinde in Reichw. werden herangezogen, bevor der Skill verwendet wird."
+      "IV": "Erhöht Schaden um 25 %."
     },
     "4": {
       "II": "Erhöht Schaden und Heilungsrate um 10 %.",
@@ -78,11 +78,11 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Reduziert Cooldown um 4 Sek. für 1 extra Mana.",
+          "effect": "Die ANG-Verringerung getroffener Feinde steigt auf 35 %.",
           "thumbnail": "heroes/Viska/perks/s1l.png"
         },
         "dark": {
-          "effect": "Seelenbedingung für Gefesselt-Effekt aufgehoben.",
+          "effect": "[Seelenschmaus] stellt keine LP mehr wieder her, sondern pro Stapel jede Sek. 80 Mana.",
           "thumbnail": "heroes/Viska/perks/s1d.png"
         }
       },
@@ -98,11 +98,11 @@
       },
       "3": {
         "light": {
-          "effect": "Kann aktiviert werden, ohne die 5 Seelen zu konsumieren.",
+          "effect": "Bei nur 1 Feind ignoriert der Schaden die VERT.",
           "thumbnail": "heroes/Viska/perks/s3l.png"
         },
         "dark": {
-          "effect": "Verringert die Manakosten um 1.",
+          "effect": "Erhöht Schaden bei jeder Nutzung um 10 %. Effekt kann bis zu max. 10-mal gestapelt werden.",
           "thumbnail": "heroes/Viska/perks/s3d.png"
         }
       },
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Viska/perks/light.png"
       },
       "dark": {
-        "effect": "Für jede Seele im Besitz werden Krit. Chance um 50 und Krit. Schaden um 30 % erhöht.",
+        "effect": "Für jede Seele im Besitz werden Krit. Chance um 50 und Krit. Schaden um 30 % erhöht. Zudem steigt die Massenkontroll-Resistenz pro Seele um 150.",
         "thumbnail": "heroes/Viska/perks/dark.png"
       }
     }
@@ -179,15 +179,15 @@
     },
     "3": {
       "name": "Seele des Riesendämons",
-      "description": "[Ich reiß' dich in Stücke!] gewährt Massenkontroll-Immunität für die Dauer des Skills und erhöht Schaden bei jeder Nutzung um {0} %. Effekt kann sich bis zu max. 10-mal gestapelt werden.",
+      "description": "[Ich reiß' dich in Stücke!] gewährt Massenkontroll-Immunität für die Dauer des Skills und verringert die ANG getroffener Feinde 10 Sek. lang um {0} %.",
       "value": {
         "0": {
-          "0": "4",
-          "1": "4.8",
-          "2": "5.8",
-          "3": "7",
-          "4": "8.4",
-          "5": "10"
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "17",
+          "4": "21",
+          "5": "25"
         }
       },
       "thumbnail": "heroes/Viska/ut/3.png",
@@ -195,15 +195,15 @@
     },
     "4": {
       "name": "Symbol der Völlerei",
-      "description": "[Lecker, Seelen!] erhöht die MP beim Erhalt einer Seele um {0}. Jeder Stapel Seele gewährt 70 Massenkontrolle-PRÄZ.",
+      "description": "[Lecker, Seelen!] Für jede Seele im Besitz steigt der Schaden gegen Feinde, die keine Helden sind, um {0} % und das ANG-Tempo um 100.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.4",
+          "4": "4.2",
+          "5": "5"
         }
       },
       "thumbnail": "heroes/Viska/ut/4.png",
@@ -213,12 +213,12 @@
   "sw": {
     "requirement": "Für 20 Sek. wird es aufgeladen und kann verwendet werden.",
     "description": "Beschwört [64ffff]10[-] Sek. lang die Seele von Alptraumkralle, Kitrax und verringert den erhaltenen Schaden für [64ffff]1[-] Seele im Besitz um [ff6464]6[-] %. Pro Sek. werden TP in Höhe von [ffc800]1[-] % der max. TP und [ffc800]50[-] MP regeneriert. Danach wird den frontal stehenden Gegnern [ffc800]300% von M.ATK[-] Mag. Schaden zugefügt und die getroffenen Ziele werden für [64ffff]4[-] Sek. versteinert. Wenn die Anzahl der Seelen [64ffff]5[-] beträgt, wird das Cooldown aller Viska-Skills zurückgesetzt.",
-    "cooldown": "25",
+    "cooldown": "20",
     "uses": "5",
     "thumbnail": "heroes/Viska/sw.png",
     "advancement": {
-      "1": "Die Versteinerungsdauer wird um 3 Sek. erhöht und der erhaltene Mag. Schaden des getroffenen Ziels wird 10 Sek. lang um 30 % erhöht.",
-      "2": "Während der Wirkungsdauer wird der Schaden des Ich reiß' dich in Stücke!-Skills um 100 % erhöht."
+      "1": "Die Versteinerungsdauer wird um 3 Sek. erhöht und während der Wirkungsdauer werden keine Seelen verbraucht.",
+      "2": "Bei jeder Nutzung wird der Schaden des Ich reiß' dich in Stücke!-Skills dauerhaft um 75 % erhöht."
     },
     "story": "Kitrax, die Königin des Alptraums, ist eine böse Kreatur, die die Grenze zwischen Realität und Traum überschreitet und nach Angst sucht.\nEs gibt viele Menschen, die sie fürchten, sogar unter den Dämonen.\nAber Viska war anders.\nFür Viska ist Angst das, was sie überwinden sollte, nicht das, was sie fürchten muss.\nAlso besiegte Viska ihre Angst im direkten Kampf mit Kitrax und bekam die Macht.\n\nDanach wurde Viska eine Form der Angst unter den Dämonen. Sie nutzte ihre neue Kraft, wie sie wollte, und war böser als Kitrax.\nEs gab also weniger Dämonen, die gegen sie kämpfen würden.\n\nViska ist das egal.\nEs könnte ein Weg sein, die Starken auszusuchen. Der Feind, der die Angst vor Kitrax überwinden und kämpfen würde, ist derjenige, den sie akzeptieren kann.\nUnd die Schwachen, die den Albtraum nie überwinden konnten, sind es nicht wert, zu kämpfen.\n\nAlso aß sie die starken Dämonen, ergriff Kräfte und überwand die Grenze.\nSie wurde eine große Dämonin und ein Wesen, das mit dem Dämonenkönig übereinstimmt ..."
   },
