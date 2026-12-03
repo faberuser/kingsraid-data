@@ -41,14 +41,14 @@
       "name": "Roter Leidenschaftstanz",
       "cost": "3",
       "cooldown": "28",
-      "description": "Fügt 8-mal allen Feinden insgesamt [ffc800](103 + 103 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 54.6% von M.ATK) * 8[-] Mag. Schaden zu und erhöht ANG aller Verbündeten 12 Sek. lang um [ff6464]300 + 300 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Der Schaden und ANG-Boost erhöhen sich um 100 %, und gleichzeitig werden die Buffs aller Feinde entfernt, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird. Alle Gegner erleiden für 12 Sek. 15 % mehr Schaden. Wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird, erhöht sich außerdem 12 Sek. lang der Schaden aller Verbündeten gegen Bosse um 20 %.",
+      "description": "Fügt 8-mal allen Feinden insgesamt [ffc800](103 + 103 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 54.6% von M.ATK) * 8[-] Mag. Schaden zu und erhöht ANG aller Verbündeten 12 Sek. lang um [ff6464]300 + 300 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Der Schaden und ANG-Boost erhöhen sich um 100 %, und gleichzeitig werden die Buffs aller Feinde entfernt, wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird. Wenn diese Fähigkeit unter [fa96fa][Trance][-] aktiviert wird, erhöht sich außerdem 12 Sek. lang der Schaden aller Verbündeten gegen Bosse um 20 %.",
       "thumbnail": "heroes/Shea/skills/3.png"
     },
     "4": {
       "name": "Trance",
       "cost": null,
       "cooldown": null,
-      "description": "Am Ende des Skills wird 1 weitere [fa96fa][Bezaubernde Aufführung][-] gestapelt. Erreicht [fa96fa][Bezaubernde Aufführung][-] 3 Stapel, so wird der nächste Skill aktiviert und [fa96fa][Bezaubernde Aufführung][-] beschworen. Dabei werden [ffc800]501 + 501 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 264% von M.ATK[-] TP aller Verbündeten wiederhergestellt und der Wirker wird [64ffff]12[-] Sek. lang unter [fa96fa][Trance][-] versetzt. [fa96fa][Bezaubernde Aufführung][-] und [fa96fa][Trance][-] können nicht entfernt werden.",
+      "description": "Am Ende des Skills wird 1 weitere [fa96fa][Bezaubernde Aufführung][-] gestapelt. Erreicht [fa96fa][Bezaubernde Aufführung][-] 3 Stapel, so wird der nächste Skill aktiviert und [fa96fa][Bezaubernde Aufführung][-] beschworen. Dabei werden [ffc800]501 + 501 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 264% von M.ATK[-] TP aller Verbündeten wiederhergestellt und der Wirker wird [64ffff]12[-] Sek. lang unter [fa96fa][Trance][-] versetzt. [fa96fa][Bezaubernde Aufführung][-] und [fa96fa][Trance][-] können nicht entfernt werden. Wenn [fa96fa][Trance][-] aktiviert wird, erhöht sich 12 Sek. lang der Schaden aller Verbündeten gegen Feinde, die keine Helden sind, um 20 %.",
       "thumbnail": "heroes/Shea/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Shea/perks/s2l.png"
         },
         "dark": {
-          "effect": "Die MP-Regeneration und Heilungsrate dieser Fähigkeit erhöhen sich um 100 %.",
+          "effect": "Die Heilungsrate dieser Fähigkeit erhöht sich um 100 %.",
           "thumbnail": "heroes/Shea/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Shea/perks/s3l.png"
         },
         "dark": {
-          "effect": "Erhöht 12 Sek. lang den Schaden aller Verbündete gegen Feinde, die keine Helden sind, um 20 %.",
+          "effect": "Alle Gegner erleiden für 12 Sek. 15 % mehr Schaden.",
           "thumbnail": "heroes/Shea/perks/s3d.png"
         }
       },

@@ -41,14 +41,14 @@
       "name": "Dance of Red Passion",
       "cost": "3",
       "cooldown": "28",
-      "description": "Deals a total of [ffc800](103 + 103 * Level Scaling(Skill Level) * Awakening Coefficient + 54.6% of M.ATK) * 8[-] M.DMG to all enemies over 8 times, and increases ATK of all allies by [ff6464]300 + 300 * Level Scaling(Skill Level) * Awakening Coefficient[-] for 12 sec. If used during [fa96fa][Trance][-] state, this Skill's DMG and ATK Boost increase by 100%, and continuously dispels all enemies' positive effects. All enemies take 15% more DMG for 12 seconds. If used during [fa96fa][Trance][-] state, also increases all allies' DMG dealt to Bosses by 20% for 12 sec.",
+      "description": "Deals a total of [ffc800](103 + 103 * Level Scaling(Skill Level) * Awakening Coefficient + 54.6% of M.ATK) * 8[-] M.DMG to all enemies over 8 times, and increases ATK of all allies by [ff6464]300 + 300 * Level Scaling(Skill Level) * Awakening Coefficient[-] for 12 sec. If used during [fa96fa][Trance][-] state, this Skill's DMG and ATK Boost increase by 100%, and continuously dispels all enemies' positive effects. If used during [fa96fa][Trance][-] state, also increases all allies' DMG dealt to Bosses by 20% for 12 sec.",
       "thumbnail": "heroes/Shea/skills/3.png"
     },
     "4": {
       "name": "Trance",
       "cost": null,
       "cooldown": null,
-      "description": "After Skill is used, Shea gains 1 stack of [fa96fa][Blissful Performance][-]. If Shea uses her next Skill when she has 3 stacks of [fa96fa][Blissful Performance][-], Shea consumes [fa96fa][Blissful Performance][-] and heals HP of all allies by [ffc800]501 + 501 * Level Scaling(Skill Level) * Awakening Coefficient + 264% of M.ATK[-] and enters [fa96fa][Trance][-] state for [64ffff]12[-] sec. [fa96fa][Blissful Performance][-] and [fa96fa][Trance][-] are irremovable.",
+      "description": "After Skill is used, Shea gains 1 stack of [fa96fa][Blissful Performance][-]. If Shea uses her next Skill when she has 3 stacks of [fa96fa][Blissful Performance][-], Shea consumes [fa96fa][Blissful Performance][-] and heals HP of all allies by [ffc800]501 + 501 * Level Scaling(Skill Level) * Awakening Coefficient + 264% of M.ATK[-] and enters [fa96fa][Trance][-] state for [64ffff]12[-] sec. [fa96fa][Blissful Performance][-] and [fa96fa][Trance][-] are irremovable. When Shea enters [fa96fa][Trance][-] state, increases all allies' DMG dealt to Non-Hero enemies by 20% for 12 sec.",
       "thumbnail": "heroes/Shea/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Shea/perks/s2l.png"
         },
         "dark": {
-          "effect": "This Skill's Mana Recovery and Heal Rate increase by 100%.",
+          "effect": "This Skill's Heal Rate increases by 100%.",
           "thumbnail": "heroes/Shea/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Shea/perks/s3l.png"
         },
         "dark": {
-          "effect": "Increases all allies' DMG dealt to Non-Hero enemies by 20% for 12 sec.",
+          "effect": "All enemies take 15% more DMG for 12 seconds.",
           "thumbnail": "heroes/Shea/perks/s3d.png"
         }
       },
