@@ -27,7 +27,7 @@
       "name": "Zeit zum Essen!",
       "cost": "2",
       "cooldown": "8",
-      "description": "Fügt Feinden in Reichw. [ffc800]573 + 573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 363.3% von M.ATK[-] Mag. Schaden zu und fesselt sie 3 Sek. lang. Verringert ihre ANG 10 Sek. lang um [ff6464]25[-] %, während die eigene ANG um [64ff64]225 + 225 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] steigt. Mit 2 oder mehr Seelen erhält der Held 15 Sek. lang einen Stapel [Seelenschmaus], der pro Stapel jede Sek. 0,1 % der max. LP wiederherstellt. [Seelenschmaus] kann bis zu 5-mal gestapelt und entfernt werden.",
+      "description": "Fügt Feinden in Reichw. [ffc800]573 + 573 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 363.3% von M.ATK[-] Mag. Schaden zu. Verringert ihre ANG 10 Sek. lang um [ff6464]25[-] %, während die eigene ANG um [64ff64]225 + 225 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] steigt. Mit 2 oder mehr Seelen werden sie 3 Sek. lang gefesselt. Der Held erhält 18 Sek. lang einen Stapel [Seelenschmaus], der pro Stapel jede Sek. 75 Mana wiederherstellt. [Seelenschmaus] kann bis zu 5-mal gestapelt und entfernt werden. Mit 1 oder mehr Seelen werden 500 Mana wiederhergestellt.",
       "thumbnail": "heroes/Viska/skills/1.png"
     },
     "2": {
@@ -41,14 +41,14 @@
       "name": "Ich reiß' dich in Stücke!",
       "cost": "4",
       "cooldown": "13",
-      "description": "Zieht Feinde in der Nähe heran und fügt dann Feinden in einem großen, kreisförmigen Gebiet [ffc800]1023 + 1023 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 448.8% von M.ATK[-] Mag. Schaden zu und betäubt sie für 3 Sek. Feinde, die keine Helden sind, erleiden einen zusätzlichen Treffer Mag. Schaden in Höhe von 1023 (steigt mit der Skillstufe) + 300 % der Mag. ANG. Jeder Treffer stellt 150 Mana wieder her. Sind 5 Seelen im Besitz, wird der Cooldown-Timer zurückgesetzt.",
+      "description": "Zieht Feinde in der Nähe heran und fügt dann Feinden in einem großen, kreisförmigen Gebiet [ffc800]1023 + 1023 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 448.8% von M.ATK[-] Mag. Schaden zu und betäubt sie für 3 Sek. Feinde, die keine Helden sind, erleiden einen zusätzlichen Treffer Mag. Schaden in Höhe von 1023 (steigt mit der Skillstufe) + 448,8 % der Mag. ANG. Jeder Treffer stellt 150 Mana wieder her. Sind 5 Seelen im Besitz, wird der Cooldown-Timer zurückgesetzt.",
       "thumbnail": "heroes/Viska/skills/3.png"
     },
     "4": {
       "name": "Lecker, Seelen!",
       "cost": null,
       "cooldown": null,
-      "description": "Gegner, die mit Viskas Skills angegriffen werden, verlieren Seelen. Bei jeder verlorenen Seele erleidet das Ziel [ffc800]85 + 85 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 52.7% von M.ATK[-] zusätzlichen Mag. Schaden und für jede gesammelte Seele, werden Viskas TP um [64ff64]169 + 169 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 105.5% von M.ATK[-] geheilt und Mana um 300 wiederaufgefüllt. Seelen bestehen solange, bis sie genutzt werden, können nicht abgewehrt und kan bis zu 5-mal gestapelt werden.",
+      "description": "Gegner, die mit Viskas Skills angegriffen werden, verlieren Seelen. Bei jeder verlorenen Seele erleidet das Ziel [ffc800]85 + 85 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 52.7% von M.ATK[-] zusätzlichen Mag. Schaden und für jede gesammelte Seele, werden Viskas TP um [64ff64]169 + 169 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 105.5% von M.ATK[-] geheilt und Mana um 300 wiederaufgefüllt. Seelen bestehen solange, bis sie genutzt werden, können nicht abgewehrt und kan bis zu 5-mal gestapelt werden. Gibt es nur 1 Feind, wird der Schaden an Feinden, die keine Helden sind, um 20 % erhöht.",
       "thumbnail": "heroes/Viska/skills/4.png"
     }
   },
@@ -78,11 +78,11 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Die ANG-Verringerung getroffener Feinde steigt auf 35 %.",
+          "effect": "Bei 5 Stapeln [Seelenschmaus] wird dessen Mana-Wiederherstellung verdoppelt und das ANG-Tempo um 400 erhöht.",
           "thumbnail": "heroes/Viska/perks/s1l.png"
         },
         "dark": {
-          "effect": "[Seelenschmaus] stellt keine LP mehr wieder her, sondern pro Stapel jede Sek. 80 Mana.",
+          "effect": "Getroffene Feinde können 2 Sek. lang kein Mana wiederherstellen.",
           "thumbnail": "heroes/Viska/perks/s1d.png"
         }
       },
@@ -98,7 +98,7 @@
       },
       "3": {
         "light": {
-          "effect": "Bei nur 1 Feind ignoriert der Schaden die VERT.",
+          "effect": "Verringert die Manakosten um 1. Jeder Treffer verringert das Mana von Feinden, die keine Helden sind, um 500.",
           "thumbnail": "heroes/Viska/perks/s3l.png"
         },
         "dark": {
@@ -147,15 +147,15 @@
   "uts": {
     "1": {
       "name": "Leckere Erinnerung",
-      "description": "[Zeit zum Essen!] erhöht den Schaden um 50 %. Das Ziel kann {0} Sek. lang kein Mana regenerieren.",
+      "description": "[Zeit zum Essen!] Erhöht den Schaden um {0} %, und getroffene Feinde erleiden 10 Sek. lang 20 % mehr Mag. Schaden.",
       "value": {
         "0": {
-          "0": "1",
-          "1": "1.2",
-          "2": "1.4",
-          "3": "1.7",
-          "4": "2.1",
-          "5": "2.5"
+          "0": "20",
+          "1": "24",
+          "2": "29",
+          "3": "35",
+          "4": "42",
+          "5": "50"
         }
       },
       "thumbnail": "heroes/Viska/ut/1.png",
@@ -212,12 +212,12 @@
   },
   "sw": {
     "requirement": "Für 20 Sek. wird es aufgeladen und kann verwendet werden.",
-    "description": "Beschwört [64ffff]10[-] Sek. lang die Seele von Alptraumkralle, Kitrax und verringert den erhaltenen Schaden für [64ffff]1[-] Seele im Besitz um [ff6464]6[-] %. Pro Sek. werden TP in Höhe von [ffc800]1[-] % der max. TP und [ffc800]50[-] MP regeneriert. Danach wird den frontal stehenden Gegnern [ffc800]300% von M.ATK[-] Mag. Schaden zugefügt und die getroffenen Ziele werden für [64ffff]4[-] Sek. versteinert. Wenn die Anzahl der Seelen [64ffff]5[-] beträgt, wird das Cooldown aller Viska-Skills zurückgesetzt.",
+    "description": "Beschwört [64ffff]10[-] Sek. lang die Seele von Alptraumkralle, Kitrax und verringert den erhaltenen Schaden für [64ffff]1[-] Seele im Besitz um [ff6464]6[-] %. Pro Sek. werden TP in Höhe von [ffc800]1[-] % der max. TP und [ffc800]50[-] MP regeneriert. Danach wird den frontal stehenden Gegnern [ffc800]300% von M.ATK[-] Mag. Schaden zugefügt und die getroffenen Ziele werden für [64ffff]4[-] Sek. versteinert. Wenn die Anzahl der Seelen [64ffff]5[-] beträgt, wird das Cooldown aller Viska-Skills zurückgesetzt. Bei Einsatz erhält der Held 3 Stapel [Seelenschmaus].",
     "cooldown": "20",
     "uses": "5",
     "thumbnail": "heroes/Viska/sw.png",
     "advancement": {
-      "1": "Die Versteinerungsdauer wird um 3 Sek. erhöht und während der Wirkungsdauer werden keine Seelen verbraucht.",
+      "1": "Die Dauer von [Seelenschmaus] wird um 5 Sek. verlängert, und für die Dauer des Skills wird der verursachte Schaden pro Seele um 5 % erhöht.",
       "2": "Bei jeder Nutzung wird der Schaden des Ich reiß' dich in Stücke!-Skills dauerhaft um 75 % erhöht."
     },
     "story": "Kitrax, die Königin des Alptraums, ist eine böse Kreatur, die die Grenze zwischen Realität und Traum überschreitet und nach Angst sucht.\nEs gibt viele Menschen, die sie fürchten, sogar unter den Dämonen.\nAber Viska war anders.\nFür Viska ist Angst das, was sie überwinden sollte, nicht das, was sie fürchten muss.\nAlso besiegte Viska ihre Angst im direkten Kampf mit Kitrax und bekam die Macht.\n\nDanach wurde Viska eine Form der Angst unter den Dämonen. Sie nutzte ihre neue Kraft, wie sie wollte, und war böser als Kitrax.\nEs gab also weniger Dämonen, die gegen sie kämpfen würden.\n\nViska ist das egal.\nEs könnte ein Weg sein, die Starken auszusuchen. Der Feind, der die Angst vor Kitrax überwinden und kämpfen würde, ist derjenige, den sie akzeptieren kann.\nUnd die Schwachen, die den Albtraum nie überwinden konnten, sind es nicht wert, zu kämpfen.\n\nAlso aß sie die starken Dämonen, ergriff Kräfte und überwand die Grenze.\nSie wurde eine große Dämonin und ein Wesen, das mit dem Dämonenkönig übereinstimmt ..."

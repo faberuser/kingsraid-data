@@ -27,7 +27,7 @@
       "name": "Meal Time!!",
       "cost": "2",
       "cooldown": "8",
-      "description": "Deals [ffc800]573 + 573 * Level Scaling(Skill Level) * Awakening Coefficient + 363.3% of M.ATK[-] M.DMG to frontal enemies in range and shackles them for 3 sec. For 10 sec, Hit enemies' ATK is reduced by [ff6464]25[-]% and own ATK is increased by [64ff64]225 + 225 * Level Scaling(Skill Level) * Awakening Coefficient[-]. If used while holding 2 or more stacks of Soul, gains a [Soul Treat] stack for 15 sec, recovering HP equal to 0.1% of own Max HP every sec per stack. [Soul Treat] stacks up to 5 times and can be dispelled.",
+      "description": "Deals [ffc800]573 + 573 * Level Scaling(Skill Level) * Awakening Coefficient + 363.3% of M.ATK[-] M.DMG to frontal enemies in range. For 10 sec, Hit enemies' ATK is reduced by [ff6464]25[-]% and own ATK is increased by [64ff64]225 + 225 * Level Scaling(Skill Level) * Awakening Coefficient[-]. If used while holding 2 or more stacks of Soul, shackles them for 3 sec. Gains a [Soul Treat] stack for 18 sec, recovering 75 Mana every sec per stack. [Soul Treat] stacks up to 5 times and can be dispelled. If used while holding 1 or more stacks of Soul, recovers 500 Mana.",
       "thumbnail": "heroes/Viska/skills/1.png"
     },
     "2": {
@@ -41,14 +41,14 @@
       "name": "I'll Rip You to Pieces!!",
       "cost": "4",
       "cooldown": "13",
-      "description": "Pulls in nearby enemies, then deals [ffc800]1023 + 1023 * Level Scaling(Skill Level) * Awakening Coefficient + 448.8% of M.ATK[-] M.DMG to enemies in a wide surrounding area and inflicts Stun for 3 sec. Enemies that are not Heroes take an extra hit of M.DMG equal to 1023 (increases with Skill Level) + 300% of M.ATK. Each hit recovers 150 Mana. If used while holding 5 stacks of Soul, resets the cooldown of this skill.",
+      "description": "Pulls in nearby enemies, then deals [ffc800]1023 + 1023 * Level Scaling(Skill Level) * Awakening Coefficient + 448.8% of M.ATK[-] M.DMG to enemies in a wide surrounding area and inflicts Stun for 3 sec. Enemies that are not Heroes take an extra hit of M.DMG equal to 1023 (increases with Skill Level) + 448.8% of M.ATK. Each hit recovers 150 Mana. If used while holding 5 stacks of Soul, resets the cooldown of this skill.",
       "thumbnail": "heroes/Viska/skills/3.png"
     },
     "4": {
       "name": "Yummy Souls!",
       "cost": null,
       "cooldown": null,
-      "description": "Enemies attacked with Viska's skills lose Souls. Upon losing their Soul, targets take [ffc800]85 + 85 * Level Scaling(Skill Level) * Awakening Coefficient + 52.7% of M.ATK[-] extra M.DMG, and per each soul stacked, Viska's HP is healed by [64ff64]169 + 169 * Level Scaling(Skill Level) * Awakening Coefficient + 105.5% of M.ATK[-] and Mana is healed by 300. Souls last until they are used, can't be dispelled and can be stacked up to 5 times max.",
+      "description": "Enemies attacked with Viska's skills lose Souls. Upon losing their Soul, targets take [ffc800]85 + 85 * Level Scaling(Skill Level) * Awakening Coefficient + 52.7% of M.ATK[-] extra M.DMG, and per each soul stacked, Viska's HP is healed by [64ff64]169 + 169 * Level Scaling(Skill Level) * Awakening Coefficient + 105.5% of M.ATK[-] and Mana is healed by 300. Souls last until they are used, can't be dispelled and can be stacked up to 5 times max. If there is only 1 enemy, DMG dealt to Non-Hero enemies is increased by 20%.",
       "thumbnail": "heroes/Viska/skills/4.png"
     }
   },
@@ -78,11 +78,11 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Hit enemies' ATK reduction is increased to 35%.",
+          "effect": "At 5 stacks of [Soul Treat], its Mana recovery is doubled and ATK Spd is increased by 400.",
           "thumbnail": "heroes/Viska/perks/s1l.png"
         },
         "dark": {
-          "effect": "[Soul Treat] no longer recovers HP. Instead, recovers 80 Mana every sec per stack.",
+          "effect": "Makes hit enemies unable to recover Mana for 2 sec.",
           "thumbnail": "heroes/Viska/perks/s1d.png"
         }
       },
@@ -98,7 +98,7 @@
       },
       "3": {
         "light": {
-          "effect": "If there is 1 enemy, DMG ignores DEF.",
+          "effect": "Reduces Mana Cost by 1. Each hit reduces the Mana of enemies that are not Heroes by 500.",
           "thumbnail": "heroes/Viska/perks/s3l.png"
         },
         "dark": {
@@ -147,15 +147,15 @@
   "uts": {
     "1": {
       "name": "Yummy Memory",
-      "description": "[Meal Time!!] Increases DMG by 50%, and makes the target unable to recover Mana for {0} sec.",
+      "description": "[Meal Time!!] Increases DMG by {0}%, and hit enemies take 20% increased M.DMG for 10 sec.",
       "value": {
         "0": {
-          "0": "1",
-          "1": "1.2",
-          "2": "1.4",
-          "3": "1.7",
-          "4": "2.1",
-          "5": "2.5"
+          "0": "20",
+          "1": "24",
+          "2": "29",
+          "3": "35",
+          "4": "42",
+          "5": "50"
         }
       },
       "thumbnail": "heroes/Viska/ut/1.png",
@@ -212,12 +212,12 @@
   },
   "sw": {
     "requirement": "Charges up over 20 sec.",
-    "description": "Summons the Soul of Nightmare Fang, Kitrax for [64ffff]10[-] sec. For every [64ffff]1[-] stack of Soul owned, takes [ff6464]6[-]% reduced DMG, recovering HP equal to [ffc800]1[-]% of own Max HP and [ffc800]50[-] Mana every sec. Afterward, deals [ffc800]300% of M.ATK[-] M.DMG to enemies in a wide frontal range and petrifies the hit targets for [64ffff]4[-] sec. If Viska has [64ffff]5[-] Souls, Cooldown of all Skills will reset.",
+    "description": "Summons the Soul of Nightmare Fang, Kitrax for [64ffff]10[-] sec. For every [64ffff]1[-] stack of Soul owned, takes [ff6464]6[-]% reduced DMG, recovering HP equal to [ffc800]1[-]% of own Max HP and [ffc800]50[-] Mana every sec. Afterward, deals [ffc800]300% of M.ATK[-] M.DMG to enemies in a wide frontal range and petrifies the hit targets for [64ffff]4[-] sec. If Viska has [64ffff]5[-] Souls, Cooldown of all Skills will reset. Upon use, gains 3 stacks of [Soul Treat].",
     "cooldown": "20",
     "uses": "5",
     "thumbnail": "heroes/Viska/sw.png",
     "advancement": {
-      "1": "Increases the duration of Petrification by 3 sec, and Souls are not consumed for the duration of the skill.",
+      "1": "Increases the duration of [Soul Treat] by 5 sec, and for the duration of the skill, DMG dealt is increased by 5% per each stacked Soul.",
       "2": "Upon every use, permanently increases the DMG of I’ll rip you to pieces!! by 75%."
     },
     "story": "Kitrax, the queen of nightmare, was an evil being who phased between the reality and dreams, and feasted upon fear.\nEven among the Demons, there were many who feared her and refused to confront her.\nViska however, was different. To her, fear was something to conquer, not to be afraid of.\nThat is why Viska challenged Kitrax face to face, crushed her fear, and annexed her strength.\n\nAfter this day, Viska became a subject of fear among the Demons.\nShe abused her newly-acquired power, and became someone even more vicious than Kitrax.\nOver time, the number of Demons who would face Viska in the Pandemonium surely diminished.\n\nBut Viska did not care.\nTo her, it was one of the means to find those strong enough to confront her.\nViska wished to fight an opponent who can overcome even the fear of Kitrax,\nnot the worthless ones who cannot even overcome that nightmare.\n\nViska continued to feast the Demons who challenged her, and it is told that\nshe surpassed the limit after accumulating enough strength, and gradually turned into a great demon deserving of a title: Dark Lord."
