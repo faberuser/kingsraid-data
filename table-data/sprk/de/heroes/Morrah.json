@@ -27,28 +27,28 @@
       "name": "Wütende Kraft",
       "cost": "2",
       "cooldown": "6",
-      "description": "Verursacht im Bereich 3 * (56 + 56 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((434 + 17 * Stapel) / 10)% von M.ATK) Magieschaden, wirft Gegner zu Boden und belegt sie mit 3 Flammenstapeln. Für 15 Sek. verursacht jeder normale Angriff 34 + 34 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((261 + 10 * Stapel) / 10)% von M.ATK Magieschaden und 1 Flammenstapel. Pro Stapel steigt der Schaden um 2%. Jeder Stapel verursacht eigenen Magieschaden und senkt die Heilungsrate um 1%.",
+      "description": "Verursacht im Bereich 3 * (56 + 56 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((434 + 17 * Stapel) / 10)% von M.ATK) Magieschaden, wirft Gegner zu Boden und belegt sie mit 3 Flammenstapeln. Für 15 Sek. erhöht sich die ANG-GESCHW. um 150 und jeder normale Angriff verursacht 34 + 34 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((261 + 10 * Stapel) / 10)% von M.ATK Magieschaden und 1 Flammenstapel. Pro Stapel steigt der Schaden um 2%. Jeder Stapel verursacht eigenen Magieschaden und senkt die Heilungsrate um 1%.",
       "thumbnail": "heroes/Morrah/skills/1.png"
     },
     "2": {
       "name": "Höllenfeuer",
       "cost": "3",
       "cooldown": "12",
-      "description": "Erhöht für 20 Sek. die Magieabwehr aller Verbündeten um 33 + 33 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient und ihre magische Blockchance um 250. Belegt außerdem alle 1 Sek. nahe Gegner mit 1 Flammenstapel.",
+      "description": "Erhöht für 22 Sek. die Magieabwehr aller Verbündeten um 33 + 33 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient, ihre magische Blockchance um 250 und ihre Heilungsrate um 20%. Belegt außerdem alle 1 Sek. nahe Gegner mit 1 Flammenstapel.",
       "thumbnail": "heroes/Morrah/skills/2.png"
     },
     "3": {
       "name": "Lavaausbruch",
       "cost": "3",
       "cooldown": "20",
-      "description": "Fügt Gegnern im Bereich 3 * (253 + 253 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((1957 + 52 * Stapel) / 10)% von M.ATK) Magieschaden zu und wirft sie zu Boden. Jeder Flammenstapel erhöht den Schaden um 2%.",
+      "description": "Fügt Gegnern im Bereich 3 * (253 + 253 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + ((1957 + 26 * Stapel) / 10)% von M.ATK) Magieschaden zu und stellt die TP aller Verbündeten um 12% des verursachten Schadens wieder her. Jeder Flammenstapel erhöht Schaden und Heilung um 1%.",
       "thumbnail": "heroes/Morrah/skills/3.png"
     },
     "4": {
       "name": "Feuerschlag",
       "cost": null,
       "cooldown": "1",
-      "description": "Verursacht beim Blocken 104 + 104 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 78% von M.ATK Magieschaden an Gegnern im Bereich und belegt sie mit 3 Flammenstapel.",
+      "description": "Verleiht sich zu Beginn des ersten Kampfes [Drachenritter-Kommandant], wodurch erlittener Magieschaden um 5% sinkt und die eigenen max. TP um 5% steigen. Dieser Effekt kann nicht entfernt werden. Verursacht beim Blocken 104 + 104 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 78% von M.ATK Magieschaden an Gegnern im Bereich und belegt sie mit 2 Flammenstapeln.",
       "thumbnail": "heroes/Morrah/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Erhöht die ANG-GESCHW. 15 Sek. lang um 200.",
+          "effect": "Erhöht die Magieabwehr 10 Sek. lang um 10 %.",
           "thumbnail": "heroes/Morrah/perks/s1l.png"
         },
         "dark": {
@@ -88,31 +88,31 @@
       },
       "2": {
         "light": {
-          "effect": "Erhöht Mag. Blockchance um 20 %.",
+          "effect": "Gewährt allen Verbündeten 5 Sek. lang einen Schild in Höhe von 10 % der eigenen max. TP.",
           "thumbnail": "heroes/Morrah/perks/s2l.png"
         },
         "dark": {
-          "effect": "Fügt Feinden in Reichw. Schaden basierend auf der eigenen Mag. VERT zu, während Höllenfeuer aktiv ist.",
+          "effect": "Verringert während der Wirkungsdauer den Schaden, den alle Verbündeten von Bossen erleiden, um 7 %.",
           "thumbnail": "heroes/Morrah/perks/s2d.png"
         }
       },
       "3": {
         "light": {
-          "effect": "Erhöht Schaden um 40 %.",
+          "effect": "Betäubt 1 Sek. lang und erhöht die Heilmenge um 50 %.",
           "thumbnail": "heroes/Morrah/perks/s3l.png"
         },
         "dark": {
-          "effect": "Heilt die eigene TP um 40 % des verursachten Schadens.",
+          "effect": "Entfernt negative Effekte von allen Verbündeten.",
           "thumbnail": "heroes/Morrah/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Erhöht die eigene Mag. VERT um 5 % mit jedem Block. Kann bis zu 10-mal gestapelt werden.",
+          "effect": "Erhöht beim Blocken 5 Sek. lang die Magieabwehr aller Verbündeten um 5 % der eigenen Magieabwehr.",
           "thumbnail": "heroes/Morrah/perks/s4l.png"
         },
         "dark": {
-          "effect": "Ziele mit mehr als 100 Flammen-Stapeln erleiden 40 % mehr Mag. Schaden.",
+          "effect": "Die durch [Drachenritter-Kommandant] gewährten Effekte werden verdoppelt.",
           "thumbnail": "heroes/Morrah/perks/s4d.png"
         }
       }
@@ -123,30 +123,22 @@
         "thumbnail": "heroes/Morrah/perks/light.png"
       },
       "dark": {
-        "effect": "Schaden für Flammen-Stapel ist um 100 % erhöht, max. Kumulation wurde auf 120 geändert.",
+        "effect": "Verleiht dem Verbündeten mit dem höchsten ANG [Drachenvertrauen], wodurch sein ANG um 3 % der eigenen Magieabwehr steigt. Der verbundene Verbündete stellt zusätzlich 50 % der von Morrah gewirkten Heilung wieder her.",
         "thumbnail": "heroes/Morrah/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Flamme des Triumphs, Carprain",
-    "description": "Normale Angriffe haben eine Chance von 20%, den ANG des Ziels um {0}% zu verringern und es 10 Sek. lang {1}% mehr Mag. Schaden erleiden zu lassen. Wenn das Ziel mehr als 100 Flammen gestapelt hat, wird der Mag. Schaden-Boost verdoppelt.",
+    "description": "Normale Angriffe lassen das Ziel 5 Sek. lang {0}% mehr Mag. Schaden erleiden. Außerdem haben normale Angriffe eine Chance von 25%, den ANG des Ziels 10 Sek. lang um 10% zu verringern und TP in Höhe von 5% des verursachten Schadens wiederherzustellen.",
     "value": {
       "0": {
         "0": "10",
         "1": "12",
         "2": "14",
         "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "1": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
+        "4": "24",
+        "5": "30"
       }
     },
     "thumbnail": "heroes/Morrah/uw.png",
@@ -171,15 +163,15 @@
     },
     "2": {
       "name": "Jungtier-Lederhandschuhe",
-      "description": "[Höllenfeuer] erhöht  die gegn. Mag. Block-VERT um {0} und den Mag. Krit. Widerstand um 250 während der Wirkungsdauer.",
+      "description": "[Höllenfeuer] erhöht während der Wirkungsdauer zusätzlich die Mag. Blockchance um 150 und die Heilungsrate um {0} %.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "2",
+          "1": "4",
+          "2": "6",
+          "3": "8",
+          "4": "10",
+          "5": "12"
         }
       },
       "thumbnail": "heroes/Morrah/ut/2.png",
@@ -203,15 +195,15 @@
     },
     "4": {
       "name": "Infernojuwel",
-      "description": "[Feuerschlag] erhöht die Anzahl an von Skill zugefügten Flammen-Zählern um 3. Die ANG-GESCHW. von getroffenen Zielen wird für 5 Sek. um {0} verringert.",
+      "description": "[Feuerschlag] erhöht die eigene Heilungsrate um 15 %. Die ANG-GESCHW. von getroffenen Zielen wird für 5 Sek. um {0} verringert.",
       "value": {
         "0": {
-          "0": "140",
-          "1": "170",
-          "2": "210",
-          "3": "250",
-          "4": "300",
-          "5": "360"
+          "0": "20",
+          "1": "40",
+          "2": "60",
+          "3": "80",
+          "4": "120",
+          "5": "150"
         }
       },
       "thumbnail": "heroes/Morrah/ut/4.png",
@@ -220,13 +212,13 @@
   },
   "sw": {
     "requirement": "Für 18 Sek. wird es aufgeladen und kann verwendet werden.",
-    "description": "Fügt nahen Feinden in ringförmiger Reichweite [ffc800]300% von M.ATK[-] Mag. Schaden zu und wirft sie für [64ffff]3[-] Sek. zu Boden. Danach beschwört es Flamme des Triumphs Carprain für [64ffff]13[-] Sek. und erhöht den eigenen ANG um [64ff64]60[-] %.",
-    "cooldown": "22",
-    "uses": "6",
+    "description": "Fügt nahen Feinden in ringförmiger Reichweite [ffc800]300% von M.ATK[-] Mag. Schaden zu und betäubt sie für [64ffff]3[-] Sek. Danach beschwört es Flamme des Triumphs Carprain für [64ffff]15[-] Sek. und erhöht den ANG aller Verbündeten um [64ff64]10[-] % + 5 % der eigenen Magieabwehr.",
+    "cooldown": "20",
+    "uses": "7",
     "thumbnail": "heroes/Morrah/sw.png",
     "advancement": {
-      "1": "Verringert den Mag. Schaden aller Verbündeten während der Wirkungsdauer um 50 %.",
-      "2": "Erhöht den Mag. Schaden aller Gegner in der Nähe während der Wirkungsdauer um 40 %. Handelt es sich um einen Boss wird es um 80 % erhöht."
+      "1": "Alle Verbündeten regenerieren während der Wirkungsdauer alle 3 Sek. 1000 MP.",
+      "2": "Erhöht den Mag. Schaden aller Gegner in der Nähe während der Wirkungsdauer um 25 %. Gegen Bosse wird der Effekt um 100 % erhöht."
     },
     "story": "Carprain war ursprünglich eine Waffe, die für den menschlichen Krieger bestimmt war, aber sie hat sich geändert, nachdem die Draconic-Kommandantin Morrah sie genommen hat.\nDie Kraft von Flammen und Lava, die Temeraire Carprain gab, wurde durch Morrahs Zerstörungstrieb verschmutzt,\nund das Schwert des Kriegers, das das Blut vieler Drachen absorbiert hat, wurde verdorben.\nSomit hat sich das Schwert, das hergestellt wurde, um die Welt zu schützen, zum Schwert der Zerstörung gewandelt. \n\nAber im letzten Kampf des Dämonenkriegs absorbierte Morrah den Gottesdrachen Oricana und wurde einer Veränderung der Seele unterlegt.\n\nSo hat sich auch Carprain verändert.\nDie Macht der Dunkelheit im Schwert wurde der Macht von Oricana ausgesetzt und ist neu gewachsen.\nObwohl Carprain in der Hand eines Draconics ist, behielt er das Licht des Schutzes, der das Leben der Welt schützt,\nund nicht die Macht für Tod und Zerstörung.\n\nDas Flammenschwert mit dem Licht wurde mit einer Heiligen Seele neu geboren\nund ist zum Flammenwächter geworden, um die kostbaren Menschen zu beschützen."
   },

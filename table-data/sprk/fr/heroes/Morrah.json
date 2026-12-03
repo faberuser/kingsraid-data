@@ -27,28 +27,28 @@
       "name": "Puissance brûlante",
       "cost": "2",
       "cooldown": "6",
-      "description": "Inflige 3 * (56 + 56 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((434 + 17 * Cumuls) / 10)% de M.ATK) DEG M aux ennemis dans la zone, les renverse et applique 3 cumuls de Flamme. Pendant 15 sec, chaque attaque normale inflige 34 + 34 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((261 + 10 * Cumuls) / 10)% de M.ATK DEG M et 1 cumul de Flamme. Chaque cumul augmente les dégâts de 2%, inflige des DEG M séparés et réduit les soins reçus de 1%.",
+      "description": "Inflige 3 * (56 + 56 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((434 + 17 * Cumuls) / 10)% de M.ATK) DEG M aux ennemis dans la zone, les renverse et applique 3 cumuls de Flamme. Pendant 15 sec, augmente la Vitesse d'ATQ de 150 et chaque attaque normale inflige 34 + 34 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((261 + 10 * Cumuls) / 10)% de M.ATK DEG M et 1 cumul de Flamme. Chaque cumul augmente les dégâts de 2%, inflige des DEG M séparés et réduit les soins reçus de 1%.",
       "thumbnail": "heroes/Morrah/skills/1.png"
     },
     "2": {
       "name": "Feu d'Enfer",
       "cost": "3",
       "cooldown": "12",
-      "description": "Augmente la DEF M de tous les alliés de 33 + 33 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil et leur blocage magique de 250 pendant 20 sec. Applique aussi 1 cumul de Flamme aux ennemis proches toutes les 1 sec.",
+      "description": "Augmente la DEF M de tous les alliés de 33 + 33 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil, leur blocage magique de 250 et leur Récupération de 20% pendant 22 sec. Applique aussi 1 cumul de Flamme aux ennemis proches toutes les 1 sec.",
       "thumbnail": "heroes/Morrah/skills/2.png"
     },
     "3": {
       "name": "Éruption de Lave",
       "cost": "3",
       "cooldown": "20",
-      "description": "Inflige 3 * (253 + 253 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((1957 + 52 * Cumuls) / 10)% de M.ATK) DEG M aux ennemis dans la zone et les renverse. Chaque cumul de Flamme augmente les dégâts de 2%.",
+      "description": "Inflige 3 * (253 + 253 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + ((1957 + 26 * Cumuls) / 10)% de M.ATK) DEG M aux ennemis dans la zone et rend à tous les alliés des PV équivalents à 12% des DEG infligés. Chaque cumul de Flamme augmente les dégâts et les soins de 1%.",
       "thumbnail": "heroes/Morrah/skills/3.png"
     },
     "4": {
       "name": "Feu fracassant",
       "cost": null,
       "cooldown": "1",
-      "description": "En bloquant, inflige 104 + 104 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 78% de M.ATK DEG M aux ennemis dans la zone et applique 3 cumul de Flamme.",
+      "description": "Au début du premier combat, confère [Commandant des Chevaliers Dragons] au lanceur, ce qui réduit les DEG M subis de 5% et augmente ses PV max de 5%. Cet effet ne peut pas être dissipé. En bloquant, inflige 104 + 104 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 78% de M.ATK DEG M aux ennemis dans la zone et applique 2 cumuls de Flamme.",
       "thumbnail": "heroes/Morrah/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "La Vitesse d'ATQ est augmentée de 200 pendant 15 sec.",
+          "effect": "Augmente la DEF M de 10% pendant 10 sec.",
           "thumbnail": "heroes/Morrah/perks/s1l.png"
         },
         "dark": {
@@ -88,31 +88,31 @@
       },
       "2": {
         "light": {
-          "effect": "Le taux de Blocage M est augmenté de 20%.",
+          "effect": "Confère à tous les alliés un bouclier équivalent à 10% des PV max du lanceur pendant 5 sec.",
           "thumbnail": "heroes/Morrah/perks/s2l.png"
         },
         "dark": {
-          "effect": "Pendant que Feu d'Enfer est actif, inflige des DEG en fonction de la DEF M aux ennemis à proximité.",
+          "effect": "Réduit les DEG subis par tous les alliés de la part des Boss de 7% pendant la durée de la compétence.",
           "thumbnail": "heroes/Morrah/perks/s2d.png"
         }
       },
       "3": {
         "light": {
-          "effect": "Les DEG sont augmentés de 40%.",
+          "effect": "Étourdit pendant 1 sec et augmente les soins de 50%.",
           "thumbnail": "heroes/Morrah/perks/s3l.png"
         },
         "dark": {
-          "effect": "Restaure les PV à hauteur de 40% des DEG infligés.",
+          "effect": "Dissipe les effets négatifs de tous les alliés.",
           "thumbnail": "heroes/Morrah/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Augmente la DEF M de 5% après chaque blocage. Cumulable 10 fois.",
+          "effect": "En bloquant, augmente la DEF M de tous les alliés de 5% de la DEF M du lanceur pendant 5 sec.",
           "thumbnail": "heroes/Morrah/perks/s4l.png"
         },
         "dark": {
-          "effect": "Si la cible a plus de 100 charges de Flamme, les DEG M qu'elle reçoit sont augmentés de 40%.",
+          "effect": "Double les effets conférés par [Commandant des Chevaliers Dragons].",
           "thumbnail": "heroes/Morrah/perks/s4d.png"
         }
       }
@@ -123,30 +123,22 @@
         "thumbnail": "heroes/Morrah/perks/light.png"
       },
       "dark": {
-        "effect": "Les DEG des charges de Flamme sont augmentés de 100% et le nombre maximum de charges passe à 120.",
+        "effect": "Confère [Confiance du Dragon] à l'allié ayant l'ATQ la plus élevée, ce qui augmente son ATQ de 3% de la DEF M du lanceur. L'allié lié récupère aussi 50% des soins prodigués par le lanceur.",
         "thumbnail": "heroes/Morrah/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Carprain, la Flamme de Victoire",
-    "description": "Les attaques normales ont 20% de chances de réduire l'ATQ de la cible de {0}% et de lui faire subir {1}% de DEG M supplémentaires pendant 10 sec. Si plus de 100 charges de Flamme pèsent sur la cible, le boost de DEG M est doublé.",
+    "description": "Les attaques normales font subir à la cible {0}% de DEG M supplémentaires pendant 5 sec. Elles ont aussi 25% de chances de réduire l'ATQ de la cible de 10% pendant 10 sec et de rendre des PV équivalents à 5% des DEG infligés.",
     "value": {
       "0": {
         "0": "10",
         "1": "12",
         "2": "14",
         "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "1": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
+        "4": "24",
+        "5": "30"
       }
     },
     "thumbnail": "heroes/Morrah/uw.png",
@@ -171,15 +163,15 @@
     },
     "2": {
       "name": "Gants en cuir de dragonnet",
-      "description": "[Feu d'Enfer] Lors du Blocage M de la cible pendant la durée de cette compétence, augmente la réduction des DEG de {0} et la Résistance Crit M de 250.",
+      "description": "[Feu d'Enfer] Augmente en plus le Blocage M de 150 et la Récupération de {0}% pendant la durée de la compétence.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "2",
+          "1": "4",
+          "2": "6",
+          "3": "8",
+          "4": "10",
+          "5": "12"
         }
       },
       "thumbnail": "heroes/Morrah/ut/2.png",
@@ -203,15 +195,15 @@
     },
     "4": {
       "name": "Joyau infernal",
-      "description": "[Feu fracassant] Augmente le nombre de charges de Flamme infligées par [Feu fracassant] de 3. Réduit la Vitesse d'ATQ des cibles touchées de {0} points pendant 5 sec.",
+      "description": "[Feu fracassant] Augmente la Récupération des PV du lanceur de 15%. Réduit la Vitesse d'ATQ des cibles touchées de {0} points pendant 5 sec.",
       "value": {
         "0": {
-          "0": "140",
-          "1": "170",
-          "2": "210",
-          "3": "250",
-          "4": "300",
-          "5": "360"
+          "0": "20",
+          "1": "40",
+          "2": "60",
+          "3": "80",
+          "4": "120",
+          "5": "150"
         }
       },
       "thumbnail": "heroes/Morrah/ut/4.png",
@@ -220,13 +212,13 @@
   },
   "sw": {
     "requirement": "Elle se recharge pendant 18 sec avant de devenir utilisable.",
-    "description": "Inflige [ffc800]300% de M.ATK[-] DEG M dans une zone circulaire aux ennemis proches du Héros et les renverse pendant [64ffff]3[-] sec. Ensuite, invoque Carprain, la Flamme de Victoire, ce qui augmente son taux d'ATQ de [64ff64]60[-]% pendant [64ffff]13[-] sec.",
-    "cooldown": "22",
-    "uses": "6",
+    "description": "Inflige [ffc800]300% de M.ATK[-] DEG M dans une zone circulaire aux ennemis proches du Héros et les étourdit pendant [64ffff]3[-] sec. Ensuite, invoque Carprain, la Flamme de Victoire, ce qui augmente l'ATQ de tous les alliés de [64ff64]10[-]% + 5% de la DEF M du lanceur pendant [64ffff]15[-] sec.",
+    "cooldown": "20",
+    "uses": "7",
     "thumbnail": "heroes/Morrah/sw.png",
     "advancement": {
-      "1": "Réduit les DEG reçus par tous les alliés de 50% pendant la durée de la compétence.",
-      "2": "Augmente les DEG M reçus par les ennemis à portée du Héros de 40% pendant la durée de la compétence. Cet effet augmente de 80% si la cible est un Boss."
+      "1": "Pendant la durée de la compétence, tous les alliés récupèrent 1000 PM toutes les 3 sec.",
+      "2": "Augmente les DEG M reçus par les ennemis à portée du Héros de 25% pendant la durée de la compétence. Cet effet augmente de 100% si la cible est un Boss."
     },
     "story": "À l'origine, Carprain fut dédié à un Héros humain, mais il fut altéré lorsqu'il tomba dans les mains de Morrah, le commandant des draconics ténébreux. \nL'énergie de flammes et de lave conférée par Téméraire fut corrompue par l'instinct destructeur de Morrah. \nL'épée du Héros gorgée de sang d'innombrables dragons fut pervertie de plus en plus, \net l'arme façonnée pour protéger le monde finit par dégénérer en une arme destructrice.\n\nCependant, Morrah aspira Oricana, le Saint dragon, durant la dernière bataille de la guerre des démons, et connut un bouleversement du fond de son âme,\n\nchangeant également Carprain qu'elle tenait en main. \nLa force des ténèbres contenue dans l'épée fut exposée à celle d'Oricana, en ouvrant une nouvelle voie de progression à l'arme.\nMalgré le fait que Carprain soit manié par un draconic, il fut animé non d'une puissance destructrice et mortelle, \nmais d'une puissance protectrice protégeant la vie de ce monde.\n\nL'épée de flamme touchée par la lumière,\nconnut une renaissance en s'imprégnant de l'âme sacrée,\npour se transformer en dieu-gardien de flamme, afin de protéger des êtres chers."
   },

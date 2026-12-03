@@ -27,28 +27,28 @@
       "name": "Burning Power",
       "cost": "2",
       "cooldown": "6",
-      "description": "Deals [ffc800]3 * (56 + 56 * Level Scaling(Skill Level) * Awakening Coefficient + ((434 + 17 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and knocks them down, inflicting 3 stacks of Flame. Then for [64ffff]15[-] sec, each auto attack deals [ffc800]34 + 34 * Level Scaling(Skill Level) * Awakening Coefficient + ((261 + 10 * Stacks) / 10)% of M.ATK[-] M.DMG and inflicts 1 stack of Flame on enemy. Per each stacked Flame, DMG is increased by [64ff64]2[-] %. Each Flame stack deals separate M.DMG and reduces Heal rate by 1%.",
+      "description": "Deals [ffc800]3 * (56 + 56 * Level Scaling(Skill Level) * Awakening Coefficient + ((434 + 17 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and knocks them down, inflicting 3 stacks of Flame. Then for [64ffff]15[-] sec, ATK Spd is increased by [64ff64]150[-] and each auto attack deals [ffc800]34 + 34 * Level Scaling(Skill Level) * Awakening Coefficient + ((261 + 10 * Stacks) / 10)% of M.ATK[-] M.DMG and inflicts 1 stack of Flame on enemy. Per each stacked Flame, DMG is increased by [64ff64]2[-] %. Each Flame stack deals separate M.DMG and reduces Heal rate by 1%.",
       "thumbnail": "heroes/Morrah/skills/1.png"
     },
     "2": {
       "name": "Hellfire",
       "cost": "3",
       "cooldown": "12",
-      "description": "For [64ffff]20[-] sec, all allies' M.DEF is increased by [ffc800]33 + 33 * Level Scaling(Skill Level) * Awakening Coefficient[-] and M.Block Chance is increased by [64ffff]250[-]. Additionally, every [64ffff]1[-] sec, inflicts 1 stack of Flame on nearby enemies.",
+      "description": "For [64ffff]22[-] sec, all allies' M.DEF is increased by [ffc800]33 + 33 * Level Scaling(Skill Level) * Awakening Coefficient[-], M.Block Chance is increased by [64ffff]250[-], and Recovery Rate is increased by [64ff64]20[-]%. Additionally, every [64ffff]1[-] sec, inflicts 1 stack of Flame on nearby enemies.",
       "thumbnail": "heroes/Morrah/skills/2.png"
     },
     "3": {
       "name": "Lava Eruption",
       "cost": "3",
       "cooldown": "20",
-      "description": "Deals [ffc800]3 * (253 + 253 * Level Scaling(Skill Level) * Awakening Coefficient + ((1957 + 52 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and inflict knock down. Per every stacked Flame, DMG is increased by [64ff64]2[-] %.",
+      "description": "Deals [ffc800]3 * (253 + 253 * Level Scaling(Skill Level) * Awakening Coefficient + ((1957 + 26 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and recovers HP of all allies by [64ff64]12[-]% of the DMG dealt. Per every stacked Flame, DMG and Heal are increased by [64ff64]1[-]%.",
       "thumbnail": "heroes/Morrah/skills/3.png"
     },
     "4": {
       "name": "Fire Smash",
       "cost": null,
       "cooldown": "1",
-      "description": "Upon Block, deals [ffc800]104 + 104 * Level Scaling(Skill Level) * Awakening Coefficient + 78% of M.ATK[-] M.DMG to enemies in range, and inflicts 3 stack of Flame.",
+      "description": "At the beginning of the first battle, grants self [fa96fa][Dragon Knight Commander][-], reducing M.DMG taken by [64ff64]5[-]% and increasing own Max HP by [64ff64]5[-]%. This effect cannot be removed. Upon Block, deals [ffc800]104 + 104 * Level Scaling(Skill Level) * Awakening Coefficient + 78% of M.ATK[-] M.DMG to enemies in range, and inflicts 2 stacks of Flame.",
       "thumbnail": "heroes/Morrah/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "ATK Spd. is increased by 200 for 15 sec.",
+          "effect": "Increases M.DEF by 10% for 10 sec.",
           "thumbnail": "heroes/Morrah/perks/s1l.png"
         },
         "dark": {
@@ -88,31 +88,31 @@
       },
       "2": {
         "light": {
-          "effect": "M.Block rate is boosted by 20%.",
+          "effect": "Shields all allies by 10% of own Max HP for 5 sec.",
           "thumbnail": "heroes/Morrah/perks/s2l.png"
         },
         "dark": {
-          "effect": "While Hellfire is active, deal DMG based on own M.DEF to nearby enemies.",
+          "effect": "Reduces all allies' DMG taken from Bosses by 7% for the duration of the skill.",
           "thumbnail": "heroes/Morrah/perks/s2d.png"
         }
       },
       "3": {
         "light": {
-          "effect": "DMG is increased by 40%.",
+          "effect": "Inflicts Stun for 1 sec and increases the amount healed by 50%.",
           "thumbnail": "heroes/Morrah/perks/s3l.png"
         },
         "dark": {
-          "effect": "Heals HP equal to 40% of DMG dealt.",
+          "effect": "Dispels negative effects from all allies.",
           "thumbnail": "heroes/Morrah/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Increases own M.DEF by 5% per each block. Max stack is 10.",
+          "effect": "Upon Block, increases all allies' M.DEF by 5% of Morrah's M.DEF for 5 sec.",
           "thumbnail": "heroes/Morrah/perks/s4l.png"
         },
         "dark": {
-          "effect": "Target with over 100 stacks of Flame takes 40% increased M.DMG.",
+          "effect": "Effects granted by [Dragon Knight Commander] are doubled.",
           "thumbnail": "heroes/Morrah/perks/s4d.png"
         }
       }
@@ -123,30 +123,22 @@
         "thumbnail": "heroes/Morrah/perks/light.png"
       },
       "dark": {
-        "effect": "Flame stack DMG is increased by 100%, and max stack number is changed to 120",
+        "effect": "Grants [Dragon's Trust] to 1 ally with the highest ATK, increasing their ATK by 3% of Morrah's M.DEF. The linked ally also recovers HP equal to 50% of the healing done by Morrah.",
         "thumbnail": "heroes/Morrah/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Flame of Victory, Carprain",
-    "description": "Normal attacks have a 20% chance to reduce ATK of the target by {0}% and cause the target to take {1}% increased M.DMG for 10 sec. If the target has more than 100 stacks of Flame, M.DMG boost is doubled.",
+    "description": "Normal attacks increase M.DMG the target takes by {0}% for 5 sec. Normal attacks also have a 25% chance to reduce the target's ATK by 10% for 10 sec and recover HP equal to 5% of the DMG dealt.",
     "value": {
       "0": {
         "0": "10",
         "1": "12",
         "2": "14",
         "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "1": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
+        "4": "24",
+        "5": "30"
       }
     },
     "thumbnail": "heroes/Morrah/uw.png",
@@ -171,15 +163,15 @@
     },
     "2": {
       "name": "Hatchling Leather Gloves",
-      "description": "[Hellfire] Upon blocking target's M.ATK during the skill's duration, DMG reduction is increased by {0} and M.Crit resistance is increased by 250.",
+      "description": "[Hellfire] Additionally increases M.Block Chance by 150 and Recovery Rate by {0}% for the duration of the skill.",
       "value": {
         "0": {
-          "0": "100",
-          "1": "120",
-          "2": "140",
-          "3": "170",
-          "4": "210",
-          "5": "250"
+          "0": "2",
+          "1": "4",
+          "2": "6",
+          "3": "8",
+          "4": "10",
+          "5": "12"
         }
       },
       "thumbnail": "heroes/Morrah/ut/2.png",
@@ -203,15 +195,15 @@
     },
     "4": {
       "name": "Jewel of Inferno",
-      "description": "[Fire Smash] Increases the number of Flame stacks by 3. Hit targets have their ATK Spd reduced by {0} for 5 sec.",
+      "description": "[Fire Smash] Increases own Heal Rate by 15%. Hit targets have their ATK Spd reduced by {0} for 5 sec.",
       "value": {
         "0": {
-          "0": "140",
-          "1": "170",
-          "2": "210",
-          "3": "250",
-          "4": "300",
-          "5": "360"
+          "0": "20",
+          "1": "40",
+          "2": "60",
+          "3": "80",
+          "4": "120",
+          "5": "150"
         }
       },
       "thumbnail": "heroes/Morrah/ut/4.png",
@@ -220,13 +212,13 @@
   },
   "sw": {
     "requirement": "Charges up over 18 sec.",
-    "description": "Deals [ffc800]300% of M.ATK[-] M.DMG to nearby enemies within a circular range of self and knocks them down for [64ffff]3[-] sec. Afterwards, summons Flame of Victory, Carprain for [64ffff]13[-] sec, increasing self's ATK by [64ff64]60[-]%.",
-    "cooldown": "22",
-    "uses": "6",
+    "description": "Deals [ffc800]300% of M.ATK[-] M.DMG to nearby enemies within a circular range of self and stuns them for [64ffff]3[-] sec. Afterwards, summons Flame of Victory, Carprain for [64ffff]15[-] sec, increasing all allies' ATK by [64ff64]10[-]% + 5% of Morrah's M.DEF.",
+    "cooldown": "20",
+    "uses": "7",
     "thumbnail": "heroes/Morrah/sw.png",
     "advancement": {
-      "1": "For the duration of Skill, reduces M.DMG all allies take by 50%.",
-      "2": "For the duration of Skill, increases M.DMG all nearby enemies take by 40%. The effect is increased by 80% against Bosses."
+      "1": "For the duration of Skill, all allies recover 1000 Mana every 3 sec.",
+      "2": "For the duration of Skill, increases M.DMG all nearby enemies take by 25%. The effect is increased by 100% against Bosses."
     },
     "story": "Carprain was originally a weapon tailored for the use of a human warrior, but it became distorted after falling into the hands of Morrah, the Draconic Commander.\nThe power of lava and fire of Carprain imbued by Temeraire became tainted by Morrah’s destructive willpower, and this sword became more and more corrupted after absorbing countless blood of dragons from battlefields.\nUltimately, Carprain, the sword originally crafted to be wielded by the protector of the world, transformed into a sword of destruction.\n\nHowever, Morrah, after absorbing God Dragon Oricana during the final battle of the Demon War, experienced changes in her soul. And this in turn, influenced Carprain as well.\nThe power of darkness within Carprain had evolved anew after being exposed to Oricana’s strength.\nDespite being a weapon of a Draconic, Carprain came to contain the light of protection which guards all life, not the power of death and destruction.\n\nA sword of flame, imbued with light and reborn with the holy soul contained within, had become a guardian of flame that protects precious ones."
   },
