@@ -34,7 +34,7 @@
       "name": "Transcendent",
       "cost": "3",
       "cooldown": "8",
-      "description": "Dispels negative effects from self and deals [ffc800]255 + 255 * Level Scaling(Skill Level) * Awakening Coefficient + 145% of M.ATK[-] M.DMG to all enemies, entering [fa96fa][Transcendent][-] state and enhancing normal attacks. During [fa96fa][Transcendent][-] state, Hilda cannot use Skills, gains immunity to CC, and her normal attacks inflict [fa96fa][Void][-] stacks that can be stacked up to max [64ffff]20[-] times on the target. Hilda also reduces Heal Rate of nearby enemies within a circular range of self by [ff6464]30[-]%, and consumes own Mana by [ff6464]100[-] every sec. The Mana consumption gradually increases over time, and [fa96fa][Transcendent][-] state deactivates upon consuming all Mana or using a Skill.",
+      "description": "Dispels negative effects from self and deals [ffc800]255 + 255 * Level Scaling(Skill Level) * Awakening Coefficient + 145% of M.ATK[-] M.DMG to all enemies, entering [fa96fa][Transcendent][-] state and enhancing normal attacks. During [fa96fa][Transcendent][-] state, Hilda cannot use Skills, gains immunity to CC, and her normal attacks inflict [fa96fa][Void][-] stacks that can be stacked up to max [64ffff]20[-] times on the target. Hilda also reduces Heal Rate of nearby enemies within a circular range of self by [ff6464]30[-]%, and consumes own Mana by [ff6464]100[-] every sec. The Mana consumption gradually increases over time, and [fa96fa][Transcendent][-] state deactivates upon consuming all Mana or using a Skill. [fa96fa][Void][-] stacks cannot be removed.",
       "thumbnail": "heroes/Hilda/skills/2 (1).png"
     },
     "2 (2)": {
@@ -48,14 +48,14 @@
       "name": "Void Strike",
       "cost": "4",
       "cooldown": "20",
-      "description": "Deals [ffc800]880 + 880 * Level Scaling(Skill Level) * Awakening Coefficient + 550% of M.ATK[-] M.DMG to frontal enemies within a circular range of self and knocks them down for [64ffff]3[-] sec. Upon hitting an enemy inflicted with [fa96fa][Void][-], consumes all Void stacks from the target and deals [ffc800]61.2% of M.ATK[-] additional M.DMG per stack.",
+      "description": "Deals [ffc800]880 + 880 * Level Scaling(Skill Level) * Awakening Coefficient + 550% of M.ATK[-] M.DMG to frontal enemies within a circular range of self and knocks them down for [64ffff]3[-] sec. Upon hitting an enemy inflicted with [fa96fa][Void][-], consumes all Void stacks from the target and deals [ffc800]61.2% of M.ATK[-] additional M.DMG per stack. Reduces the Cooldown of [fa96fa][Transcendent][-] by [64ffff]4[-] sec.",
       "thumbnail": "heroes/Hilda/skills/3.png"
     },
     "4": {
       "name": "Void Frenzy",
       "cost": null,
       "cooldown": null,
-      "description": "Increases ATK by [64ff64]180 + 180 * Level Scaling(Skill Level) * Awakening Coefficient[-], applies all Mana Recovery at [64ff64]50[-]% higher, and increases DEF Penetration by [64ff64]100[-] per [64ffff]1[-] orb of Mana Hilda has. At max Mana, Hilda enters [fa96fa][Void Frenzy][-] state for [64ffff]30[-] sec. For the duration, self's all attacks ignore Block effects of enemies and fixes the DEF Penetration Boost per Mana orb to [64ff64]1000[-]. [fa96fa][Void Frenzy][-] state has a Cooldown of [64ffff]15[-] sec.",
+      "description": "Increases ATK by [64ff64]180 + 180 * Level Scaling(Skill Level) * Awakening Coefficient[-], applies all Mana Recovery at [64ff64]50[-]% higher, and increases DEF Penetration by [64ff64]100[-] per [64ffff]1[-] orb of Mana Hilda has. At max Mana, Hilda enters [fa96fa][Void Frenzy][-] state for [64ffff]30[-] sec. While in [fa96fa][Void Frenzy][-], fixes the DEF Penetration Boost to [64ff64]1000[-] and self's all attacks against targets ignore Block. [fa96fa][Void Frenzy][-] state has a Cooldown of [64ffff]15[-] sec.",
       "thumbnail": "heroes/Hilda/skills/4.png"
     }
   },
@@ -115,11 +115,11 @@
       },
       "4": {
         "light": {
-          "effect": "Changes the Cooldown of [Void Frenzy] to 7 sec.",
+          "effect": "Enemies take 1% increased M.DMG per [Void] stack.",
           "thumbnail": "heroes/Hilda/perks/s4l.png"
         },
         "dark": {
-          "effect": "Increases DMG dealt to bosses by 50% during [Void Frenzy] state.",
+          "effect": "The DEF Penetration Boost no longer applies, and increases DMG of normal attacks by 50%. [Void Frenzy] state cannot be dispelled (PvE only).",
           "thumbnail": "heroes/Hilda/perks/s4d.png"
         }
       }
@@ -130,32 +130,16 @@
         "thumbnail": "heroes/Hilda/perks/light.png"
       },
       "dark": {
-        "effect": "[Void] stacks become irremovable and normal attacks have a 25% chance to inflict 1 [Void] stack.",
+        "effect": "Increases DMG dealt to bosses by 50% during [Void Frenzy] state.",
         "thumbnail": "heroes/Hilda/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Dreams of an Artificial God, Innocentia",
-    "description": "Increases own ATK by {0}% and Heal Rate by {1}%. Upon entering [Transcendent] state, changes ATK Boost to {2}% and Heal Rate Boost to {3}%.",
+    "description": "Increases own ATK by {0}% and Heal Rate by {1}%. While in [Transcendent] state, reduces the Mana of all non-Hero enemies by 500 every 3 sec.",
     "value": {
       "0": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "1": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "2": {
         "0": "20",
         "1": "24",
         "2": "29",
@@ -163,7 +147,7 @@
         "4": "42",
         "5": "50"
       },
-      "3": {
+      "1": {
         "0": "20",
         "1": "24",
         "2": "29",
@@ -243,13 +227,13 @@
   },
   "sw": {
     "requirement": "Charges up over 20 sec.",
-    "description": "Summons the soul of Dreams of an Artificial God, Innocentia for [64ffff]10[-] sec, increasing own ATK by [64ff64]40[-]%, recovering Mana by [64ff64]200[-] every sec, and reducing ATK of all enemies by [ff6464]30[-]% for the duration of Skill.",
+    "description": "Summons the soul of Dreams of an Artificial God, Innocentia for [64ffff]10[-] sec, increasing own ATK by [64ff64]40[-]% and reducing ATK of all enemies by [ff6464]30[-]% for the duration of Skill. Fully recovers own Mana every sec for the duration. Non-Hero enemies cannot recover Mana for 3 sec after activation.",
     "cooldown": "20",
     "uses": "6",
     "thumbnail": "heroes/Hilda/sw.png",
     "advancement": {
       "1": "Changes the Skill Activation Requirements to 15 sec, and reduces DEF of all enemies by 30% for the duration of Skill.",
-      "2": "Changes the duration of soul to 15 sec, and increases DMG dealt to enemies by 20% for the duration of Skill."
+      "2": "Changes the duration of soul to 15 sec, and increases DMG dealt to enemies by 20% for the duration of Skill. Also resets the increased Mana consumption of [Transcendent]."
     },
     "story": "After a very long time had passed after Clause and his companions left, the king appeared in Hilda's dreams. To be exact, it was something that resembled the king. When Hilda realized it was Innocentia, she frowned with irritation. Innocentia, apparently having decided to mimic the king's temperament, smiled gently like him and spoke.\n'Don't hate me so much. I just borrowed the shape of the person you love most so we could have a decent conversation. I know I wasn't nice to you before... Still, that's kind of your fault too. The algorithm that the doctor modified gives me the authorization to make contact with your mind according to your psychological state. But until just a while ago, your mind was a messed-up battlefield, including an incredible amount of self-induced delusions. It was honestly hard to watch, even for me.' Though the spell had taken the shape of the king, its way of talking was more like the doctor.\n'I'm sorry for barging into your unconsciousness like this. But now that I have the authorization, I need to tell you something about Brunhild. The god that everyone at the research facility dreamed of. It's all programmed into me. And if it ever becomes activated, the process of making you into a god will start. Until now, you didn't have the proper qualifications to become a vessel, so there was no reason to use it, but...' The spell scratched the bridge of its nose with a finger. It was a habit of her king, whenever he had something unpleasant to tell.\n'Normally, you'd need other Transcendents for this, but as the energy of the Void has been accumulated for so long... The activation requirements are nearly completed. Once the requirements are met, I have no choice but to activate the code, even though you probably don't want to become a god. So I've thought about this a little bit. How about if I keep consuming the energy by bearing it instead of you? No, it's not like I want to become god... Stop getting so angry. Do you know that you're really hot-headed? Anyway, I'm suggesting that we keep the energy levels below the line by consuming a large amount of energy over several times. You're not planning to stay here forever, are you? You have to investigate other cities too, you know. The world is probably still under the reign of the goddess and her beings, so wouldn't it be better off to have a secret move or two up your sleeve? Not to mention that never leaving this city is going to be bad for your mental health. Hasn't it been enough, protecting this city all by yourself for all this time?' The spell folded its arms after it finished speaking.\nHilda, too, was aware of the fact that she needed to leave the city.\n\nIn her entire life, there was only one eccentric fellow who told her that she was human. He tried to teach her many things, both as a teacher and a parent. Under his guidance, Hilda brought out and named the emotions that had been declared unnecessary and erased, and through that process, she involuntarily ended up unable to choose anything else besides walking in his footsteps. With her half-formed human nature, she could only take in the person standing in those footsteps, not the starry night sky that he pointed to. All she had to do was raise her head, and she would have been able to stand in the same place and see what he was looking at. But she had spent staring at her own feet up until now, confining her world into a small, narrow cage. She herself knew this very well. His stars were outside of the footsteps she had followed. Now it was time to step forward. Hilda closed her eyes. The dawn was rising.\n\n'I accept your proposal. I'll check your performance starting by destroying the experiment subjects left in the city.' The wrongs that the humans of the kingdom had committed ran deep. Since it seemed like it would take some time to clean it all up, it was a perfect chance to test the new strength of Innocentia."
   },

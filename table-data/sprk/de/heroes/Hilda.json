@@ -34,7 +34,7 @@
       "name": "Transzendent",
       "cost": "3",
       "cooldown": "8",
-      "description": "Bei Aktivierung entfernt sie eigene negative Effekte, wobei sie allen Gegnern [ffc800]255 + 255 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 145% von M.ATK[-] Mag. Schaden zufügt, dabei zum [fa96fa][Transzendenten][-] wird und ihre allgemeine Angriffe verstärkt. Im [fa96fa][Transzendent][-] Zustand kann sie keine Skills verwenden, dafür wird sie immun gegen Massenkontrolle und stapelt beim Ziel während eines Normal-Angriffs max. [64ffff]20[-]x stapelbare [fa96fa][Leere][-]. Außerdem verringert sie kontinuierlich die Heilungsrate von nahen Gegnern in ringförmiger Reichweite um [ff6464]30[-] % und verwendet jede Sek. [ff6464]100[-] eigene MP. Mit der Zeit erhöht sich die verbrauchte Manamenge, und wenn das Mana vollständig verbraucht ist oder sie den Skill verwendet, wird der [fa96fa][Transzendent][-] Zustand entfernt.",
+      "description": "Bei Aktivierung entfernt sie eigene negative Effekte, wobei sie allen Gegnern [ffc800]255 + 255 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 145% von M.ATK[-] Mag. Schaden zufügt, dabei zum [fa96fa][Transzendenten][-] wird und ihre allgemeine Angriffe verstärkt. Im [fa96fa][Transzendent][-] Zustand kann sie keine Skills verwenden, dafür wird sie immun gegen Massenkontrolle und stapelt beim Ziel während eines Normal-Angriffs max. [64ffff]20[-]x stapelbare [fa96fa][Leere][-]. Außerdem verringert sie kontinuierlich die Heilungsrate von nahen Gegnern in ringförmiger Reichweite um [ff6464]30[-] % und verwendet jede Sek. [ff6464]100[-] eigene MP. Mit der Zeit erhöht sich die verbrauchte Manamenge, und wenn das Mana vollständig verbraucht ist oder sie den Skill verwendet, wird der [fa96fa][Transzendent][-] Zustand entfernt. [fa96fa][Leere][-] Stapel können nicht entfernt werden.",
       "thumbnail": "heroes/Hilda/skills/2 (1).png"
     },
     "2 (2)": {
@@ -48,14 +48,14 @@
       "name": "Leerer Schlag",
       "cost": "4",
       "cooldown": "20",
-      "description": "Fügt dem Gegner in kreisförmiger Reichweite [ffc800]880 + 880 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 550% von M.ATK[-] Mag. Schaden zu und wirft ihn für [64ffff]3[-] Sek. zu Boden. Verwendet mit jedem Treffer die Stapel des Gegners im [fa96fa][Leere][-] Zustand und fügt mit jedem Stapel zusätzlich [ffc800]61.2% von M.ATK[-] Mag. Schaden zu.",
+      "description": "Fügt dem Gegner in kreisförmiger Reichweite [ffc800]880 + 880 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 550% von M.ATK[-] Mag. Schaden zu und wirft ihn für [64ffff]3[-] Sek. zu Boden. Verwendet mit jedem Treffer die Stapel des Gegners im [fa96fa][Leere][-] Zustand und fügt mit jedem Stapel zusätzlich [ffc800]61.2% von M.ATK[-] Mag. Schaden zu. Verringert den Cooldown von [fa96fa][Transzendent][-] um [64ffff]4[-] Sek.",
       "thumbnail": "heroes/Hilda/skills/3.png"
     },
     "4": {
       "name": "Leere Explosion",
       "cost": null,
       "cooldown": null,
-      "description": "Erhöht den ANG um [64ff64]180 + 180 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und wendet eine [64ff64]50[-] % höhere gesamte MP-Regenerationsrate an. Erhöht dabei die VERT-Durchdr. um jeweils [64ff64]100[-] pro [64ffff]1[-] eigene MP-Kugel. Bei voller Mana geht sie für [64ffff]30[-] Sek. im [fa96fa][Leere Explosion][-] Zustand. Alle ANG ignorieren dabei kontinuierlich die Blockeffekte und die steigende VERT-Durchdr. wird je nach Mana auf [64ff64]1000[-] festgelegt. [fa96fa][Leere Explosion][-] Zustand erhält einen Skill-Cooldown von [64ffff]15[-] Sek.",
+      "description": "Erhöht den ANG um [64ff64]180 + 180 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und wendet eine [64ff64]50[-] % höhere gesamte MP-Regenerationsrate an. Erhöht dabei die VERT-Durchdr. um jeweils [64ff64]100[-] pro [64ffff]1[-] eigene MP-Kugel. Bei voller Mana geht sie für [64ffff]30[-] Sek. in den [fa96fa][Leere Explosion][-] Zustand. Im [fa96fa][Leere Explosion][-] Zustand wird der VERT-Durchdr.-Boost auf [64ff64]1000[-] festgelegt und alle eigenen Angriffe ignorieren den Block der Ziele. [fa96fa][Leere Explosion][-] Zustand erhält einen Skill-Cooldown von [64ffff]15[-] Sek.",
       "thumbnail": "heroes/Hilda/skills/4.png"
     }
   },
@@ -115,11 +115,11 @@
       },
       "4": {
         "light": {
-          "effect": "[Leere Explosion] Skill-Cooldown beträgt nun 7 Sek.",
+          "effect": "Gegner erleiden pro [Leere] Stapel 1 % mehr Mag. Schaden.",
           "thumbnail": "heroes/Hilda/perks/s4l.png"
         },
         "dark": {
-          "effect": "Im [Leere Explosion] Zustand erhöht sich dem Bossmonster zugefügter Schaden um 50 %.",
+          "effect": "Der VERT-Durchdr.-Boost wird nicht mehr angewendet und der Schaden von Normal-Angriffen erhöht sich um 50 %. Der [Leere Explosion] Zustand kann nicht entfernt werden (nur PvE).",
           "thumbnail": "heroes/Hilda/perks/s4d.png"
         }
       }
@@ -130,32 +130,16 @@
         "thumbnail": "heroes/Hilda/perks/light.png"
       },
       "dark": {
-        "effect": "[Leere] Stapel können nicht entfernt werden. Stapelt bei einem Normal-Angriff zu 25 % [Leere] 1-mal.",
+        "effect": "Im [Leere Explosion] Zustand erhöht sich dem Bossmonster zugefügter Schaden um 50 %.",
         "thumbnail": "heroes/Hilda/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Traum eines künstlichen Gottes, Innocentia",
-    "description": "Erhöht den eigenen ANG um {0} % und die Heilungsrate um {1} %. Im [Transzendent] Zustand wird der ANG-Boost auf {2} % und der Heilungsrate-Boost auf {3} % geändert.",
+    "description": "Erhöht den eigenen ANG um {0} % und die Heilungsrate um {1} %. Im [Transzendent] Zustand verringert sie alle 3 Sek. das Mana aller Gegner, die keine Helden sind, um 500.",
     "value": {
       "0": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "1": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "21",
-        "5": "25"
-      },
-      "2": {
         "0": "20",
         "1": "24",
         "2": "29",
@@ -163,7 +147,7 @@
         "4": "42",
         "5": "50"
       },
-      "3": {
+      "1": {
         "0": "20",
         "1": "24",
         "2": "29",
@@ -243,13 +227,13 @@
   },
   "sw": {
     "requirement": "Für 20 Sek. wird es aufgeladen und kann verwendet werden.",
-    "description": "Beschwört [64ffff]10[-] Sek. lang die Seele von Traum eines künstlichen Gottes, Innocentia. Erhöht während der Wirkungsdauer den eigenen ANG um [64ff64]40[-] %, regeneriert pro Sek. [64ff64]200[-] MP und verringert den ANG aller Gegner um [ff6464]30[-] %.",
+    "description": "Beschwört [64ffff]10[-] Sek. lang die Seele von Traum eines künstlichen Gottes, Innocentia. Erhöht während der Wirkungsdauer den eigenen ANG um [64ff64]40[-] % und verringert den ANG aller Gegner um [ff6464]30[-] %. Regeneriert während der Wirkungsdauer jede Sek. das eigene Mana vollständig. Gegner, die keine Helden sind, können nach der Aktivierung 3 Sek. lang kein Mana regenerieren.",
     "cooldown": "20",
     "uses": "6",
     "thumbnail": "heroes/Hilda/sw.png",
     "advancement": {
       "1": "Verwendungsbedingungen werden auf 15 Sek. geändert und verringert die VERT aller Gegner um 30 % während der Wirkungsdauer.",
-      "2": "Seelen-Wirkungsdauer wird auf 15 Sek. geändert und dem Gegner zugefügter Schaden wird während der Wirkungsdauer um 20 % erhöht."
+      "2": "Seelen-Wirkungsdauer wird auf 15 Sek. geändert und dem Gegner zugefügter Schaden wird während der Wirkungsdauer um 20 % erhöht. Außerdem wird der erhöhte Manaverbrauch von [Transzendent] zurückgesetzt."
     },
     "story": "Lange nachdem Clause und die Gefährten gegangen sind, erschien der König in Hildas Traum. Genauer gesagt, war es etwas, das dem König ähnelte, und Hilda bemerkte, dass es Innocentia war, der einen leicht mürrischen Ausdruck gab. Innocentia lächelte sanft, in der Annahme die Beschaffenheit des Königs nachzuahmen und ihm zu ähneln.\n„Versuche es nicht zu sehr zu hassen. Ich habe mir nur das Aussehen der Person ausgeliehen, die du am meisten liebst, um ohne Probleme mit dir kommunizieren zu können. Früher konnte ich nicht nett zu dir sein ... Es ist teilweise auch deine Schuld. Die Befugnis in dem vom Doktor modifizierten Algorithmus mit deinen Geist in Berührung zu kommen, wird von deinem psychischen Zustand beeinflusst. Aber vor kurzem war dein Geist ein chaotisches Schlachtfeld mit unglaublicher Selbstachtung. Ehrlich gesagt, war es schwer für mich, dich so zu sehen.“ Der Zauber ähnelte zwar dem König, aber er klang eher wie der Doktor selbst.\n„Tut mir leid, dass ich dir so viele Kopfschmerzen vorbereite, auch wenn du unbewusst bist. Aber solange du die Befugnis hast, muss ich dir etwas über „Brunhild“ erzählen. Der Gott, von dem alle im Labor geträumt haben, ist in mich programmiert worden. Wenn aktiviert, wirst du zu einem Gott umprogrammiert. Bis jetzt fehlte dir an etwas, damit du zu einem Gefäß wirst, also habe ich es nicht aktiviert ...“ Innocentia kratze die Nase von Hilda. Das war eine Gewohnheit des Königs, wenn er etwas schwerwiegendes erzählen musste.\n„Ursprünglich werden andere Transzendenten benötigt, aber die Energie der Leere hat sich so lange angesammelt ... Also denke ich, dass die Aktivierungsbedingungen noch genau passen würden. Für mich sind an sich die Bedingungen nciht wirklich wichtig. Wichtiger ist, dass der Code aktiviert wird, aber du willst ja kein Gott sein. Also habe ich darüber nachgedacht. Was ist, wenn ich stattdessen weiterhin die Energie verbrauche? Aber versteh mich nicht falsch. Das soll nicht heißen, dass ich ein Gott werden will. Sei nicht so heißblütig. Auf jeden Fall lass uns die Energie unter die Obergrenze halten, indem wir die großen Energiemengen mehrmals aufteilen und verbrauchen. Du willst doch nicht für immer hier bleiben, oder? Du musst dir auch andere Städte mal anschauen ... Die Welt wird immer von den Untergebenen der Göttin beschützt. Wäre es daher nich schön einer dieser wertvollen Fähigkeiten zu haben? Außerdem ist es nicht gut für deine geistige Gesundheit weiterhin in dieser Stadt zu bleiben. Die Stadt wurde lange genug von dir alleine beschützt. Das dürfte doch reichen, oder nicht?“, sagte Innocentia mit verschränkten Armen.\nHilda selbst war sich der Notwendigkeit bewusst, die Stadt zu verlassen.\n\nEs gab nur eine Person, die jemals zu ihr sagte, dass sie ein Mensch sei. Genau dieser besondere Mensch war es, der ihr viele Dinge beigebracht hat. Er hat ihr beigebracht zu fühlen, zu denken und ihr sogar einen Namen gegeben. Hilda ist bis jetzt immer in die Spuren Siegfrieds gefolgt und hatte keine Chance eigene Entscheidungen zu treffen. Als Mensch war sie damit beschäftigt in seine Augen zu schauen und nicht den Sternenhimmerl voller Sterne zu betrachten, den er ihr zeigte. Sie hätte am gleichen Ort wie er sein und die gleiche Aussicht haben können, wenn sie nur den Kopf gehoben hätte. Statdessen hat sie bis jetzt immer auf ihre Füße geschaut, was sie in einer kleinen Welt gefangen hielt. Sie wusste es. Sie wusste nun, dass sein Stern außerhalb der Füßabdrücke war und sie jetzt gehen muss. Hilda schloss die Augen. Die Morgensonne ging auf.\n\n„Ich werde dein Angebot annehmen. Lass uns die Leistungsfähigkeit bei der Entsorgung der verbleibenden Testobjekte in der Stadt prüfen.“ Die Sünden der Menschen des Königreichs waren tief. Es wird einige Zeit dauern, bis alles erledigt wird. Lass uns in der Zwischenzeit die neue Kraft von Innocentia auszuprobieren."
   },
