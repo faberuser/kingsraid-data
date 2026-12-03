@@ -33,22 +33,22 @@
     "2": {
       "name": "Ich bin dran",
       "cost": "2",
-      "cooldown": "18",
-      "description": "Lässt die Würfel rollen und erhöht für 60 Sek. den ANG von 2 zufälligen Verbündeten um [64ff64]20 + 20 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und den Krit. Schaden um [64ff64]7[-] %. Dieser Effekt kann bis zu 10-mal gestapelt werden und die Anzahl der Ziele erhöht sich mit jedem Punkt auf den Würfeln um 1.",
+      "cooldown": "14",
+      "description": "Lässt die Würfel rollen und erhöht für 60 Sek. den ANG von 2 zufälligen Verbündeten um [64ff64]20 + 20 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und den Krit. Schaden um [64ff64]10[-] %. Dieser Effekt kann bis zu 10-mal gestapelt werden und die Anzahl der Ziele erhöht sich mit jedem Punkt auf den Würfeln um 1. Nachdem dieser Skill 10-mal eingesetzt wurde, erhalten bei jedem Einsatz alle Verbündeten je nach gewürfelter Augenzahl der Reihe nach zusätzliche Effekte: ab 1: erlittener Schaden -1 %, ab 2: Block +20, ab 3: Krit.-Resistenz +20, ab 4: VERT-Durchdr. +20, ab 5: Schaden an Feinden, die keine Helden sind, +1 %, bei 6: Schaden an Bossen +1 %. Jeder Effekt kann bis zu 20-mal gestapelt und nicht entfernt werden.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
       "name": "Soll ich mein Glück versuchen?",
       "cost": "4",
       "cooldown": "22",
-      "description": "Greift alle Feinde an und verursacht [ffc800]905 + 905 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 555.1% von M.ATK[-] Mag. Schaden. Es besteht eine Chance von jeweils 50 %, dass der Cooldown des Skills um 2 Sek. verringert oder der Schaden um 30 % erhöht wird. Dieser Effekt kann bis zu 10-mal gestapelt werden.",
+      "description": "Greift alle Feinde an und verursacht [ffc800]905 + 905 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 555.1% von M.ATK[-] Mag. Schaden. Es besteht eine Chance von jeweils 50 %, dass der Cooldown des Skills um 2 Sek. verringert oder der Schaden um 30 % erhöht wird. Dieser Effekt kann bis zu 10-mal gestapelt werden. Schaden-Erhöhungseffekt wird aktiviert, nachdem der Cooldown-Reduktionseffekt zuerst bei max. Stapel aktiviert wird.",
       "thumbnail": "heroes/Esker/skills/3.png"
     },
     "4": {
       "name": "Das ist kein Trick",
       "cost": null,
       "cooldown": null,
-      "description": "Erhöht alle 10 Sek. den eigenen ANG um [64ff64]18 + 18 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und die VERT um [64ff64]11 + 11 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Dieser Effekt kann bis zu 10-mal gestapelt werden.",
+      "description": "Erhöht alle 10 Sek. den eigenen ANG um [64ff64]18 + 18 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und die VERT um [64ff64]11 + 11 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Dieser Effekt kann bis zu 13-mal gestapelt werden. Dieser Effekt kann nicht entfernt werden.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -98,17 +98,17 @@
       },
       "3": {
         "light": {
-          "effect": "Schaden-Erhöhungseffekt wird aktiviert, nachdem der Cooldown-Reduktionseffekt zuerst bei max. Stapel aktiviert wird.",
+          "effect": "Erhöht den Schaden um 40 %.",
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "Es werden 4 Feinde anvisiert, dafür wird der Cooldown um 50 % verringert, wenn ein Feind getötet wird.",
+          "effect": "Es werden 5 Feinde anvisiert, dafür wird der Cooldown um 50 % verringert, wenn ein Feind getötet wird.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Erhöht die max. Anzahl der Stapel auf 3.",
+          "effect": "Zu Beginn jeder Welle wird 1 Stapel gewährt.",
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
-        "effect": "Gewährt alle 10 Sek. bis zu 6 Stapel von Segen der Würfel. Verringert den Cooldown von aktiven Skills um 5 % pro Stapel von Segen der Würfel.",
+        "effect": "Nach dem Einsatz eines Skills wird der verursachte Schaden von 4 zufälligen Verbündeten um 1 % erhöht. Kann bis zu 20-mal gestapelt werden. Nach 10 Skill-Einsätzen gilt der Effekt für alle Verbündeten.",
         "thumbnail": "heroes/Esker/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Freude des Wanderers, Lu Etrona-Würfel",
-    "description": "Stellt bei einem Krit. Skilltreffer {1} Mana wieder her und erhöht den erlittenen Mag. Schaden des Ziels für 10 Sek. um {0} %.",
+    "description": "Verringert den Cooldown von [Ich bin dran] um {2} %. Stellt bei einem Krit. Skilltreffer {1} Mana wieder her und erhöht den erlittenen Mag. Schaden des Ziels für 10 Sek. um {0} %.",
     "value": {
       "0": {
         "0": "20",
@@ -141,12 +141,20 @@
         "5": "50"
       },
       "1": {
-        "0": "100",
-        "1": "120",
-        "2": "140",
-        "3": "170",
-        "4": "210",
-        "5": "250"
+        "0": "200",
+        "1": "240",
+        "2": "290",
+        "3": "350",
+        "4": "420",
+        "5": "500"
+      },
+      "2": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "21",
+        "4": "25",
+        "5": "30"
       }
     },
     "thumbnail": "heroes/Esker/uw.png",
@@ -220,13 +228,13 @@
   },
   "sw": {
     "requirement": "Wenn der Skill 6-mal verwendet wird, kann es aufgeladen und verwendet werden.",
-    "description": "Beschwört die Seele von Freude des Wanderers, Lu Etrona-Würfel und wirft die Würfel. Pro Augensumme wird für Esker der nächste Seelenwaffen-Cooldown sofort um [64ff64]10[-] % verringert und [64ffff]60[-] Sek. lang wird der ANG aller Verbündeten um [64ff64]12[-] % erhöht. Der ANG-Erhöhungseffekt kann max. [64ffff]5[-]-mal gestapelt werden.",
+    "description": "Beschwört die Seele von Freude des Wanderers, Lu Etrona-Würfel und wirft die Würfel. Pro Augensumme werden Eskers Skill-Cooldowns und der nächste Seelenwaffen-Cooldown sofort um [64ff64]10[-] % verringert und [64ffff]120[-] Sek. lang wird der ANG aller Verbündeten um [64ff64]12[-] % erhöht. Der ANG-Erhöhungseffekt kann max. [64ffff]5[-]-mal gestapelt werden.",
     "cooldown": "18",
     "uses": "7",
     "thumbnail": "heroes/Esker/sw.png",
     "advancement": {
       "1": "Die max. Stapelungen werden auf 7 geändert.",
-      "2": "Pro Stapelung wird die VERT-Durchdr. aller Verbündeten um 50 erhöht."
+      "2": "Pro Stapelung wird der Krit. Schaden aller Verbündeten um 10 % erhöht."
     },
     "story": "Diese Würfel erschienen eines Tages in Eskers Hand mit einem strahlenden Licht. Als Reaktion warf Esker sie auf dem Tisch.\n\nIn dem Moment als die Würfel fielen, öffnete sich eine Dimension der Fantasie vor Eskers Augen.\nEine Dimension, die jede Form annimmt, die ihr Meister möchte.\nEine bezaubernde Magie, die Eskers Gegner verzauberte und sie glauben ließ, dass alles real ist, was nicht real ist.\nDie Illusionswürfel waren eine Illusion, die den Geist des Gegners erschütterten.\n\nDiese Macht kam jedoch nicht ohne Preis.\nUm eine Welt zu erschaffen, die eigentlich gar nicht existieren sollte, stürzten sich die Würfel auf Eskers Willenskraft und nutzten es als Treibstoff. Der Preis für die Öffnung der großen Illusionswelt waren schreckliche Alpträume, die Esker jede Nacht quälten.\n\nSchließlich wurden die Nächte so schrecklich, dass Esker die Realität kaum von seinen Alpträumen unterscheiden konnte.\nGerade als Esker wegen den Qualen sein Leben aufgeben wollte, blühten die Erinnerungen an Stardust auf. Die schönsten Erinnerungen ...\n\nDie Würfel entkamen Eskers Griff und rollten langsam, um eine Dimension zu öffnen, die er zuvor noch nie gesehen hatte.\nEsker hörte die Schritte von jemandem zwischen den Dimensionen, die er erschaffen hatten.\n\n- Gut. Es ist das erste Mal, dass jemand meine Gegenstände dazu bringt, das zu tun wozu sie bestimmt sind.\n\nEin lächelndes Gesicht war verschwommen zu sehen ...\n- Du, der geboren wurdest, um ein Wanderer zu sein.\n- Du kannst diese Würfel nach Belieben verwenden. Ich werde dich nie davon abhalten.\n- Aber weißt du was? Ich werde dich immer aus dieser Dimension beobachten. Ich möchte nicht, dass du alleine den einsamen Weg gehst.\nHexipolia, der alte Wanderer und Schöpfer der Würfel, hat Esker seine wahre Form offenbart."
   },

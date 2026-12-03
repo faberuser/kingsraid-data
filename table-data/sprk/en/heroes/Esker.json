@@ -33,22 +33,22 @@
     "2": {
       "name": "My Turn",
       "cost": "2",
-      "cooldown": "18",
-      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]7[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice.",
+      "cooldown": "14",
+      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]10[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice. After this skill has been used 10 times, each use also grants all allies extra effects in sequence up to the number rolled on the dice: 1+: DMG taken -1%, 2+: Block +20, 3+: Crit Resist +20, 4+: DEF Penetration +20, 5+: DMG dealt to Non-Hero enemies +1%, 6: DMG dealt to Bosses +1%. Each effect stacks up to 20 times and can't be dispelled.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
       "name": "Shall I Try My Luck?",
       "cost": "4",
       "cooldown": "22",
-      "description": "Attacks all enemies and deals [ffc800]905 + 905 * Level Scaling(Skill Level) * Awakening Coefficient + 555.1% of M.ATK[-] M.DMG, permanently reducing Cooldown of this skill by 2 sec or increasing its DMG by 30%, each with a 50% chance. This effect can be stacked up to max 10 times.",
+      "description": "Attacks all enemies and deals [ffc800]905 + 905 * Level Scaling(Skill Level) * Awakening Coefficient + 555.1% of M.ATK[-] M.DMG, permanently reducing Cooldown of this skill by 2 sec or increasing its DMG by 30%, each with a 50% chance. This effect can be stacked up to max 10 times. DMG increase effect will activate after the Cooldown Reduction effect activates at max stack first.",
       "thumbnail": "heroes/Esker/skills/3.png"
     },
     "4": {
       "name": "This Is Not a Trick",
       "cost": null,
       "cooldown": null,
-      "description": "Every 10 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 10 times.",
+      "description": "Every 10 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 13 times. This effect can't be dispelled.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -98,17 +98,17 @@
       },
       "3": {
         "light": {
-          "effect": "DMG increase effect will activate after the Cooldown Reduction effect activates at max stack first.",
+          "effect": "Increases DMG by 40%.",
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "Changes the target to 4 enemies, but reduces Cooldown by 50% upon killing an enemy.",
+          "effect": "Changes the target to 5 enemies, but reduces Cooldown by 50% upon killing an enemy.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Increases the max number of stacks by 3.",
+          "effect": "At the start of each wave, gains 1 stack.",
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
@@ -123,14 +123,14 @@
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
-        "effect": "Every 10 sec, gain up to 6 stacks of Blessing of the Dice. Reduces Cooldown of active skills by 5% per 1 Blessing of the Dice gained.",
+        "effect": "After using a skill, increases DMG dealt by 4 random allies by 1%. This effect can be stacked up to max 20 times. After using skills 10 times, the effect is applied to all allies instead.",
         "thumbnail": "heroes/Esker/perks/dark.png"
       }
     }
   },
   "uw": {
     "name": "Wanderer's Pleasure, Lu Etrona Dice",
-    "description": "Upon a Critical Skill Hit, increases M.DMG that target receives by {0}% for 10 sec and recovers own Mana by {1}.",
+    "description": "Reduces Cooldown of [My Turn] by {2}%. Upon a Critical Skill Hit, increases M.DMG that target receives by {0}% for 10 sec and recovers own Mana by {1}.",
     "value": {
       "0": {
         "0": "20",
@@ -141,12 +141,20 @@
         "5": "50"
       },
       "1": {
-        "0": "100",
-        "1": "120",
-        "2": "140",
-        "3": "170",
-        "4": "210",
-        "5": "250"
+        "0": "200",
+        "1": "240",
+        "2": "290",
+        "3": "350",
+        "4": "420",
+        "5": "500"
+      },
+      "2": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "21",
+        "4": "25",
+        "5": "30"
       }
     },
     "thumbnail": "heroes/Esker/uw.png",
@@ -220,13 +228,13 @@
   },
   "sw": {
     "requirement": "Charges up upon using Skills 6 times.",
-    "description": "Summons the soul of Wanderer's Pleasure, Lu Etrona Dice, and rolls the dice. Depending on the number of the dice's dots, immediately reduces Cooldown of Esker's next Soul Weapon use by [64ff64]10[-]% and increases ATK of all allies by [64ff64]12[-]% for [64ffff]60[-] sec. The ATK Boost effect can be stacked up to max [64ffff]5[-] times.",
+    "description": "Summons the soul of Wanderer's Pleasure, Lu Etrona Dice, and rolls the dice. Depending on the number of the dice's dots, immediately reduces Cooldown of Esker's Skills and next Soul Weapon use by [64ff64]10[-]% and increases ATK of all allies by [64ff64]12[-]% for [64ffff]120[-] sec. The ATK Boost effect can be stacked up to max [64ffff]5[-] times.",
     "cooldown": "18",
     "uses": "7",
     "thumbnail": "heroes/Esker/sw.png",
     "advancement": {
       "1": "Changes the max number of stacks to 7 times.",
-      "2": "Increases DEF Penetration of all allies by 50 per every stack."
+      "2": "Increases Crit DMG of all allies by 10% per every stack."
     },
     "story": "A pair of dice that appeared one day with a brilliant light and sheltered itself inside Esker's grasp.\nEsker cast the dice onto the gambling table.\n\nThe moment the dice parted his hand, it would create a dimension of fantasy taking whatever shape its master wanted.\nThe dice held bewitching magic that enchanted Esker's opponent into believing what's not real is real.\nLies, created to confuse his opponents.\n\nBut this power came with a cost.\n\nTo create a world that was not supposed to exist, the pair of dice required an enormous amount of Esker's willpower.\nThe price of opening the grand illusion was to have horrible nightmares that consumed Esker every night.\n\nIt was a night that was so horrible that Esker could barely distinguish reality from his nightmares.\nJust when Esker was about to give up on everything because of the pain, he painfully reminisced Stardust.\nHis favorite place of all.\n\nThe dice escaped Esker's grasp and rolled away slowly as it opened a dimension never seen before.\nEsker heard someone's footsteps across the area he created.\n\n- Finally. It's the first time you made my dice do what they were supposed to do.\n\nA smiling face could be seen faintly.\n\n- You, who are born to be a wanderer, you may use this dice as you please. I will not intervene at any moment.\n- But know this: I will always watch you from this illusion so that you do not walk the lonely road by yourself.\n\nHexipolia the Wanderer, the ancient one, the creator of the dice… Revealed its true form to Esker."
   },
