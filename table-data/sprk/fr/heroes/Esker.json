@@ -34,7 +34,7 @@
       "name": "C'est mon tour",
       "cost": "2",
       "cooldown": "14",
-      "description": "Lance les dés et augmente respectivement de 20 + 20 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil points et 10% l'ATQ et les DEG Crit de 2 alliés choisis au hasard pendant 60 sec. Cet effet peut se cumuler jusqu'à 10 fois et le nombre de cibles augmente de 1 par point obtenu avec les dés. Après 10 utilisations de cette compétence, chaque utilisation confère aussi à tous les alliés des effets supplémentaires dans l'ordre, selon le résultat des dés : 1+ : DEG reçus -1%, 2+ : Blocage +20, 3+ : Résistance Crit +20, 4+ : Pénétration DEF +20, 5+ : DEG infligés aux ennemis non-héros +1%, 6 : DEG infligés aux Boss +1%. Chaque effet est cumulable 20 fois et ne peut pas être dissipé.",
+      "description": "Lance les dés et augmente respectivement de 20 + 20 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil points et 7% l'ATQ et les DEG Crit de 2 alliés choisis au hasard pendant 60 sec. Cet effet peut se cumuler jusqu'à 10 fois et le nombre de cibles augmente de 1 par point obtenu avec les dés. Si Esker possède au moins 10 charges de [Sans trucage] lors de l'utilisation, confère aussi à tous les alliés des effets supplémentaires dans l'ordre, selon le résultat des dés : 1+ : DEG infligés +1,5%, 2+ : Pénétration DEF +30, 3+ : Blocage +30, 4+ : Résistance Crit +20, 5+ : PV +2%, 6 : DEG reçus -2%. Chaque effet est cumulable 10 fois et ne peut pas être dissipé.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
@@ -48,7 +48,7 @@
       "name": "Sans trucage",
       "cost": null,
       "cooldown": null,
-      "description": "Toutes les 10 sec, augmente l'ATQ de [64ff64]18 + 18 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] points et la DEF de [64ff64]11 + 11 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-]. Cet effet peut se cumuler jusqu'à 13 fois. Cet effet ne peut pas être dissipé.",
+      "description": "Toutes les 10 sec, augmente l'ATQ de [64ff64]18 + 18 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] points et la DEF de [64ff64]11 + 11 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-]. Cet effet peut se cumuler jusqu'à 13 fois. Cet effet ne peut pas être dissipé. Augmente de 3% par charge les DEG infligés aux ennemis non-Héros.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Esker/perks/s2l.png"
         },
         "dark": {
-          "effect": "Réduit le coût en PM de 1.",
+          "effect": "Double les effets supplémentaires des dés, mais ils ne s'appliquent qu'à soi-même.",
           "thumbnail": "heroes/Esker/perks/s2d.png"
         }
       },
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "5 ennemis sont maintenant pris pour cibles, mais le temps de recharge est réduit de 50% à chaque ennemi vaincu.",
+          "effect": "L'effet de réduction du temps de recharge s'applique 3 fois par utilisation, mais l'augmentation des DEG ne peut se cumuler que 4 fois.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Au début de chaque vague, obtient 1 charge.",
+          "effect": "Augmente de 40% l'effet d'augmentation de l'ATQ.",
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
-          "effect": "Augmente de 3% par charge les DEG infligés aux ennemis non-Héros.",
+          "effect": "Si la limite de temps du combat est de 210 sec ou moins au début du combat, [C'est mon tour] lance un dé supplémentaire et confère 1 charge de cette compétence lors de son utilisation.",
           "thumbnail": "heroes/Esker/perks/s4d.png"
         }
       }
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
-        "effect": "Après chaque utilisation de compétence, augmente les DEG infligés par 4 alliés au hasard de 1%. Cumulable 20 fois. Après 10 utilisations de compétences, l'effet s'applique à tous les alliés.",
+        "effect": "Toutes les 5 sec, cumule jusqu'à 6 charges de Bénédiction des dés. Réduit le temps de recharge des compétences actives de 3% par charge de Bénédiction des dés.",
         "thumbnail": "heroes/Esker/perks/dark.png"
       }
     }

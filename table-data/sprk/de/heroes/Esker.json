@@ -34,7 +34,7 @@
       "name": "Ich bin dran",
       "cost": "2",
       "cooldown": "14",
-      "description": "Lässt die Würfel rollen und erhöht für 60 Sek. den ANG von 2 zufälligen Verbündeten um [64ff64]20 + 20 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und den Krit. Schaden um [64ff64]10[-] %. Dieser Effekt kann bis zu 10-mal gestapelt werden und die Anzahl der Ziele erhöht sich mit jedem Punkt auf den Würfeln um 1. Nachdem dieser Skill 10-mal eingesetzt wurde, erhalten bei jedem Einsatz alle Verbündeten je nach gewürfelter Augenzahl der Reihe nach zusätzliche Effekte: ab 1: erlittener Schaden -1 %, ab 2: Block +20, ab 3: Krit.-Resistenz +20, ab 4: VERT-Durchdr. +20, ab 5: Schaden an Feinden, die keine Helden sind, +1 %, bei 6: Schaden an Bossen +1 %. Jeder Effekt kann bis zu 20-mal gestapelt und nicht entfernt werden.",
+      "description": "Lässt die Würfel rollen und erhöht für 60 Sek. den ANG von 2 zufälligen Verbündeten um [64ff64]20 + 20 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und den Krit. Schaden um [64ff64]7[-] %. Dieser Effekt kann bis zu 10-mal gestapelt werden und die Anzahl der Ziele erhöht sich mit jedem Punkt auf den Würfeln um 1. Hat Esker beim Einsatz mindestens 10 Stapel von [Das ist kein Trick], erhalten alle Verbündeten je nach gewürfelter Augenzahl der Reihe nach zusätzliche Effekte: ab 1: verursachter Schaden +1,5 %, ab 2: VERT-Durchdr. +30, ab 3: Block +30, ab 4: Krit.-Resistenz +20, ab 5: LP +2 %, bei 6: erlittener Schaden -2 %. Jeder Effekt kann bis zu 10-mal gestapelt und nicht entfernt werden.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
@@ -48,7 +48,7 @@
       "name": "Das ist kein Trick",
       "cost": null,
       "cooldown": null,
-      "description": "Erhöht alle 10 Sek. den eigenen ANG um [64ff64]18 + 18 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und die VERT um [64ff64]11 + 11 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Dieser Effekt kann bis zu 13-mal gestapelt werden. Dieser Effekt kann nicht entfernt werden.",
+      "description": "Erhöht alle 10 Sek. den eigenen ANG um [64ff64]18 + 18 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und die VERT um [64ff64]11 + 11 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-]. Dieser Effekt kann bis zu 13-mal gestapelt werden. Dieser Effekt kann nicht entfernt werden. Erhöht den Schaden gegen Feinde, die keine Helden sind, pro Stapel um 3 %.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Esker/perks/s2l.png"
         },
         "dark": {
-          "effect": "Verringert die Manakosten um 1.",
+          "effect": "Verdoppelt die zusätzlichen Würfeleffekte, sie wirken jedoch nur auf einen selbst.",
           "thumbnail": "heroes/Esker/perks/s2d.png"
         }
       },
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "Es werden 5 Feinde anvisiert, dafür wird der Cooldown um 50 % verringert, wenn ein Feind getötet wird.",
+          "effect": "Der Cooldown-Reduktionseffekt wird pro Einsatz 3-mal angewendet, aber der Schadenserhöhungseffekt kann nur bis zu 4-mal gestapelt werden.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "Zu Beginn jeder Welle wird 1 Stapel gewährt.",
+          "effect": "Erhöht den ANG-Erhöhungseffekt um 40 %.",
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
-          "effect": "Erhöht den Schaden gegen Feinde, die keine Helden sind, pro Stapel um 3 %.",
+          "effect": "Beträgt das Zeitlimit des Kampfes zu Kampfbeginn 210 Sek. oder weniger, wirft [Ich bin dran] beim Einsatz einen zusätzlichen Würfel und gewährt 1 Stapel dieses Skills.",
           "thumbnail": "heroes/Esker/perks/s4d.png"
         }
       }
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
-        "effect": "Nach dem Einsatz eines Skills wird der verursachte Schaden von 4 zufälligen Verbündeten um 1 % erhöht. Kann bis zu 20-mal gestapelt werden. Nach 10 Skill-Einsätzen gilt der Effekt für alle Verbündeten.",
+        "effect": "Gewährt alle 5 Sek. bis zu 6 Stapel von Segen der Würfel. Verringert den Cooldown von aktiven Skills um 3 % pro Stapel von Segen der Würfel.",
         "thumbnail": "heroes/Esker/perks/dark.png"
       }
     }

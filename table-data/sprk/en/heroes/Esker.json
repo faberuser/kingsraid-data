@@ -34,7 +34,7 @@
       "name": "My Turn",
       "cost": "2",
       "cooldown": "14",
-      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]10[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice. After this skill has been used 10 times, each use also grants all allies extra effects in sequence up to the number rolled on the dice: 1+: DMG taken -1%, 2+: Block +20, 3+: Crit Resist +20, 4+: DEF Penetration +20, 5+: DMG dealt to Non-Hero enemies +1%, 6: DMG dealt to Bosses +1%. Each effect stacks up to 20 times and can't be dispelled.",
+      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]7[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice. When this skill is used while Esker has 10 or more stacks of [This Is Not a Trick], it also grants all allies extra effects in sequence up to the number rolled on the dice: 1+: DMG dealt +1.5%, 2+: DEF Penetration +30, 3+: Block +30, 4+: Crit Resist +20, 5+: HP +2%, 6: DMG taken -2%. Each effect can be stacked up to max 10 times and can't be dispelled.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
@@ -48,7 +48,7 @@
       "name": "This Is Not a Trick",
       "cost": null,
       "cooldown": null,
-      "description": "Every 10 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 13 times. This effect can't be dispelled.",
+      "description": "Every 10 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 13 times. This effect can't be dispelled. Increases DMG against Non-Hero enemies by 3% per stack.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Esker/perks/s2l.png"
         },
         "dark": {
-          "effect": "Reduces Mana Cost by 1.",
+          "effect": "Doubles the extra dice effects, but they are granted only to self.",
           "thumbnail": "heroes/Esker/perks/s2d.png"
         }
       },
@@ -102,17 +102,17 @@
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "Changes the target to 5 enemies, but reduces Cooldown by 50% upon killing an enemy.",
+          "effect": "The Cooldown Reduction effect is applied 3 times per use, but the DMG increase effect can be stacked up to max 4 times.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
       "4": {
         "light": {
-          "effect": "At the start of each wave, gains 1 stack.",
+          "effect": "Increases the ATK boost by 40%.",
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
-          "effect": "Increases DMG against Non-Hero enemies by 3% per stack.",
+          "effect": "If the battle's time limit is 210 sec or less when the battle starts, [My Turn] rolls an extra die and grants 1 stack of this skill when used.",
           "thumbnail": "heroes/Esker/perks/s4d.png"
         }
       }
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
-        "effect": "After using a skill, increases DMG dealt by 4 random allies by 1%. This effect can be stacked up to max 20 times. After using skills 10 times, the effect is applied to all allies instead.",
+        "effect": "Every 5 sec, gain up to 6 stacks of Blessing of the Dice. Reduces Cooldown of active skills by 3% per 1 Blessing of the Dice gained.",
         "thumbnail": "heroes/Esker/perks/dark.png"
       }
     }
