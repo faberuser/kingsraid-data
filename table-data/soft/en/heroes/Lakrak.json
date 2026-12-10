@@ -1,0 +1,251 @@
+{
+  "id": "Lakrak",
+  "profile": {
+    "name": "Lakrak",
+    "title": "Hunter of the Hand Cannon Lakrak",
+    "class": "Mechanic",
+    "position": "Middle-400",
+    "attack_range": "700",
+    "damage_type": "Physical",
+    "gender": "Male",
+    "age": "19",
+    "height": "120",
+    "race": "Goblin",
+    "constellation": "Graham the Thief",
+    "birth": {
+      "month": 5,
+      "day": 12,
+      "monthName": "Month of Hope"
+    },
+    "like": "Gunpowder, guns, cannons",
+    "dislike": "Foolish Goblins",
+    "story": "This eccentric albino Goblin enjoys developing powerful weapons more than anything else. Having been harassed and ostracized by other Goblins due to his skin color, he feels no compassion toward his kind. He would gladly shoot, blow up, and smash even a fellow Goblin to test his weapons. However, he also expresses his gratitude to those who help him, and this is how he became Roi's friend. Unfortunately, he is terrible at remembering faces, so he often tries to shoot Roi before he recalls who he is.",
+    "thumbnail": "heroes/Lakrak/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Rapid Fire",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Deals [ffc800]496*(0.7+(0.3*Skill Level*Awakening Coefficient))+314% ATK[-] Physical DMG to enemies in a frontal straight-line area and stuns them for [64ffff]1sec[-]. Non-hero enemies take additional [ffc800]776*(0.7+(0.3*Skill Level*Awakening Coefficient))+491% ATK[-] Physical DMG.\n\n[fa96fa][Experiment Success!]:[-] This skill does not trigger a cooldown.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/1.png"
+    },
+    "2": {
+      "name": "Smoke Bomb",
+      "cost": "2",
+      "cooldown": "14",
+      "description": "Deals [ffc800]330*(0.7+(0.3*Skill Level*Awakening Coefficient))+209% ATK[-] Physical DMG to the target and nearby enemies, inflicting [fa96fa][Explosive Substance][-] for [64ffff]7sec[-], increasing Physical DMG taken by [ff6464]20%[-] and inflicting [fa96fa]Blind[-] for [64ffff]1sec[-].\n\n[fa96fa][Experiment Success!]:[-] Removes beneficial effects from enemies within the area.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/2.png"
+    },
+    "3": {
+      "name": "Glue Bomb",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Attaches a sticky bomb to a random enemy.\nAfter [64ffff]3sec[-], the bomb explodes, dealing [ffc800]845*(0.7+(0.3*Skill Level*Awakening Coefficient))+535% ATK[-] Physical DMG to the target and nearby enemies, and stunning them for [64ffff]1sec[-]. Enemies afflicted with [fa96fa][Explosive Substance][-] take additional [ffc800]475*(0.7+(0.3*Skill Level*Awakening Coefficient))+301% ATK[-] Physical DMG.\n\n[fa96fa][Experiment Success!]:[-] The bomb explodes immediately upon attachment.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/3.png"
+    },
+    "4": {
+      "name": "Load Cannon",
+      "cost": null,
+      "cooldown": null,
+      "description": "Normal attacks have a [64ffff]15%[-] chance to fire a shell that deals [ffc800]787*(0.7+(0.3*Skill Level*Awakening Coefficient))+498% ATK[-] P.DMG to the target and nearby enemies and [fa96fa]stuns[-] them for [64ffff]3[-] sec.\nAfter each skill, attempts [fa96fa][Experiment][-] with a [64ffff]50%[-] chance to enhance the next skill. Enhanced skills do not trigger [fa96fa][Experiment][-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Deals DMG and Stuns the enemy for 1 sec."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Damage increases by 50%.",
+          "thumbnail": "heroes/Lakrak/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Reduces the target's Mana by 700.",
+          "thumbnail": "heroes/Lakrak/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost is reduced by 1000.",
+          "thumbnail": "heroes/Lakrak/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Increases the duration of Blind by 1 sec.",
+          "thumbnail": "heroes/Lakrak/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana cost increases by 2000, and the number of bomb placements is changed to 2.",
+          "thumbnail": "heroes/Lakrak/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Changes the target to the enemy with the highest ATK.",
+          "thumbnail": "heroes/Lakrak/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Shell activation chance increases to 25%, and stun duration increases by 0.5 sec.",
+          "thumbnail": "heroes/Lakrak/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "On [Experiment] success, restores 500 Mana.",
+          "thumbnail": "heroes/Lakrak/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit DMG +22%",
+        "thumbnail": "heroes/Lakrak/perks/light.png"
+      },
+      "dark": {
+        "effect": "On [Experiment] success, increases Attack Speed by 18% and Status Ailment Accuracy by 220 for 10 sec.",
+        "thumbnail": "heroes/Lakrak/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Lakrak MK-1",
+    "description": "[Experiment] success chance increases by {0}%.\nOn [Experiment] success, Attack increases by {1}%, Attack Speed increases by {2}%, and damage dealt to non-hero enemies increases by {3}%. This effect stacks up to 3 times and cannot be dispelled.",
+    "thumbnail": "heroes/Lakrak/uw.png",
+    "story": "The destructive yet artistic magnum opus of a quirky Goblin inventor. This single-hand cannon packs the maximum amount of firepower a single Goblin can physically handle. Despite the dangerous amount of gunpowder used, this weapon has fortunately not blown up yet.",
+    "value": {
+      "0": {
+        "0": "25",
+        "1": "30",
+        "2": "35",
+        "3": "40",
+        "4": "45",
+        "5": "50"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "3": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Cudgel Bullet",
+      "description": "[Rapid Fire] Increases DMG by 50%, and recovers {0} Mana upon a Critical Hit.",
+      "thumbnail": "heroes/Lakrak/ut/1.png",
+      "story": "A self-defense bullet with lower killing power.\nThis bullet, whose design is based on Lakrak's knowledge in precise explosive engineering, is used to cause knock-back when using Rapid Fire. To minimize unnecessary killing, he makes it a point to label all his explosives.",
+      "value": {
+        "0": {
+          "0": "250",
+          "1": "300",
+          "2": "350",
+          "3": "400",
+          "4": "450",
+          "5": "500"
+        }
+      }
+    },
+    "2": {
+      "name": "Special Gas Mask",
+      "description": "[Smoke Bomb] Reduces Cooldown by 30% and increases the duration of Blind by {0} sec.",
+      "thumbnail": "heroes/Lakrak/ut/2.png",
+      "story": "A high-performing mask that was made with special materials that Lakrak obtained from around the Orbis Continent. \nThis mask is made from Harpy's first feather, a dragon's scales, a leaf from the World Tree, and the empire's mithril, which are all hard to find. \nThis mask protects one from poisonous gas as well as the blinding effect of Smoke Bombs.",
+      "value": {
+        "0": {
+          "0": "0.5",
+          "1": "0.6",
+          "2": "0.7",
+          "3": "0.8",
+          "4": "0.9",
+          "5": "1"
+        }
+      }
+    },
+    "3": {
+      "name": "Goblincraft Special High-Density Gunpowder",
+      "description": "[Glue Bomb] Increases DMG by 50% and reduces the Heal Rate of the hit target by {0}% for 7 sec.",
+      "thumbnail": "heroes/Lakrak/ut/3.png",
+      "story": "Gunpowder made with Lakrak's dangerous secret recipe. \nLakrak believed that simple explosions weren't effective enough in terms of battle strategy, so he added some formic acid and stinging nettle poison to add a stunning effect. \nIt requires an extremely accurate filtering process, and he uses it in secret to avoid abuse.",
+      "value": {
+        "0": {
+          "0": "15",
+          "1": "18",
+          "2": "21",
+          "3": "24",
+          "4": "27",
+          "5": "30"
+        }
+      }
+    },
+    "4": {
+      "name": "Bada Boom Cannonball",
+      "description": "[Load Cannon] Reduces Mana of hit targets by {0}. The first hit at the beginning of each battle is guaranteed to activate [Load Cannon].",
+      "thumbnail": "heroes/Lakrak/ut/4.png",
+      "story": "A cannon shell Lakrak made in collaboration with Miruru Pirates.\nAfter overcoming many hardships, Miruru Pirates and Lakrak joined hands and worked together for this monster of a weapon.\nThe special Miruru gunpowder added a significant amount of destructive power to Lakrak's cannonball.",
+      "value": {
+        "0": {
+          "0": "700",
+          "1": "800",
+          "2": "1000",
+          "3": "1100",
+          "4": "1300",
+          "5": "1400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up over [64ff64]18[-] sec.",
+    "description": "Summons the soul of Lakrak MK-1 for 12 seconds. Every 4 seconds it hits the area around a random enemy 5 times for physical damage equal to 27.8% of attack, stuns enemies for 1.3 seconds and increases their physical damage taken by 19% for 8 seconds.",
+    "cooldown": "19",
+    "uses": "6",
+    "thumbnail": "heroes/Lakrak/sw.png",
+    "advancement": {
+      "1": "Becomes immune to CC for 2.8 sec.",
+      "2": "Every 4 sec, reduces cooldown of all skills by 0.9 sec."
+    },
+    "story": "Lakrak had made many weapons, but nothing surpassed Lakrak MK-1. Not only did this weapon not malfunction even if it was overloaded with excess black powder, but also consistently delivered powerful blasts which met Lakrak’s standard for ‘ideal’ firepower.\nLakrak however, did not stop there.\nAlthough Lakrak was a small, weak goblin, he never stopped with the development of the ultimate weapon, and it was his everything.\nIn the end, Lakrak’s endless desire to create the ultimate weapon awakened the soul accumulated within Lakrak MK-1.\nTo satiate its creator’s needs, soul of Lakrak MK-1 became obsessed with devastating firepower, but it seems to be neglecting the fact that its obsession is potentially life-threatening to its master."
+  },
+  "splashart": "heroes/Lakrak/sa.png",
+  "costumes": "heroes/Lakrak/cos"
+}

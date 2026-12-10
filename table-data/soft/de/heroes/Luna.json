@@ -1,0 +1,243 @@
+{
+  "id": "Luna",
+  "profile": {
+    "name": "Luna",
+    "title": "Kind des Mondlichts Luna",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "2900",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "???",
+    "height": "110",
+    "race": "Tierkreuzungen (Hase)",
+    "constellation": "Kandala, der Eroberer",
+    "birth": {
+      "month": 8,
+      "day": 8,
+      "monthName": "Monat der Lebenskraft"
+    },
+    "like": "Karotten; Freunde",
+    "dislike": "Hunger",
+    "story": "Lulus sind ein Volk seltener Tierkreuzungen, die äußerst selten sind und oftmals als mythisch angesehen werden. Sie leben in einer extrem kalten Region und haben Angst vor dem Kontakt mit der Außenwelt. Eines Tages wurde ein Lulu-Kind mit einer für sein Volk völlig untypischen Persönlichkeit geboren. Dieses Kind ist Luna. Sie war keines unglücklich über das Verhalten ihres Volkes und hatte auch keine große Absicht, die Außenwelt zu erkunden. Sie wollte einfach nur Blumen pflücken. Dann ging sie etwas weiter, um einige gefrorene Zweige für ihre Schleuder zu klauben. Und schließlich folgte sie dem Geruch einer süßen, roten Frucht. Und ehe sie sich’s versah, war sie draußen und lief in Richtung eines Karottenfelds fernab des Berges.",
+    "thumbnail": "heroes/Luna/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pew!",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Abpraller × [64ffff]4[-] · nächster Gegner → pro getroffenem Ziel: magischer Schaden [ffc800]535*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+338% × ANG[-]. Entfernung zum Ziel ↑ → Schaden ↑ · zählt als Standardangriff.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/1.png"
+    },
+    "2": {
+      "name": "Achtung, oben!",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "zufälliger Gegner und Gegner in seiner Nähe: Treffer [64ffff]2[-], magischer Schaden [ffc800]523*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+331% × ANG[-] pro Treffer, [fa96fa]Betäubung[-] ([64ffff]1[-] Sek.). Entfernung zum Ziel ↑ → Schaden ↑.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/2.png"
+    },
+    "3": {
+      "name": "Funkel Funkel",
+      "cost": "4",
+      "cooldown": "16",
+      "description": "Gegner im Wirkungsbereich: magischer Schaden [ffc800]157*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+99% × ANG[-] × [64ffff]6[-], [fa96fa]Rückstoß[-] ([64ffff]1[-] Sek.), kritische Trefferchance −[ff6464]52%[-] ([64ffff]4[-] Sek.). Entfernung zum Ziel ↑ → Schaden ↑.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/3.png"
+    },
+    "4": {
+      "name": "Hab dich!",
+      "cost": null,
+      "cooldown": "12",
+      "description": "entferntester Gegner: magischer Schaden [ffc800]1288*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+816% × ANG[-], [fa96fa]Rückstoß[-] ([64ffff]2.1[-] Sek.), erlittener magischer Schaden +[ff6464]18%[-] ([64ffff]14[-] Sek.). Entfernung zum Ziel ↑ → Schaden ↑.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Luna/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Stuns Gegner trafen für 0.6 Sek.",
+          "thumbnail": "heroes/Luna/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 2000, aber die Anzahl der Treffer erhöht um 2.",
+          "thumbnail": "heroes/Luna/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 1000, aber zielt auf den entferntesten Feind.",
+          "thumbnail": "heroes/Luna/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Luna/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Verringert PRÄZ von Treffergegnern um 500 für 4 Sek.",
+          "thumbnail": "heroes/Luna/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Entfernt positive Effekte vom Ziel.",
+          "thumbnail": "heroes/Luna/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Erhöht Abklingzeit um 6 Sek, ändert jedoch die Anzahl der Ziele in 2.",
+          "thumbnail": "heroes/Luna/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Luna/perks/light.png"
+      },
+      "dark": {
+        "effect": "Erhöht verursachter Schaden zu Gegner, die keine Helden sind um 18% und verringert erlittener Schaden von Gegner, die keine Helden sind um 18%.",
+        "thumbnail": "heroes/Luna/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Blume der Ewigkeit, Hyacinth",
+    "description": "Kritischer Schaden ist erhöht um {0}%, Normaler Angriff Schaden um {1}% und Angriffsbereich um {2}%.",
+    "thumbnail": "heroes/Luna/uw.png",
+    "story": "Eine Schleuder, die aus einer Hyazinthe hergestellt wurde. Dieser silbrige Baum wächst nur in sehr kalten Regionen. Es heißt, Hyazinthen hätten den Segen der Eiskönigin erhalten und wären in der Lage, selbst bei extremer Kälte leuchtend-rote Beeren zu tragen. Allein die Berührung eines Hyazinthenzweiges ermöglicht es einer Person, die Kälte um sie herum zu vergessen. Diese gesegneten Bäume haben außerdem die Macht, Schneestürme und Frost herbeizurufen. Selbstverständlich können diese Kräfte am besten genutzt werden, wenn man die Bäume zum Schnitzen von Waffen verwendet.",
+    "value": {
+      "0": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "19",
+        "4": "22",
+        "5": "24"
+      },
+      "1": {
+        "0": "14",
+        "1": "17",
+        "2": "20",
+        "3": "22",
+        "4": "25",
+        "5": "28"
+      },
+      "2": {
+        "0": "15",
+        "1": "18",
+        "2": "21",
+        "3": "24",
+        "4": "27",
+        "5": "30"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Goldene Glocke des Glücks",
+      "description": "[Pew!] Erhöht Schaden von {0}% und ignoriert den Block des Ziels.",
+      "thumbnail": "heroes/Luna/ut/1.png",
+      "story": "Eine goldene Glocke, die Glück bringt.\nLuna liebt diese Glocke und sie glitzert hell, wenn sie umherwandert. Nur Karotten bedeuten ihr noch mehr. Der Klang der goldenen Glocke hat eine mystische Kraft, mit der sie das Glück ihrer Heimat beschwören kann.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Mondlicht-Karotte",
+      "description": "[Achtung, oben!] Erhöht den Schaden um {0}%. Ein kritischer Treffer verringert die verbleibende Abklingzeit um 10%.",
+      "thumbnail": "heroes/Luna/ut/2.png",
+      "story": "Eine Karotte, die gewachsen ist, indem sie tausendmal Mondlicht erhielt. \nWird jemand von der Karotte getroffen, wird alles Böse aus ihm entfernt und er ist in der Lage, Gut und Böse zu unterscheiden.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Niemals schmelzende Schneeblume",
+      "description": "[Funkel Funkel] Verringert M.Crit Resist um {0}, und diese Reduktion wird zu nicht entfernbar.",
+      "thumbnail": "heroes/Luna/ut/3.png",
+      "story": "Eine legendäre Blume der Schneefelder, die im niemals schmelzenden Land des Windland-Schneegebirges blüht. Es heißt, dass sie die Energie im Körper ihres Meisters klar und schön fließen lässt. Ein Gegenstand, der Lunas reine Energie noch heller scheinen lässt.",
+      "value": {
+        "0": {
+          "0": "269",
+          "1": "323",
+          "2": "377",
+          "3": "430",
+          "4": "484",
+          "5": "538"
+        }
+      }
+    },
+    "4": {
+      "name": "Karottenkuchen",
+      "description": "[Hab dich!] verringert Abklingzeit um {0} Sek und reinigt sich selbst, wenn sie von einem Massenkontrolle einmal je 15 Sek.",
+      "thumbnail": "heroes/Luna/ut/4.png",
+      "story": "Junos spezieller Karottenkuchen.\nDieser spezielle Karottenkuchen wurde für Luna gebacken, die ihre Familie in ihrer Heimat und die Karotten, die sie immer gegessen hat, vermisst.\nDa der Kuchen gleich schmeckt wie die Karotten, die Luna immer zu Hause gegessen hat, ist er zu ihrer neuen Seelennahrung geworden.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]17[-] Sek.",
+    "description": "Seelenbeschwörung: Blume der Ewigkeit, Hyacinth → nahe Gegner: magischer Schaden (28.5% × Angriff), Einfrieren (1.6 Sek.), Rückstoß. anschließend → eingefrorene Gegner: magischer Schaden (104% × Angriff). Anwender: kritischer Schaden +28% (10 Sek.).",
+    "cooldown": "17",
+    "uses": "5",
+    "thumbnail": "heroes/Luna/sw.png",
+    "advancement": {
+      "1": "Für die Dauer, erhöht ANG um 70%.",
+      "2": "Für die Dauer, erhöht die Anzahl der Normaler Angriff Ziele zu 2 und klopft Ziele zurück für 1 Sek auf Treffer."
+    },
+    "story": "Die Blume verdorrte nie. Egal wie stark der Regen fiel, egal wie viel Schnee fiel, sie blieb stark. Wie Lunas endlose Unschuld verdorrte die Blume nicht und hielt durch. Die Blume beseitigte die Kälte des steilen Schneeberges und unterdrückte den wütenden Schneesturm für das kleine, schwache Mädchen und folgte ihr, wohin sie ging. Als die Neugier des unschuldigen Mädchens die Blume berührte, zeigte es dem Mädchen schließlich seine wahre Form.\n- Du hast mich endlich gefunden, liebes kleines Mädchen."
+  },
+  "splashart": "heroes/Luna/sa.png",
+  "costumes": "heroes/Luna/cos"
+}

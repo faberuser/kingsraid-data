@@ -1,0 +1,235 @@
+{
+  "id": "Dimael",
+  "profile": {
+    "name": "Dimael",
+    "title": "Dimael, Chasseur dans l'Ombre",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "1700",
+    "damage_type": "Magical",
+    "gender": "Homme",
+    "age": "163 ans (Âge humain : 16)",
+    "height": "189",
+    "race": "Elfe-sombre",
+    "constellation": "Mira la Ménestrelle",
+    "birth": {
+      "month": 6,
+      "day": 13,
+      "monthName": "Mois de l'Amour"
+    },
+    "like": "Sa sœur",
+    "dislike": "Ses congénères qui ont laissé mourir sa petite sœur",
+    "story": "Cet Elfe-Sombre solitaire a juré de venger la mort de sa sœur, tuée par sa propre race. Après avoir survécu de justesse à son déploiement dans le Désert Aegina, il retourna chez lui pour découvrir avec horreur que sa sœur avait été tuée lors d'un sacrifice elfique. Hurlant son nom dans les ténèbres, il succomba à la folie. Il finit par jurer qu'il se vengerait des siens, les meurtriers de sa sœur.",
+    "thumbnail": "heroes/Dimael/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Carnage de l'Ombre",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "ennemis × 1: coups [64ffff]4[-], dégâts magiques [ffc800]465*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+294% × ATQ[-] par coup. puis → flèche puissante: dégâts magiques [ffc800]798*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+505% × ATQ[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/1.png"
+    },
+    "2": {
+      "name": "Entrave noire",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "cible: dégâts magiques [ffc800]2183*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+1383% × ATQ[-], [fa96fa]Immobilisation[-] ([64ffff]3.5[-] s). autres ennemis proches: dégâts magiques [ffc800]1819*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+1153% × ATQ[-], [fa96fa]Immobilisation[-] (même durée).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/2.png"
+    },
+    "3": {
+      "name": "Vague de l'Ombre",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "visée · ennemis × 1 → ennemis en ligne droite: dégâts magiques [ffc800]2226*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+1411% × ATQ[-], [fa96fa]Aveuglement[-] ([64ffff]3.5[-] s).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/3.png"
+    },
+    "4": {
+      "name": "Tache Noire",
+      "cost": null,
+      "cooldown": null,
+      "description": "à chaque coup au but → cible: supplémentaire dégâts magiques [ffc800]73*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+46% × ATQ[-]. pénétration de défense magique +[64ff64]1000[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "La cible prend [64ff64]30[-] % augmenté DEG M."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "S'il n'y a que l'ennemi 1, DEG infligés est augmenté de 80%.",
+          "thumbnail": "heroes/Dimael/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Lors d'un coup, a une chance 25% d'aveugler la cible pour 3 sec.",
+          "thumbnail": "heroes/Dimael/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Dimael/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Tire ensemble les cibles touchées.",
+          "thumbnail": "heroes/Dimael/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Le coût PM est augmenté de 1000, et DEG infligés est augmenté de 100%.",
+          "thumbnail": "heroes/Dimael/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Enlève les effets bénéfiques des ennemis dans la plage.",
+          "thumbnail": "heroes/Dimael/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "DEG est augmenté de 50%.",
+          "thumbnail": "heroes/Dimael/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Sur Attaque automatique, a une chance 10% d'utiliser la compétence [Carnage de l'Ombre].",
+          "thumbnail": "heroes/Dimael/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Vitesse d'ATQ +9%",
+        "thumbnail": "heroes/Dimael/perks/light.png"
+      },
+      "dark": {
+        "effect": "Chaque attaque normale inflige à la cible des dégâts magiques supplémentaires égaux à 52.8% de l’ATQ et rend 66 PM à l’attaquant. Il y a 10% de chances que les dégâts supplémentaires et les PM rendus soient tous deux doublés.",
+        "thumbnail": "heroes/Dimael/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Nerius, les Larmes de la Lune",
+    "description": "Au succès, a une chance {0}% à infliger DEG M égale à {1}% de l'ATQ et de réduire la temps de recharge de toutes les compétences de 10%.",
+    "thumbnail": "heroes/Dimael/uw.png",
+    "story": "Un trésor des Elfes-Sombres fut créé à l'aide d'une puissante pierre de rayon de lune d'Arrovina et d'une branche d'arbre de lune de la meilleure qualité. Nerius est idéal pour la magie Clair de Lune et c'est l'une des armes magiques les plus puissantes des Elfes-Sombres. Cependant, on dit que sa superbe lueur lunaire peut facilement être souillée par les ténèbres. Un amour sublime s'est retrouvé plongé dans une obscurité profonde et l'Elfe-Sombre cherchant à se venger a fusionné les ténèbres dans cette arme.",
+    "value": {
+      "0": {
+        "0": "12.5",
+        "1": "14.2",
+        "2": "15.8",
+        "3": "18.3",
+        "4": "20.8",
+        "5": "25"
+      },
+      "1": {
+        "0": "503",
+        "1": "572",
+        "2": "636",
+        "3": "737",
+        "4": "874",
+        "5": "1007"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Vœu de la lune noire",
+      "description": "[Carnage de l'Ombre] Dissout tous les effets négatifs d'auto et réduit Temps de recharge de {0} sec.",
+      "thumbnail": "heroes/Dimael/ut/1.png",
+      "story": "C'est l'une des dagues que Dimael a partagé avec ses camarades déployés à Aegina.\nIl leur remit ces dagues dans le désert, par une nuit de Lune noire. Après quoi, tous firent le vœu d'affronter leur destin.\nIls s'aidèrent et se soignèrent mutuellement, tout en repoussant les créatures maléfiques qui surgissaient de la faille.\nPar malheur, Dimael fut le seul à revenir vivant d'Aegina.",
+      "value": {
+        "0": {
+          "0": "1.25",
+          "1": "1.42",
+          "2": "1.58",
+          "3": "1.83",
+          "4": "2.17",
+          "5": "2.5"
+        }
+      }
+    },
+    "2": {
+      "name": "Bracelet incassable",
+      "description": "[Entrave noire] Augmente DEG par 50% et augmente DEG M reçus par la cible {0}% pour 6 sec .",
+      "thumbnail": "heroes/Dimael/ut/2.png",
+      "story": "Bracelet porté par Epigael il y a fort longtemps. Il comporte du morion de l’ombre, joyaux infiniment précieux aux yeux des Elfes-Sombres. \nL’on raconte que les âmes de ceux qui taillent le morion de l’ombre sont liées par un fil et qu’ils se reverront dans leur prochaine vie.",
+      "value": {
+        "0": {
+          "0": "13",
+          "1": "15",
+          "2": "16",
+          "3": "19",
+          "4": "23",
+          "5": "26"
+        }
+      }
+    },
+    "3": {
+      "name": "Œil des ombres",
+      "description": "[Vague de l'Ombre] Augmente DEG par 50% et augmente la durée de Blind par {0} sec.",
+      "thumbnail": "heroes/Dimael/ut/3.png",
+      "story": "Fragments de larmes de la bête Heltanios, qui vivait au fond de la Fontaine de Vie. Elle libérait des ténèbres pures et ceux qui croisaient son regard se faisaient dérober l’âme par la puissante énergie ténébreuse.\nCeux qui maîtrisent ses yeux obtiennent énormément de puissance et de connaissances. Lorsque Dimael fut capturé à Aegina et se retrouva aux portes de la mort, Maria incrusta ces fragments d’yeux.",
+      "value": {
+        "0": {
+          "0": "1.35",
+          "1": "1.62",
+          "2": "1.89",
+          "3": "2.16",
+          "4": "2.43",
+          "5": "2.7"
+        }
+      }
+    },
+    "4": {
+      "name": "Couronne noire",
+      "description": "[Tache Noire] · attaque normale: portée +27%. [Carnage de l'Ombre]: portée +23%. à chaque coup au but: dégâts +{0}%. dégâts ↑ · max. 10 cumuls.",
+      "thumbnail": "heroes/Dimael/ut/4.png",
+      "story": "La couronne des Elfes-Sombres.\nDimael ne peut se résoudre à porter cette couronne sanglante, car la tragédie s'étant abattue sur son peuple et la famille royale le hante encore.\nIl attend le jour où il pourra transmettre la couronne au véritable roi des Elfes-Sombres.",
+      "value": {
+        "0": {
+          "0": "3.1",
+          "1": "3.5",
+          "2": "4",
+          "3": "4.7",
+          "4": "5.4",
+          "5": "6.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Nerius, les Larmes de la Lune → ennemis devant soi: dégâts magiques (522% × attaque). durée 10 s → cible: dégâts magiques subis +16%, soins reçus −16%. lanceur: dégâts critiques +91%.",
+    "cooldown": "23",
+    "uses": "7",
+    "thumbnail": "heroes/Dimael/sw.png",
+    "advancement": {
+      "1": "Modifications DEG M reçus augmentation à 35%.",
+      "2": "Pour la durée de la compétence, augmente possède ATQ de 84%."
+    },
+    "story": "Nerius avait toujours craint les souvenirs effroyables qui occupaient continuellement le cœur de Dimael.\nCar ce dernier avait tout perdu : sa famille, ainsi que ses compagnons. Et son cœur n'était plus qu'un désert aride, où rien ne pouvait pousser.\n\nLorsqu'il se trouvait en compagnie de Nerius, il se retenait exprès pour ne pas utiliser la puissance de la lune qu'elle émettait.\nC'était probablement une tentative de déni de soi-même, de son identité en tant qu'Elfe-Sombre.\n\nCependant, la marque du serment qu'il avait inscrite avec ses compagnons en regardant la lune noire réapparut sur sa main. Cela enflamma son cœur refroidi.\n\nIl changea.\n\nAfin de protéger des êtres chers,\nil rugit que lui et son peuple s'aventureraient volontiers dans le monde. À cet instant, les immenses ténèbres réfléchies par son âme et la force de la lune qui coulait dans les veines de l'Elfe-Sombre ne firent plus qu'un.\n\nNerius, entourée par l'éclipse lunaire exhalée par Diamel, s'agenouilla devant son véritable propriétaire, destiné à devenir la légende parmi les Elfes-Sombres."
+  },
+  "splashart": "heroes/Dimael/sa.png",
+  "costumes": "heroes/Dimael/cos"
+}

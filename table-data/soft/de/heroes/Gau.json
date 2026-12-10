@@ -1,0 +1,235 @@
+{
+  "id": "Gau",
+  "profile": {
+    "name": "Gau",
+    "title": "Barbar der Frostländer Gau",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "500",
+    "damage_type": "Physical",
+    "gender": "Männlich",
+    "age": "33",
+    "height": "231",
+    "race": "Barbaren",
+    "constellation": "Layan, der Richter",
+    "birth": {
+      "month": 9,
+      "day": 23,
+      "monthName": "Monat der Wahrheit"
+    },
+    "like": "Kinder; Tiere",
+    "dislike": "Zerstörerische und gewalttätige Leute",
+    "story": "Gau ist ein mächtiger Krieger aus dem Barbaren-Königreich. Wo immer er seine beiden Äxte schwang, folgte ein Blutbad. Er war als Krieger für seine unvergleichliche Grausamkeit bekannt. Doch urplötzlich war er für zehn Jahre verschollen. Als er zurückkehrte, war er ein anderer Mann geworden. Seine brutale Barbarenart war verschwunden, sogar, wenn andere Kritik an ihm übten. Nun begegnet er ihnen mit einem Lächeln oder heiterem Gelächter. Sein warmer, gütiger Blick, den er heute für Kinder und Tiere übrighat, ist besonders verwunderlich.",
+    "thumbnail": "heroes/Gau/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Zerschmettern",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Verursacht [ffc800]281*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+177% ANG[-] Körp. Schaden Gegner in Reichweite [64ffff]2 Mal[-]Der erste Treffer schlägt Feinde [fa96fa]nach unten[-] für [64ffff]1.5Sek[-]Diese Fertigkeit gilt Defense Penetration [ff6464]800[-] höher.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/1.png"
+    },
+    "2": {
+      "name": "Kriegsschrei",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "für [64ffff]8 Sek[-], erhöht Das Absolute ANG aller Verbündeten um [64ff64]302*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-], ANG-GESCHW. um [64ff64]10%[-], und Absolute Körp. VERT um [64ff64]91*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/2.png"
+    },
+    "3": {
+      "name": "Wirbel",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Stürmt vorwärts und verursacht [ffc800]115*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+72.9% ANG[-] Körp. Schaden an Gegnern in der Nähe [64ffff]12 Mal[-]. Während des Wirkens ist der Wirker immun gegen Statuseffekte. Der letzte Treffer friert Gegner für [64ffff]2 Sek[-] ein und erhöht ihren erlittenen Körp. Schaden um [64ff64]16%[-] für [64ffff]10 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/3.png"
+    },
+    "4": {
+      "name": "Zorn",
+      "cost": null,
+      "cooldown": null,
+      "description": "Jedes [64ffff]1 Sek[-], erhöht Absolute ANG um [64ff64]8*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-], Statuswiderstand um [64ff64]8[-] und verursachter Schaden bis Gegner, die keine Helden sind um [64ff64]0.8%[-]. Dieser Effekt stapelt sich bis zu [64ffff]30 Mal[-].\n\n[ffc800]Erweckungskoeffizient([-]Z★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Angriffs- und Verteidigungsboni werden erhöht um [64ff64]10%[-].",
+      "III": "Angriffs- und Verteidigungsboni werden erhöht um [64ff64]15%[-].",
+      "IV": "Angriffs- und Verteidigungsboni werden erhöht um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Zieht in der Nähe Feinde während des Wirkens."
+    },
+    "4": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Statuswiderstand erhöht um 8 für jeden Stapel."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Gau/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Jede Verwendung erhöht Schaden um 15%. Dieser Effekt stapelt sich bis zu 10 Mal.",
+          "thumbnail": "heroes/Gau/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Alle Effekte werden unaussprechlich.",
+          "thumbnail": "heroes/Gau/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "ANG erhöhen Menge erhöht um 50%.",
+          "thumbnail": "heroes/Gau/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Abklingzeit ist reduziert um 3 Sek.",
+          "thumbnail": "heroes/Gau/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Während des Wirkens: Anwender · gesamter erlittener Schaden −76%.",
+          "thumbnail": "heroes/Gau/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Alle Effekte werden unaussprechlich.",
+          "thumbnail": "heroes/Gau/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Die Verteidigung ist um 3% pro Stapel reduziert, aber der Schaden, der Nicht-Helden-Feinden zugefügt wird, wird in 2.1% geändert.",
+          "thumbnail": "heroes/Gau/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG +14%",
+        "thumbnail": "heroes/Gau/perks/light.png"
+      },
+      "dark": {
+        "effect": "Alle 1 Sekunden heilt sich der Anwender in Höhe von 1.1% seines Angriffs. Je mehr LP dem Anwender fehlen, desto höher ist sein Schadensreduktionswert, bis zu 68.",
+        "thumbnail": "heroes/Gau/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Heiliger Vogel, Numinu",
+    "description": "Max. TP erhöht um {0}% und Normale Angriffe haben eine 15% Chance auf verursachen zusätzlichen Körp. Schaden gleich {1}% des ANG und frieren das Ziel für 1 Sek ein.",
+    "thumbnail": "heroes/Gau/uw.png",
+    "story": "Es heißt, dass im Windland-Schneegebirge eine heilige Bestie lebt, die die Barbaren beschützt. Diese Bestie, angeblich ein Blauphönix aus Eis, vermag die Macht der Dunkelheit zu verbannen. Numinu, was so viel bedeutet wie „heilig“ wurde der Form dieser Bestie nachempfunden. Sie wurde aus verwunschenem Eis gefertigt, das niemals schmilzt. Die Waffe, die von den Barbaren als Relikt angesehen wird, wird ihrem mächtigsten Krieger verliehen. Jener, der diese Waffe führt, ist der stärkste Krieger unter den Barbaren und kann als deren König eingestuft werden.",
+    "value": {
+      "0": {
+        "0": "17",
+        "1": "20",
+        "2": "24",
+        "3": "27",
+        "4": "31",
+        "5": "34"
+      },
+      "1": {
+        "0": "311",
+        "1": "352",
+        "2": "404",
+        "3": "466",
+        "4": "539",
+        "5": "622"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Helm des Frostkönigs",
+      "description": "[Zerschmettern] Erhöht Schaden von {0}% und verringert Abklingzeit von 3 Sek.",
+      "thumbnail": "heroes/Gau/ut/1.png",
+      "story": "Der abgetragene Helm des Königs der Frostriesen.\nZuletzt trug ihn der König der Frostriesen, der von der Dunkelheit beherrscht wurde. Gau bewahrt diesen beschädigten Helm im Gedenken an den gefallenen Helden auf. Außerdem solle er als Mahnmal der Tragödie vom Windland-Schneegebirge dienen.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Horn des Kämpfers",
+      "description": "[Kriegsschrei] Säubert alle Verbündeten und erhöht alle Verbündeten Lebensraub von {0}% für die Dauer.",
+      "thumbnail": "heroes/Gau/ut/2.png",
+      "story": "Trompete, die aus dem Horn von Orox, der Wächterbestie des Windland-Schneegebirges geschaffen wurde.\nOrox aus dem Schneegebirge verleiht edlen Kriegern große Kräfte und die Fähigkeit, die Wahrheit zu sehen. \nWenn ein Krieger, der Orox’ Segen erhalten hat, dieses Horn bläst, verbessert dies die Moral von Gefährten und macht ihren Verstand wieder klar.",
+      "value": {
+        "0": {
+          "0": "3",
+          "1": "3.6",
+          "2": "4.2",
+          "3": "4.8",
+          "4": "5.4",
+          "5": "6"
+        }
+      }
+    },
+    "3": {
+      "name": "Barbarenbecher",
+      "description": "[Wirbel] Während des Wirkens ist der Anwender gegen Kontrolleffekte immun. Aufeinanderfolgende Treffer verursachen 50% mehr Schaden. Der letzte Treffer erhöht den vom Ziel erlittenen körperlichen Schaden um weitere {0}%.",
+      "thumbnail": "heroes/Gau/ut/3.png",
+      "story": "Becher des Barbarenkönigs, der sich als Erster in den verschneiten Bergen niederließ. Als sich der erste Barbarenkönig in Windland niederließ, schwor er, der Wächter der verschneiten Berge zu werden und teilte seinen Becher mit den heiligen Wesen der Berge. Die Schutzmagie des Frostwolfes, von denen der Barbarenbecher durchwirkt ist, erhöht den ANG von „Wirbel“ und den Effekt von „Frost“.",
+      "value": {
+        "0": {
+          "0": "8",
+          "1": "10",
+          "2": "11",
+          "3": "13",
+          "4": "14",
+          "5": "16"
+        }
+      }
+    },
+    "4": {
+      "name": "Schneeglöckchenarmreif",
+      "description": "[Zorn] Ändert die maximale Anzahl von Stapeln in 40 und nach Erhalt von 30-Stacks besitzt erhöht VERT-Durchdringung um {0}.",
+      "thumbnail": "heroes/Gau/ut/4.png",
+      "story": "Ein Armreif aus einem Schneeglöckchen.\nDie Kinder im Waisenhaus haben es als Geburtstagsgeschenk für Gau gebastelt, um ihn von seiner Trauer wegen seiner gefallenen Barbarenbrüder und -schwestern abzulenken.\nSchneeglöckchen stehen in der Sprache der Blumen für Hoffnung und Trost.",
+      "value": {
+        "0": {
+          "0": "240",
+          "1": "288",
+          "2": "336",
+          "3": "384",
+          "4": "432",
+          "5": "480"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]4[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Heiliger Vogel, Numinu → [Numnenus Sturm]. Intervall 0.5 Sek. → Gegner im Wirkungsbereich: physischer Schaden (27.3% × Angriff), Angriffsgeschwindigkeit −1% (5 Sek.). Angriffsgeschwindigkeit ↓ · max. 10 Stapel. bei maximalen Stapeln → erlittener physischer Schaden +16% (5 Sek.), Einfrieren (1.2 Sek.).",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Gau/sw.png",
+    "advancement": {
+      "1": "Erhöht die Dauer von Storm of Numinu und Soul um 4 Sek.",
+      "2": "Ändert die erhöhte Körp. Schaden, die die Feinde in 26% aufnehmen, und jeder Treffer zerstreut positive Effekte vom Feind."
+    },
+    "story": "Obwohl Gau die Waffe Numinu hatte, die nur von den stärksten Krieger der Barbaren gehoben werden konnte, war er nicht bereit ihn richtig einzusetzen.\nNuminu, das Relikt der Barbaren, ist eine heilige Waffe, die die Dunkelheit besiegt hat.\nDa Gau einst seine Landsleute und sein Königreich verlassen hatte, stand es ihm, seiner Meinung nach, nicht zu Numinu vor seinem Volk hochzuheben.\nEr habe nur geholfen, das Königreich stillschweigend wieder aufzubauen, um für die Vergangenheit zu büßen.\nAm Ende haben sich seine Mühen und seine Aufrichtigkeit gelohnt, sodass sein Volk ihn zum Anführer anerkannt hat.\nNuminu, der dies mitbeobachtet hatte, flog zu seinem Herren und zeigte seine wahre Gestalt.\nGau wurde daraufhin als der wahre Barbarenkönig wiedergeboren."
+  },
+  "splashart": "heroes/Gau/sa.png",
+  "costumes": "heroes/Gau/cos"
+}

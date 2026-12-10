@@ -1,0 +1,235 @@
+{
+  "id": "Arch",
+  "profile": {
+    "name": "Arch",
+    "title": "Arch, Flèche vertueuse",
+    "class": "Archer",
+    "position": "Back-200",
+    "attack_range": "3100",
+    "damage_type": "Magical",
+    "gender": "Homme",
+    "age": "???",
+    "height": "193",
+    "race": "Ange",
+    "constellation": "Layan la Justiciére",
+    "birth": {
+      "month": 9,
+      "day": 17,
+      "monthName": "Mois de la Vérité"
+    },
+    "like": "La paix et la stabilité",
+    "dislike": "Les démons",
+    "story": "Un guerrier angélique descendu du ciel pour punir les démons et empêcher le chaos de se répandre sur terre. Parmi les tâches qu'on lui a confiées, il doit explorer, repérer et exécuter tous les démons qu'il trouvera sur terre. Il a un grand un sens des responsabilités et il est aussi rapide qu'efficace pour lutter contre les injustices. Il adore l'humanité et toutes les formes de vie qui habitent la terre. C'est pour cela qu'il fait tout pour empêcher les démons de souiller le monde.",
+    "thumbnail": "heroes/Arch/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Flèche Célèste",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Inflige [ffc800]776*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 492% de l'ATQ[-] DEG M à [64ffff]2 ennemi[-], [fa96fa]Ça les frappe.[-]et gravures [fa96fa][Marque du Jugement][-] pour [64ffff]15sec[-].\n\n[fa96fa][Marque du Jugement]:[-] DEG M reçus est augmenté de [ff6464]15%[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/1.png"
+    },
+    "2": {
+      "name": "Incendie Purifiant",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Inflige [ffc800]257*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 162% de l'ATQ[-] DEG M [64ffff]3 fois[-] aux ennemis dans une ligne frontale.\n\n[fa96fa][Marque du Jugement]:[-] Inflige [ffc800]385*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 244% de l'ATQ[-] supplémentaires DEG M [64ffff]3 fois[-], réduit Guérison de [ff6464]30%[-] pour [64ffff]7sec[-]. Ce dommage supplémentaire obtient [64ff64]500[-] supplémentaires Pénétration DEF.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/2.png"
+    },
+    "3": {
+      "name": "Arbitre",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Inflige [ffc800]2065*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 1309% de l'ATQ[-] DEG M aux ennemis dans la gamme et [fa96fa]silences[-] pour [64ffff]2sec[-]. Ensuite, pour [64ffff]5sec[-], tous les alliés gagnent [fa96fa]DEG M Immunité[-]Z.\n\n[fa96fa][Marque du Jugement]:[-] DEG M reçus est augmenté de [ff6464]40%[-] pour [64ffff]5sec[-]ZZ.\n\n[ffc800]Coefficient d'éveil([-]Z★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/3.png"
+    },
+    "4": {
+      "name": "Le Jugement Dernier",
+      "cost": null,
+      "cooldown": null,
+      "description": "compétence · à l’utilisation → ennemis ([fa96fa][Marque du jugement][-]): effet supplémentaire. une fois par combat · en subissant des dégâts mortels → [fa96fa][Résistance à la mort][-] → ennemis ([fa96fa][Marque du jugement][-]): dégâts magiques [ffc800]578*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+366% × ATQ[-], [fa96fa]Étourdissement[-] ([64ffff]1.2[-] s). puis → tous les alliés: bouclier ([64ffff]5[-] s, capacité du bouclier [ffc800]1766*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+286% × ATQ[-]), résistance au contrôle +[64ff64]600[-].\n\n[fa96fa][Résistance à la mort]:[-] Empêche les dégâts mortels, augmente de [64ffff]50%[-] le temps de recharge restant de toutes les compétences et consomme tout le mana du lanceur.\n[fa96fa][Marque du jugement]:[-] · intervalle [64ffff]15[-] s → dégâts magiques [ffc800]1163*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+737% × ATQ[-]. pénétration de défense +[64ff64]500[-] (supplémentaire).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "DEG et Shield sont augmentés de [64ff64]10[-] %.",
+      "III": "DEG et Shield sont augmentés de [64ff64]15[-] %.",
+      "IV": "DEG et Shield sont augmentés de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Arch/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "A succès, réduit PM de 500.",
+          "thumbnail": "heroes/Arch/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Taux de récupération La réduction s'applique également aux ennemis sans [Marque du Jugement].",
+          "thumbnail": "heroes/Arch/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Obtient immunité aux contrôles pendant l'incantation.",
+          "thumbnail": "heroes/Arch/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Arch/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DEG Boost s'applique également aux ennemis sans [Marque du Jugement], et la durée de l'effet est augmentée de 5 sec.",
+          "thumbnail": "heroes/Arch/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Après [Résurrection], pour 20sec, Attaques automatiques a frappé les ennemis 2.",
+          "thumbnail": "heroes/Arch/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "L'effet se produit plus rapidement 3 sec.",
+          "thumbnail": "heroes/Arch/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Crit +110",
+        "thumbnail": "heroes/Arch/perks/light.png"
+      },
+      "dark": {
+        "effect": "Au début de la bataille, obtenez l'immunité à DEG M pour 4.5sec.",
+        "thumbnail": "heroes/Arch/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Sherrkyle, le Ciel bleu clair",
+    "description": "Chaque 10 sec, s'applique [Marque du Jugement] à un ennemi aléatoire pour {0} sec et inflige DEG M égale à {1}% de l'ATQ. Si la cible n'est pas un héros, Pénétration DEF est augmenté de 500.",
+    "thumbnail": "heroes/Arch/uw.png",
+    "story": "Une puissante arme de lumière pouvant prendre la forme d'une lance, d'une dague ou d'un arc. Béni par un archange, c'est l'un des trésors divins des anges. On dit qu'il peut incinérer le mal. Grâce à sa polyvalence, on le donne généralement à l'éclaireur le plus talentueux. D'innombrables démons furent anéantis par sa lumière.",
+    "value": {
+      "0": {
+        "0": "7.5",
+        "1": "9",
+        "2": "10.5",
+        "3": "12",
+        "4": "13.5",
+        "5": "15"
+      },
+      "1": {
+        "0": "916",
+        "1": "1099",
+        "2": "1282",
+        "3": "1465",
+        "4": "1649",
+        "5": "1832"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Flèche sainte dorée",
+      "description": "[Flèche Célèste] Augmente DEG de {0}% et le nombre de cibles de 2.",
+      "thumbnail": "heroes/Arch/ut/1.png",
+      "story": "Cette flèche dorée a été générée par le pouvoir divin d'Arch.\nElle puise dans les cieux la lumière la plus pure et la plus sainte qui soit et la matérialise. Sa puissance augmente avec la quantité de pouvoir divin qu'elle reçoit. Pour les cœurs purs, c'est un spectacle splendide, mais pour les créatures maléfiques, recevoir une telle flèche signifie mutilation et relégation dans une dimension immatérielle.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Quadruple Cercle Magique de Poursuite",
+      "description": "[Incendie Purifiant] Réduit PM Coût de 1000 et augmente DEG de {0}%.",
+      "thumbnail": "heroes/Arch/ut/2.png",
+      "story": "Cet objet est le symbole de l'armée des arbitres de feu qui ont mené un combat acharné contre des démons ancestraux. \nLorsque vous utilisez le Quadruple Cercle Magique de Poursuite béni par Lua, la déesse de la Lumière, Arch se transforme en arbitre sans pitié.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Œil du paradis",
+      "description": "[Arbitre] Augmente les dégâts de {0}% et l’ATQ de tous les alliés de 25% pendant 5 s.",
+      "thumbnail": "heroes/Arch/ut/3.png",
+      "story": "L’œuf d’âme de l’ange arbitre Pilier. Pilier naquit de la première flamme de Lua et c’est le maître d’Arch. Pilier fut le meilleur guerrier ange et l’un de ceux qui permit de mettre fin à la guerre contre les démons. Cependant, après avoir utilisé tous ses pouvoirs, il redevint un Œil du paradis, qui est une forme d’œuf d’âme. Arch détient donc l’âme de son maître.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Cloche du châtiment",
+      "description": "[Le Jugement Dernier] En prenant DEG fatal, guérit tous les alliés pour 15% des PV max et silence tous les ennemis pour {0} sec.",
+      "thumbnail": "heroes/Arch/ut/4.png",
+      "story": "Une cloche divine que l'on sonne à l'aube.\nElle avertit les guerriers anges lorsque le monde est en grand danger, leur faisant savoir qu'un châtiment divin s'impose.\nSitôt qu'ils entendent cette cloche, les guerriers savent qu'il est temps d'aller trancher la gorge des émissaires de l'apocalypse au nom de Lua.",
+      "value": {
+        "0": {
+          "0": "1",
+          "1": "1.2",
+          "2": "1.4",
+          "3": "1.6",
+          "4": "1.8",
+          "5": "2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]18[-] sec.",
+    "description": "invocation de l’âme: Sherrkyle, le Ciel bleu clair → tous les ennemis: dégâts magiques (442% × attaque), [Marque du jugement] (15 s). lanceur: dégâts critiques +63% (11 s).",
+    "cooldown": "20",
+    "uses": "6",
+    "thumbnail": "heroes/Arch/sw.png",
+    "advancement": {
+      "1": "Pour la durée, réduit temps de recharge de toutes les compétences propres de 0.5 sec chaque 2 sec.",
+      "2": "pendant l’effet · intervalle 2 s → ennemi aléatoire: dégâts magiques (54% × attaque). cible · [Marque du jugement] → retire la marque, supplémentaire dégâts magiques (109% × attaque, pénétration de défense +500). cible sans marque → [Marque du jugement] (15 s)."
+    },
+    "story": "Sherrkyle, un trésor des anges béni de l'archange et un puissant équipement de lumière, exterminait les démons et les êtres corrompus à travers Arch.\nCe dernier punissait et châtiait de manière implacable, tout comme Sherrkyle qu'il tenait en main.\n\nMais après être descendu sur terre, Arch se mit à changer peu à peu.\nIl commença à éprouver de l'amour et de la compassion envers les humains et les êtres vivants sur terre. Il dut admettre que des sentiments chaleureux envahissaient peu à peu son cœur.\n\nInfluencé par ces changements, Sherrkyle se mit à se transformer, lui aussi.\nDe l'arme de châtieur impitoyable, il devint l'arme du protecteur, veillant sur les hommes et les êtres vivants.\n\nEt enfin, lorsqu'Arch apparut afin de venir en aide à ceux en péril, Sherrkyle prit l'apparence d'un gardien, à la lueur plus éclatante que d'habitude.\nLa volonté d'Arch à vouloir protéger autrui éveilla une conscience glorieuse."
+  },
+  "splashart": "heroes/Arch/sa.png",
+  "costumes": "heroes/Arch/cos"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "Cleo",
+  "profile": {
+    "name": "Cleo",
+    "title": "Sorceress of Purgatory Cleo",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "300",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "17",
+    "height": "156",
+    "race": "Human",
+    "constellation": "Kandala the Conqueror",
+    "birth": {
+      "month": 8,
+      "day": 1,
+      "monthName": "Month of Vitality"
+    },
+    "like": "Campfire, pillows (?)",
+    "dislike": "Machines",
+    "story": "Cleo's earliest memory begins at the Tower of Sage. Raised by Dominix the Great Sage as an orphan, she is both a genius wizard and a troublemaker. Her inability to control her own power has often led to trouble, including partial destruction of the Red Tower, her own residence. Despite this, her apparent immunity to the wrath of the Great Sage has caused her to be ostracized from her peers. Although this has led her to become selfish and inconsiderate, deep inside, she is still a kindhearted girl who fears abandonment by others.",
+    "thumbnail": "heroes/Cleo/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Fire Needle",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Deals [ffc800]110*(0.7+(0.3*Skill Level*Awakening Coefficient))+69% of ATK[-] M.DMG to a random enemy [64ffff]5 times[-]. The final hit [fa96fa]stuns[-] the target for [64ffff]1 sec[-].\nCritical hits restore [64ff64]100[-] Mana. Non-hero enemies take [ffc800]11.2% of ATK[-] additional M.DMG per stack of [fa96fa][Ember][-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/1.png"
+    },
+    "2": {
+      "name": "Fire Ball",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Deals magic damage equal to [ffc800]597*(0.7+(0.3*Skill Level*Awakening Coefficient))+378% × ATK[-] to enemies in the target area and inflicts [fa96fa]Stun[-] for [64ffff]1.5[-] seconds. Against enemies other than heroes, deals magic damage equal to [ffc800]1113*(0.7+(0.3*Skill Level*Awakening Coefficient))+705% × ATK[-] plus [ffc800]57% × ATK[-] per stack of [fa96fa][Ember][-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/2.png"
+    },
+    "3": {
+      "name": "Fire Rain",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Deals [ffc800]207*(0.7+(0.3*Skill Level*Awakening Coefficient))+131% of ATK[-] Magic DMG to all enemies [64ffff]5 times[-]. This attack deals [64ff64]121%[-] increased Critical DMG. Non-Hero enemies take additional Magic DMG equal to [ffc800]10% of ATK[-] per [fa96fa][Ember][-] stack.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/3.png"
+    },
+    "4": {
+      "name": "Flame Diffusion",
+      "cost": null,
+      "cooldown": null,
+      "description": "Active skills apply a stack of [fa96fa][Ember][-] to the target on hit. Attacking an enemy with 10 or more stacks of [fa96fa][Ember][-] restores [64ff64]50[-] Mana.\n\n[fa96fa][Ember][-]: Deals [ffc800]49*(0.7+(0.3*Skill Level*Awakening Coefficient))+30.8% of ATK[-] M.DMG every [64ffff]1 sec[-] for [64ffff]20 sec[-]. Stacks up to [64ffff]10 times[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "When there are 5 or more enemies, damage is reduced by 50%, but all enemies are attacked.",
+          "thumbnail": "heroes/Cleo/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana cost increases by 1000, but damage increases by 100%.",
+          "thumbnail": "heroes/Cleo/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "When hitting an enemy with 10 or more [Ember] stacks, increases the target's Magic DMG taken by 20% for 5 sec.",
+          "thumbnail": "heroes/Cleo/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Cooldown is reduced by 10% per enemy hit.",
+          "thumbnail": "heroes/Cleo/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Damage increases by 50%.",
+          "thumbnail": "heroes/Cleo/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "When there are 5 or more enemies, Mana cost is reduced by 2000 for 10.5 sec. This effect can only trigger once every 10 sec.",
+          "thumbnail": "heroes/Cleo/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Each [Ember] stack increases the target's Magic DMG taken by 1%.",
+          "thumbnail": "heroes/Cleo/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Every 10 sec, stuns enemies with [Ember] for 1 sec. If the target has 10 or more [Ember] stacks, stuns for 1.5 sec instead.",
+          "thumbnail": "heroes/Cleo/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit Chance +110",
+        "thumbnail": "heroes/Cleo/perks/light.png"
+      },
+      "dark": {
+        "effect": "Applies 1 stack of [Ember] to all non-Hero enemies every 1 sec and deals additional Magic DMG equal to 4.7% of ATK per [Ember] stack.",
+        "thumbnail": "heroes/Cleo/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Primal Flame, Flenos",
+    "description": "Increases Critical Rate by {0}, Critical DMG by {1}%, and the max number of [Ember] stacks by {2}.",
+    "thumbnail": "heroes/Cleo/uw.png",
+    "story": "The essence of the First Flame of the world. The Fire Elemental Lord bestowed this beautiful gem to a human who entered into a contract with him. Over the ages, it ended up in the hands of an archmage, who turned it into the core of his staff. Later, the archmage presented this staff to his precious disciple.",
+    "value": {
+      "0": {
+        "0": "42",
+        "1": "50",
+        "2": "59",
+        "3": "67",
+        "4": "76",
+        "5": "84"
+      },
+      "1": {
+        "0": "10",
+        "1": "12",
+        "2": "14",
+        "3": "16",
+        "4": "18",
+        "5": "20"
+      },
+      "2": {
+        "0": "3",
+        "1": "4",
+        "2": "4",
+        "3": "5",
+        "4": "5",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Phoenix Lantern",
+      "description": "[Fire Needle] On a Critical Hit, prevents the target from receiving beneficial effects for 1 sec and reduces the target's Mana by {0}. The Mana reduction effect is doubled against Heroes.",
+      "thumbnail": "heroes/Cleo/ut/1.png",
+      "story": "A magical lantern from the Tower of Sage.\nThe ever-burning phoenix, the Tower of Sage's first flame, is sealed inside it. Dominix looked after it with great care as phoenixes are now endangered, but Cleo nonchalantly uses it to enhance her Fire Needle spell without taking her teacher's concerns into consideration.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "2": {
+      "name": "Flamel's Elixir",
+      "description": "[Fireball] Increases DMG by {0}% and increases Stun duration by 1.25 sec.",
+      "thumbnail": "heroes/Cleo/ut/2.png",
+      "story": "An elixir that fire alchemist Flamel created by condensing flame essence.\nFlamel's flames continue to burn and burn. Every wizard praises him for his flames, and the flame essence that he made with the salamanders from the Dragia Volcano maximizes the effect of Fire Ball.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Tome of Purgatory",
+      "description": "[Fire Rain] Increases DMG by {0}%. Landing a critical hit on an enemy with 5 or more stacks of Ember reduces the remaining cooldown by 3%.",
+      "thumbnail": "heroes/Cleo/ut/3.png",
+      "story": "A scroll written by a fire sorceress who was known as the Goddess of Fire. A scroll left by the greatest Fire Sorceress of Orvelia, Vesta, when she was in the Tower of Sage. It's very powerful, but it also requires a lot of mana. Cleo took the Scroll of Purgatory from the Tower of Sage, which was considered a forbidden scroll. Now she's using it to enhance her Fire Rain.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Introduction to Red Witch Spells",
+      "description": "[Flame Diffusion] Increases Ember DMG by {0}% and makes Ember unable to be dispelled.",
+      "thumbnail": "heroes/Cleo/ut/4.png",
+      "story": "A textbook of Fire Magic by the Red Witch.\nThis powerful spellbook is spreading all over the Empire in secret, but most mages consider it as taboo because it casts destructive magic and destroys the caster's mind.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]6[-] times.",
+    "description": "Summons the soul of Primal Flame, Flenos, dealing [64ff64]148% of ATK[-] + [fa96fa][Ember][-] stacks × [ffc800]11.9% of ATK[-] M.DMG to [64ffff]5[-] enemies. When this skill deals DMG, increases DEF Penetration by [64ff64]33[-] for [64ffff]60[-] sec. This effect stacks up to [64ffff]20[-] times.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Cleo/sw.png",
+    "advancement": {
+      "1": "Increases DMG by 111%.",
+      "2": "Additionally increases ATK by 2% per stack."
+    },
+    "story": "The flame imbued inside Flenos was arrogant. Due to flame resistance Cleo had, she was able to endure the flame, but it had a risk of hurting her. Despite knowing this fact, Cleo pretended to ignore it, as she was confident that she will one day manage to make the flame hers, but also somewhat afraid of it.\nHowever, when her arrogance was met with the wall of reality, Cleo humbly peered into the flame of herself. She wanted to accept the wild, fierce flame completely.\n\nIt was then when Flenos’ avatar made an advent, with the shape Cleo had yearned, as if it was greatly moved by Cleo’s will."
+  },
+  "splashart": "heroes/Cleo/sa.png",
+  "costumes": "heroes/Cleo/cos"
+}

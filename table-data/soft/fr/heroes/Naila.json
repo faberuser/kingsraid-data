@@ -1,0 +1,243 @@
+{
+  "id": "Naila",
+  "profile": {
+    "name": "Naila",
+    "title": "Naila, Combattante du Vent",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "2100",
+    "damage_type": "Physical",
+    "gender": "Femme",
+    "age": "19",
+    "height": "180",
+    "race": "Harpie",
+    "constellation": "Hexipolia le Vagabond",
+    "birth": {
+      "month": 12,
+      "day": 16,
+      "monthName": "Mois de la Patience"
+    },
+    "like": "Ses congénères, ceux qui possèdent la fierté du guerrier",
+    "dislike": "Les lâches et les hypocrites",
+    "story": "Une guerrière honorable et robuste du peuple des Harpies, qui manient la puissance des vents. Sa dignité de guerrière harpie est la chose la plus importante à ses yeux. Elle s'appuie sur une volonté sans faille et son désir de remporter ses combats avec honneur. Ses talents sont exceptionnels, même parmi ses pairs. C'est un modèle exemplaire pour les jeunes guerrières harpies.",
+    "thumbnail": "heroes/Naila/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Vents déchaînés",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Déplace derrière l'ennemi et inflige [ffc800]596*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+377% de l'ATQ[-] DEG P, [fa96fa]Les abattre[-] pour [64ffff]1 sec[-]. Puis se déplace derrière l'ennemi avec le plus haut ATQ et inflige [ffc800]464*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+293% de l'ATQ[-] DEG P, [fa96fa]Les abattre[-] pour [64ffff]1 sec[-]et augmente DEG P reçus de [ff6464]13%[-] pour [64ffff]6 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Naila/skills/1.png"
+    },
+    "2": {
+      "name": "Lecture du Vent",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Accorde [fa96fa][Lecture du Vent][-] aux [64ffff]4[-] alliés avec les plus hauts DEG infligés pour [64ffff]20 sec[-], augmentant leur absolu ATQ de [64ff64]165*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] et Chance d'Esquive P de [64ff64]206[-].\n\n[fa96fa][Lecture du Vent][-]: Après avoir réussi à éviter, augmente des DEG Crit des alliés sous cet effet de [64ff64]4%[-] pour [64ffff]9.5 sec[-]. Cet effet empile jusqu'à [64ffff]10 fois[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Naila/skills/2.png"
+    },
+    "3": {
+      "name": "Bombe Plongeante",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Frappe les ennemis dans un cercle autour de soi, leur inflige des dégâts physiques à hauteur de [ffc800]1340*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+849% de l’ATQ[-] et les [fa96fa]étourdit[-] pendant [64ffff]1 s[-]. La pénétration de défense de cette compétence est augmentée de [64ff64]600[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Naila/skills/3.png"
+    },
+    "4": {
+      "name": "Frappe de la Tornade",
+      "cost": null,
+      "cooldown": null,
+      "description": "Les attaques normales ont [64ffff]20%[-] de chances d’infliger des dégâts physiques supplémentaires à hauteur de [ffc800]777*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+492% de l’ATQ[-], d’[fa96fa]étourdir[-] la cible pendant [64ffff]1.1 s[-] et d’augmenter de [ff6464]27%[-] les dégâts physiques qu’elle subit pendant [64ffff]8 s[-]. Cette compétence ignore la réduction des dégâts de la cible.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Naila/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente ATQ Boost de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Stuns ennemis endommagés pour 1 sec."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Immune aux affections d'état pendant l'incantation.",
+          "thumbnail": "heroes/Naila/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Réduit le PM de la cible a frappé de 250.",
+          "thumbnail": "heroes/Naila/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM Cost augmente de 1000, et lorsqu'il est déclenché, supprime les effets bénéfiques des ennemis voisins.",
+          "thumbnail": "heroes/Naila/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Le nombre maximal de piles d'augmentation des dommages critiques est augmenté à 20.",
+          "thumbnail": "heroes/Naila/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Augmente DEG de 50%.",
+          "thumbnail": "heroes/Naila/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Réduit la cible est l'efficacité de guérison de 20% pour 17 sec.",
+          "thumbnail": "heroes/Naila/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Augmente DEG des attaques automatiques de 25% et réduit le Temps de recharge de toutes les compétences de 1 sec.",
+          "thumbnail": "heroes/Naila/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Au début de la bataille, augmente Defense Penetration de 200 pour 10 sec et accorde immunité aux affections de statut pour 5 sec. La pénétration de la défense augmente ne peut pas être dissipé.",
+          "thumbnail": "heroes/Naila/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Esquive P +135",
+        "thumbnail": "heroes/Naila/perks/light.png"
+      },
+      "dark": {
+        "effect": "Sur Attaque automatique, augmente ATQ de 3% et Chance d'Esquive P de 34 pour 10 sec. Cet effet empile jusqu'à 10 fois.",
+        "thumbnail": "heroes/Naila/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Baroro, les Griffes maudites",
+    "description": "Lors de la frappe, augmente la cible DEG P reçus de {0}% et réduit Résistance aux effets de statut de {1} pour 10 sec.\nSi la cible est un Boss, DEG infligés vers le Boss est augmenté de {2}%. Cet effet empile jusqu'à 10 fois.",
+    "thumbnail": "heroes/Naila/uw.png",
+    "story": "Une paire de gantelets maudits fabriqués à l'aide des griffes du démon fou Baroro, qui fut vaincu durant la guerre. Ces gantelets font plusieurs fois la taille de mains humaines et sont directement connectés aux nerfs de leur porteur, ce qui lui permet de les contrôler sans effort. Bien qu'ils accordent énormément de puissance, ils brisent également l'esprit du porteur, grignotant peu à peu son âme. Seul un guerrier aux nobles convictions, à la volonté forte et à l'esprit inflexible peut manier ces armes maudites. Elles sont idéales pour le guerrier à la volonté puissante dont l'éclat resplendit même au milieu des ténèbres abyssales.",
+    "value": {
+      "0": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "1": {
+        "0": "42",
+        "1": "50",
+        "2": "59",
+        "3": "67",
+        "4": "76",
+        "5": "84"
+      },
+      "2": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Âme de la rafale",
+      "description": "[Vents déchaînés] Augmente Renversement durée de 1 sec et également augmente DEG P reçus par la cible de {0}%.",
+      "thumbnail": "heroes/Naila/ut/1.png",
+      "story": "Ce morceau d'ambre, considéré par les harpies comme un véritable trésor, renferme une tornade géante.\nD'après la légende, dans un accès de rage, la créature céleste Tyrfas laissa échapper une rafale qui frappa la sève du saint arbre. Une fois solidifiée, elle devint de l'ambre. Les années ont passé, l'ambre s'est fragmenté, mais la rafale qu'il contient n'a jamais faibli. Les harpies considèrent ce morceau comme sacré et l'appellent l'âme de la rafale.",
+      "value": {
+        "0": {
+          "0": "11",
+          "1": "13",
+          "2": "15",
+          "3": "18",
+          "4": "20",
+          "5": "22"
+        }
+      }
+    },
+    "2": {
+      "name": "Écharpe d’Himmullis",
+      "description": "[Lecture du Vent] Tous les effets ne peut pas être dissipé, et après activation, récupère PV égal à {0}% des PV max.",
+      "thumbnail": "heroes/Naila/ut/2.png",
+      "story": "Écharpe portée par les défunts Himmullis. Naila porte toujours la sienne.\nLes Himmullis rabâchent sans cesse à Naila qu’elle doit être fière d’être une Harpie. \nCette écharpe renferme la tristesse liée à la perte de sa famille, ce qui rend Naila furieuse.",
+      "value": {
+        "0": {
+          "0": "15",
+          "1": "18",
+          "2": "21",
+          "3": "24",
+          "4": "27",
+          "5": "30"
+        }
+      }
+    },
+    "3": {
+      "name": "Fierté du vent",
+      "description": "[Bombe Plongeante] Le coût de PM est réduit de 1000 et DEG est augmenté de {0}%.",
+      "thumbnail": "heroes/Naila/ut/3.png",
+      "story": "Une offrande rituelle d’un ancien peuple religieux qui vénérait le vent. C’est un précieux trésor pour les harpies et on dit qu’il était offert à la guerrière harpie la plus puissante. Celui qui porte ce masque peut utiliser le vent à sa guise et attaquer à la vitesse de la lumière.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Ruban vert",
+      "description": "[Frappe de la Tornade] augmente la chance de infligeant supplémentaire DEG de 5%, et si la cible est un Hero, inflige supplémentaire DEG P égal à {0}% de la cible PV max.",
+      "thumbnail": "heroes/Naila/ut/4.png",
+      "story": "Un ruban qui détient la grâce d'un élémental de vent.\nSelene donna ce ruban vert à Naila, qui voulait être aussi rapide que le vent.\nIl contient un sort de Notos, l'élémental de vent, et confère à son porteur une force et une vélocité incroyables face à ses ennemis.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Baroro, les Griffes maudites (10 s). lanceur: attaque +42%. intervalle 3 s → ennemis devant soi: dégâts physiques (473% × attaque), [Malédiction de Baroro] (5 s). ennemis maudits: dégâts physiques subis +21%, soins reçus −21%. contre les boss: effets de malédiction × 2.",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Naila/sw.png",
+    "advancement": {
+      "1": "Petrifie l'ennemi touché pour 1 sec.",
+      "2": "âme: durée +3 s."
+    },
+    "story": "Le démon fou Baroro était un être vil et misérable.\nDurant la guerre des démons, bien qu'il ait perdu dans un duel effectué dans les règles, il ne voulut jamais admettre sa défaite. Et afin de réaliser son obsession malpropre, son âme s'installa dans les gantelets fabriqués avec ses griffes.\nDepuis, Baroro se repaissait des âmes et des esprits de ceux qui utilisaient ces gantelets. De plus, il les utilisait comme ses marionnettes afin de détruire des vies innocentes et s'en prenait à leurs âmes, ainsi qu'à leurs sangs. Mais la nouvelle utilisatrice était bien différente des hôtes qu'il avait manipulés jusque-là.\nBien qu'elle ne soit qu'une simple femme de la race des harpies, non seulement elle résista à ses attaques mentales, mais aussi, elle mania librement les gantelets qui contenaient l'âme diabolique.\nDe plus, sa conviction sublime et l'éclatante lumière de sa volonté finirent par dominer Baroro, cette âme infâme. Baroro se plia face à cette personne inébranlable, et commença à agir en tant que le mal avaleur de ténèbres, afin d'aider sa propriétaire à terrasser ses ennemis."
+  },
+  "splashart": "heroes/Naila/sa.png",
+  "costumes": "heroes/Naila/cos"
+}

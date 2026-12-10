@@ -1,0 +1,1620 @@
+{
+  "classes": {
+    "Archer": {
+      "perks": {
+        "t2": {
+          "Precision Shot": "攻擊力增加16.8%，命中率增加134。",
+          "Eagle Eye": "使攻擊力最高的2名友軍的防禦穿透力增加78、命中率增加94。",
+          "Mortal Wound": "暴擊命中時，使敵人的生命回復力於10秒內減少41%。此效果無法堆疊。",
+          "Opportune Strike": "暴擊機率增加134，暴擊傷害量增加26.8%。",
+          "Concentration": "每5秒使暴擊傷害量增加6.4%。此效果最多可堆疊25次。"
+        }
+      },
+      "perkNames": {
+        "Precision Shot": "精准射擊",
+        "Eagle Eye": "鷹眼",
+        "Mortal Wound": "致死傷口",
+        "Opportune Strike": "強運襲擊",
+        "Concentration": "專注"
+      }
+    },
+    "Assassin": {
+      "perks": {
+        "t2": {
+          "Target Weakness": "攻擊力增加16.8%，防禦穿透力增加112。",
+          "Swift and Nimble": "受到攻擊時，所有迴避率增加150。此效果最多可堆疊10次，成功迴避時重置。",
+          "Tactical Foresight": "所有迴避率增加70，成功迴避時，攻擊力於10秒內增加24%。此效果無法堆疊。",
+          "Opportune Strike": "暴擊機率增加134，暴擊傷害量增加26.8%。",
+          "Vital Detection": "攻擊時，使目標受到的所有傷害於10秒內增加5%，並使其所有暴擊抵抗力減少135。此效果每3秒僅能發動1次，且無法堆疊。"
+        }
+      },
+      "perkNames": {
+        "Target Weakness": "見縫插針",
+        "Swift and Nimble": "迅捷",
+        "Tactical Foresight": "料敵機先",
+        "Opportune Strike": "強運襲擊",
+        "Vital Detection": "感知弱點"
+      }
+    },
+    "General": {
+      "perks": {
+        "t1": {
+          "ATK Up": "攻擊力增加17%。",
+          "HP Up": "生命值上限增加11.3%。",
+          "DEF Up": "所有防禦力增加13.6%。",
+          "Crit Resist Up": "狀態異常抵抗增加226。",
+          "Monster Hunting": "對非英雄之敵人造成的傷害量增加5.7%，受到非英雄之敵人造成的傷害減少5.7%。"
+        }
+      },
+      "perkNames": {
+        "ATK Up": "攻擊力提高",
+        "HP Up": "生命值提高",
+        "DEF Up": "防禦力提高",
+        "Crit Resist Up": "狀態異常抵抗增加",
+        "Monster Hunting": "狩獵怪物"
+      }
+    },
+    "Knight": {
+      "perks": {
+        "t2": {
+          "Experienced Fighter": "攻擊時，使目標受到的傷害增加0.4%。此效果最多可堆疊100次。",
+          "Excellent Strategy": "全體友軍的狀態異常抵抗增加112。",
+          "Battle Cry": "全體友軍的生命值上限增加5.6%。",
+          "Shield of Protection": "所有格擋率增加134，所有格擋時傷害減少增加75。",
+          "Swift Move": "攻擊速度增加11.2%，命中率增加134。"
+        }
+      },
+      "perkNames": {
+        "Experienced Fighter": "老練戰士",
+        "Excellent Strategy": "高明策略",
+        "Battle Cry": "戰吼",
+        "Shield of Protection": "防護之盾",
+        "Swift Move": "快速行動"
+      }
+    },
+    "Mechanic": {
+      "perks": {
+        "t2": {
+          "Target Weakness": "攻擊力增加16.8%，防禦穿透力增加112。",
+          "Ready Cannons": "每有1名敵人，每秒魔力回復量增加26.8%。",
+          "Pressure Point": "暴擊機率增加268。",
+          "Special Bullet": "攻擊時，使敵人的攻擊力於10秒內減少9.6%、暴擊機率減少112。此效果無法堆疊。",
+          "Amplified Gunpowder": "使攻擊力最高的2名友軍的暴擊傷害量增加37.6%。"
+        }
+      },
+      "perkNames": {
+        "Target Weakness": "見縫插針",
+        "Ready Cannons": "上膛火砲",
+        "Pressure Point": "靶心",
+        "Special Bullet": "特製彈藥",
+        "Amplified Gunpowder": "火力增強"
+      }
+    },
+    "Priest": {
+      "perks": {
+        "t2": {
+          "Vengeful Curse": "受到攻擊時，使對自身造成傷害的敵人所造成的傷害量於8秒內減少15%。此效果每30秒僅能發動1次，且無法解除。",
+          "Goddess Blessing": "使攻擊力最高的2名友軍的暴擊機率增加188。",
+          "Inner Peace": "使攻擊力最高的2名友軍每秒回復2%的生命值，並使其狀態異常抵抗增加204。",
+          "Blessing of Mana": "每秒魔力回復量增加89%。",
+          "Swiftness": "使全體友軍的攻擊速度增加5.6%。"
+        }
+      },
+      "perkNames": {
+        "Vengeful Curse": "復仇詛咒",
+        "Goddess Blessing": "女神祝福",
+        "Inner Peace": "心靈祥和",
+        "Blessing of Mana": "魔力祝福",
+        "Swiftness": "神速化"
+      }
+    },
+    "Warrior": {
+      "perks": {
+        "t2": {
+          "Opportune Strike": "暴擊機率增加134，暴擊傷害量增加26.8%。",
+          "Warlike": "每有1名敵人，攻擊力增加5%、狀態異常抵抗增加67。此效果最多可堆疊10次。",
+          "Offensive Guard": "攻擊力增加相當於所有防禦力15%的數值，受到的所有傷害減少5%。",
+          "Tactical Foresight": "所有迴避率增加134。",
+          "Blood Wrath": "吸血增加42，攻擊速度增加11.2%。"
+        }
+      },
+      "perkNames": {
+        "Opportune Strike": "強運襲擊",
+        "Warlike": "好戰",
+        "Offensive Guard": "激進守備",
+        "Tactical Foresight": "料敵機先",
+        "Blood Wrath": "血性狂怒"
+      }
+    },
+    "Wizard": {
+      "perks": {
+        "t2": {
+          "Deception": "受到攻擊時，使接下來受到的3次傷害無效。此效果每30秒僅能發動1次。",
+          "Moral Rise": "全體友軍的攻擊力增加8.4%。",
+          "Blessing of Mana": "每秒魔力回復量增加89%。",
+          "Circuit Burst": "受到的傷害增加15%，但攻擊力增加21%、命中率增加170。",
+          "Destruction": "暴擊機率增加134，防禦穿透力增加112。"
+        }
+      },
+      "perkNames": {
+        "Deception": "迷惑",
+        "Moral Rise": "提振士氣",
+        "Blessing of Mana": "魔力祝福",
+        "Circuit Burst": "魔流爆沖",
+        "Destruction": "破壞"
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "id": "Burning Brazier of Elf",
+      "name": "燃燒的精靈火爐",
+      "description": "一般攻擊時, 回復{0}魔力。此效果有3秒的冷卻時間。",
+      "value": {
+        "0": "184, 221, 258, 294, 331, 368"
+      },
+      "thumbnail": "artifacts/Burning Brazier of Elf.png",
+      "story": "上古精靈族稱頌大自然而製作的神秘火爐，是可以無止盡生產魔力且達到神秘境界的魔法結晶體。",
+      "aliases": null
+    },
+    {
+      "id": "Drinking Horn of Ancient Cow",
+      "name": "千年牛的角杯",
+      "description": "一般攻擊時, 有10%機率於15秒內使攻擊力增加{0}%, 攻擊速度增加{1}%。此效果有2秒的冷卻時間, 最多可堆疊10次。",
+      "value": {
+        "0": "1.5, 1.8, 2.1, 2.4, 2.7, 3",
+        "1": "1.5, 1.8, 2.1, 2.4, 2.7, 3"
+      },
+      "thumbnail": "artifacts/Drinking Horn of Ancient Cow.png",
+      "story": "利用在天空奔馳神聖牛的角當作素材製成的杯子，是蘊含豐饒之力的魔法角杯。",
+      "aliases": null
+    },
+    {
+      "id": "Dice of Magical Letters",
+      "name": "魔法文字骰子",
+      "description": "普通攻擊時，有20%的機率造成相當於攻擊力{0}%的物理傷害和相當於攻擊力{0}%的魔法傷害。此效果的冷卻時間為3秒。",
+      "value": {
+        "0": "282.8, 339.4, 395.9, 452.5, 509, 565.6"
+      },
+      "thumbnail": "artifacts/Dice of Magical Letters.png",
+      "story": "上古人算命時使用的骰子，每一面都刻印有未知的奇妙文字。",
+      "aliases": null
+    },
+    {
+      "id": "Golden Cat Statue",
+      "name": "黃金貓雕像",
+      "description": "戰鬥開始時，於15秒內使攻擊速度增加{0}%，並使所有使用技能的冷卻時間減少{1}秒。",
+      "value": {
+        "0": "38.4, 46.1, 53.8, 61.4, 69.1, 76.8",
+        "1": "2.5, 3, 3.5, 4, 4.5, 5"
+      },
+      "thumbnail": "artifacts/Golden Cat Statue.png",
+      "story": "模仿招來福氣的黃金貓所製成的神祕黃金像，有時候看起來就像是貓咪招手一樣。",
+      "aliases": null
+    },
+    {
+      "id": "Pocket Watch of Ancient Civilization",
+      "name": "上古文明的懷錶",
+      "description": "每10秒使所有使用技能的冷卻時間減少{0}秒，並於5秒內使攻擊速度增加{1}%。",
+      "value": {
+        "0": "1.25, 1.5, 1.75, 2, 2.25, 2.5",
+        "1": "14.9, 17.9, 20.9, 23.8, 26.8, 29.8"
+      },
+      "thumbnail": "artifacts/Pocket Watch of Ancient Civilization.png",
+      "story": "為了窺視命運而稍微提前時間的懷錶，過度使用可能會造成危險。",
+      "aliases": null
+    },
+    {
+      "id": "Primer for the Heroes",
+      "name": "英雄入門書",
+      "description": "生命值低於或等於{0}%時, 攻擊力增加20%, 攻擊速度增加10%, 所有傷害減少增加100。",
+      "value": {
+        "0": "50, 55, 60, 65, 70, 75"
+      },
+      "thumbnail": "artifacts/Primer for the Heroes.png",
+      "story": "記載過去英雄編年史與故事且想成為英雄的入門書，內容都使用上古文字。",
+      "aliases": null
+    },
+    {
+      "id": "The Ancient Scope",
+      "name": "古代望遠鏡",
+      "description": "魔力達到100%時，於10秒內使暴擊機率與命中率增加{0}。此效果有20秒的冷卻時間。",
+      "value": {
+        "0": "518, 622, 725, 829, 932, 1036"
+      },
+      "thumbnail": "artifacts/The Ancient Scope.png",
+      "story": "上古工程法師製作的望遠鏡，能協助詳細看清楚遠距離物品的工具。",
+      "aliases": null
+    },
+    {
+      "id": "Roaring Tiger Statue",
+      "name": "咆哮的老虎雕像",
+      "description": "生命值低於或等於35%時, 對周圍敵人造成相當於攻擊力{2}%的物理傷害, 並使其倒地{3}秒。受到傷害的目標於15秒內攻擊力減少{0}%, 攻擊速度減少{1}%。此效果有30秒的冷卻時間。",
+      "value": {
+        "0": "20.4, 24.5, 28.6, 32.6, 36.7, 40.8",
+        "1": "17, 20.4, 23.8, 27.2, 30.6, 34",
+        "2": "51.8, 62.2, 72.5, 82.9, 93.2, 103.6",
+        "3": "3.02, 3.62, 4.23, 4.83, 5.44, 6.04"
+      },
+      "thumbnail": "artifacts/Roaring Tiger Statue.png",
+      "story": "模仿咆哮的老虎所製成的奇妙黃金像，只要符合條件，老虎就會甦醒讓周圍的一切因為恐懼而顫抖。",
+      "aliases": null
+    },
+    {
+      "id": "Golden Apple of a Goddess",
+      "name": "女神的金蘋果",
+      "description": "英雄生命值低於或等於35%時, 解除所有負面效果, 並回復{0}%的生命值, 之後於10秒內每1秒回復相當於最大生命值{1}%的生命值。此效果在戰鬥中僅會發動1次。",
+      "value": {
+        "0": "17.3, 20.8, 24.2, 27.7, 31.1, 34.6",
+        "1": "1.6, 1.9, 2.2, 2.6, 2.9, 3.2"
+      },
+      "thumbnail": "artifacts/Golden Apple of a Goddess.png",
+      "story": "據說是女神賜予的聖物之一，無論受到多麼重的傷勢皆能幫助回復的秘藥。",
+      "aliases": null
+    },
+    {
+      "id": "Golden Mask of Ancient King",
+      "name": "上古王之金面具",
+      "description": "受到攻擊時, 於{0}秒內對所有傷害免疫。此效果有28秒的冷卻時間。",
+      "value": {
+        "0": "4.09, 4.91, 5.73, 6.54, 7.36, 8.18"
+      },
+      "thumbnail": "artifacts/Golden Mask of Ancient King.png",
+      "story": "沙漠的新王曾使用過的黃金面具，因為施有絕對權能的魔法，所以會保護主人。",
+      "aliases": null
+    },
+    {
+      "id": "Madame's Bronze Mirrors",
+      "name": "貴夫人的青銅鏡",
+      "description": "自身的魔法格擋率增加{0}，受到的魔法傷害減少量增加{1}。",
+      "value": {
+        "0": "230, 276, 322, 368, 414, 460",
+        "1": "90, 108, 126, 144, 162, 180"
+      },
+      "thumbnail": "artifacts/Madame's Bronze Mirrors.png",
+      "story": "古魔導王國的青銅鏡，看起來像是某個天才魔法師送給妻子的禮物，刻印有保護愛人所設置的符石。",
+      "aliases": null
+    },
+    {
+      "id": "Sealed Chain of Ancient God",
+      "name": "上古神之封印鎖鏈",
+      "description": "每16秒解除距離最遠的1名敵人的正面效果, 並使其於{0}秒內陷入沉默狀態。",
+      "value": {
+        "0": "3.11, 3.73, 4.35, 4.98, 5.6, 6.22"
+      },
+      "thumbnail": "artifacts/Sealed Chain of Ancient God.png",
+      "story": "相傳是沙漠的新王使喚自己的奴隸時使用的鎖鏈，被綁住後就無法進行反抗。",
+      "aliases": null
+    },
+    {
+      "id": "Mask of Goblin",
+      "name": "哥布林面具",
+      "description": "對哥布林造成的傷害增加{0}%, 受到哥布林造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Mask of Goblin.png",
+      "story": "模仿哥布林臉孔製作的面具，總覺得有些可愛。",
+      "aliases": null
+    },
+    {
+      "id": "Mask of Harpy",
+      "name": "鷹身人族面具",
+      "description": "對鷹身人造成的傷害增加{0}%, 受到鷹身人造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Mask of Harpy.png",
+      "story": "模仿鷹身人族臉孔製作的面具，聽得見尖銳的風聲。",
+      "aliases": null
+    },
+    {
+      "id": "Mask of Orc",
+      "name": "獸人族面具",
+      "description": "對獸人造成的傷害增加{0}%, 受到獸人造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Mask of Orc.png",
+      "story": "模仿獸人族臉孔製作的面具，瀰漫一股戰意。",
+      "aliases": null
+    },
+    {
+      "id": "Undead Mask",
+      "name": "不死族面具",
+      "description": "對不死族造成的傷害增加{0}%, 受到不死族造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Undead Mask.png",
+      "story": "模仿骷髏臉孔製作的面具，散發一股死亡的味道。",
+      "aliases": null
+    },
+    {
+      "id": "Soul Spring Water",
+      "name": "靈魂之泉",
+      "description": "每場戰鬥開始時, 回復{0}%生命值與{1}魔力。",
+      "value": {
+        "0": "4.1, 4.9, 5.7, 6.6, 7.4, 8.2",
+        "1": "886, 1063, 1240, 1418, 1595, 1772"
+      },
+      "thumbnail": "artifacts/Soul Spring Water.png",
+      "story": "據說每一百年能在靈魂之泉收集到一滴，非常珍貴與有效的靈藥。",
+      "aliases": [
+        "ssw"
+      ]
+    },
+    {
+      "id": "Talismans of Resistance",
+      "name": "抵抗的咒術符",
+      "description": "受到負面效果時, 解除所有負面效果, 並於{0}秒內獲得狀態異常免疫效果。此效果有16秒的冷卻時間。",
+      "value": {
+        "0": "2, 2.4, 2.8, 3.2, 3.6, 4"
+      },
+      "thumbnail": "artifacts/Talismans of Resistance.png",
+      "story": "能驅離惡鬼的異國符咒，使用後過一段時間就會失去效果。",
+      "aliases": null
+    },
+    {
+      "id": "Judgment of Light Bracelet",
+      "name": "光之審判者手環",
+      "description": "控制效果命中率增加{0}，治療量增加{1}%。",
+      "value": {
+        "0": "133, 160, 186, 213, 239, 266",
+        "1": "20, 24, 28, 32, 36, 40"
+      },
+      "thumbnail": "artifacts/Judgment of Light Bracelet.png",
+      "story": "露亞教聖騎士團以前製作的祝福手環，據說是僅存無幾的悠久魔法器具。",
+      "aliases": null
+    },
+    {
+      "id": "Earth Protection",
+      "name": "大地庇護",
+      "description": "戰鬥開始時, 於15秒內使受到的所有傷害減少{0}%, 並使所有防禦力增加{1}%。",
+      "value": {
+        "0": "20, 24, 28, 32, 36, 40",
+        "1": "54.2, 65, 75.9, 86.7, 97.6, 108.4"
+      },
+      "thumbnail": "artifacts/Earth Protection.png",
+      "story": "山脈堡壘「臉孔」之一的縮小版。這是安靜且沉默的臉孔，散發一股冷靜與冷酷的感覺。",
+      "aliases": null
+    },
+    {
+      "id": "Blessing of Earth",
+      "name": "大地祝福",
+      "description": "當只有1名敵人時, 攻擊力增加{0}%。",
+      "value": {
+        "0": "34.4, 41.3, 48.2, 55, 61.9, 68.8"
+      },
+      "thumbnail": "artifacts/Blessing of Earth.png",
+      "story": "山脈堡壘「臉孔」之一的縮小版。這是生氣與暴怒的臉孔，散發一股憤怒和戰意。",
+      "aliases": null
+    },
+    {
+      "id": "Earth Core",
+      "name": "大地之核",
+      "description": "攻擊力增加{0}%，最大生命值增加{1}%，所有防禦力增加{2}%。",
+      "value": {
+        "0": "7.4, 8.9, 10.4, 11.8, 13.3, 14.8",
+        "1": "7.3, 8.8, 10.2, 11.7, 13.1, 14.6",
+        "2": "7.2, 8.6, 10.1, 11.5, 13, 14.4"
+      },
+      "thumbnail": "artifacts/Earth Core.png",
+      "story": "模仿山脈堡壘核心製作的縮小版，利用無限的動力源增加持有者的力量。",
+      "aliases": null
+    },
+    {
+      "id": "Earth Storm",
+      "name": "大地暴風",
+      "description": "當自身陷入狀態異常時, 回復{0}魔力, 並獲得持續10秒的[大地風暴]。此效果有20秒的冷卻時間。\n\n[大地風暴]: 每1秒對周圍敵人造成相當於裝備者最大生命值{1}%的物理傷害, 並使其受到的所有傷害增加{2}%。此傷害不會觸發暴擊。",
+      "value": {
+        "0": "758, 910, 1061, 1213, 1364, 1516",
+        "1": "0.5, 0.6, 0.7, 0.8, 0.9, 1",
+        "2": "11.3, 13.6, 15.9, 18, 20.3, 22.6"
+      },
+      "thumbnail": "artifacts/Earth Storm.png",
+      "story": "山脈堡壘「臉孔」之一的縮小版。這是一張活潑且華麗的臉孔，散發一股感性與美麗。",
+      "aliases": null
+    },
+    {
+      "id": "Earth Fortress",
+      "name": "大地堡壘",
+      "description": "當只有1名敵人時, 使目標的回復力減少{0}%, 並使自身對 BOSS 造成的傷害增加{1}%。此效果不會與其他友軍的效果重複套用。",
+      "value": {
+        "0": "11, 13.2, 15.4, 17.6, 19.8, 22",
+        "1": "10.1, 12.1, 14.1, 16.2, 18.2, 20.2"
+      },
+      "thumbnail": "artifacts/Earth Fortress.png",
+      "story": "山脈堡壘「肩膀」部分的縮小版。將岩石與樹木以魔導工學結合，擁有結合自然與人為之力的強大力量。",
+      "aliases": null
+    },
+    {
+      "id": "Trident of the Deep",
+      "name": "深海海嘯長矛",
+      "description": "對敵人造成傷害100次後, 於15秒內使自身攻擊力增加{0}%, 暴擊傷害量增加{1}%。此效果無法解除。",
+      "value": {
+        "0": "27.5, 32.4, 37.1, 42.3, 48.1, 55",
+        "1": "44, 52.8, 61.6, 70.4, 79.2, 88"
+      },
+      "thumbnail": "artifacts/Trident of the Deep.png",
+      "story": "模仿普羅提努斯三叉戟製成的神秘武器，具備如同海嘯般的水之力。",
+      "aliases": null
+    },
+    {
+      "id": "Spellbound Ring of the Deep",
+      "name": "深海咒術環",
+      "description": "戰鬥開始時, 於20秒內將攻擊力最高的1名敵人的攻擊速度固定為1000, 並使其攻擊力減少{0}%。",
+      "value": {
+        "0": "32.2, 38.6, 45.1, 51.5, 58, 64.4"
+      },
+      "thumbnail": "artifacts/Spellbound Ring of the Deep.png",
+      "story": "普羅提努斯戴的戒指之縮小版，施有詛咒敵人使其無力化的咒術。",
+      "aliases": null
+    },
+    {
+      "id": "Guardian Crystal of the Deep",
+      "name": "深海庇護水晶",
+      "description": "當只有1名敵人時, 自身的所有防禦力增加{0}%。",
+      "value": {
+        "0": "27.5, 33, 38.5, 44, 49.5, 55"
+      },
+      "thumbnail": "artifacts/Guardian Crystal of the Deep.png",
+      "story": "普羅提努斯王冠上的藍色寶石，具備守護之意晶瑩剔透的寶石。",
+      "aliases": null
+    },
+    {
+      "id": "Nail Ornament of the Deep",
+      "name": "深海指甲飾品",
+      "description": "使自身的所有防禦力固定為0, 但對 BOSS 造成的傷害量增加{0}%。",
+      "value": {
+        "0": "27.5, 33, 38.5, 44, 49.5, 55"
+      },
+      "thumbnail": "artifacts/Nail Ornament of the Deep.png",
+      "story": "普羅提努斯戴著的手飾品之縮小版，利用咒術處理過黃金製成的高價魔法物品。",
+      "aliases": null
+    },
+    {
+      "id": "Belt Ornament of the Deep",
+      "name": "深海的腰部飾品",
+      "description": "每隔30秒, 使全體友軍受到敵人造成的傷害於6秒內減少{0}%。效果結束時, 解除全體友軍身上的所有負面效果。此效果無法解除, 且不會與其他友軍的效果重複套用。",
+      "value": {
+        "0": "8, 9.6, 11.2, 12.8, 14.4, 16"
+      },
+      "thumbnail": "artifacts/Belt Ornament of the Deep.png",
+      "story": "普羅提努斯的腰部飾品縮小版。如深海的海流一般，能感受到一股強烈又寧靜的流動氣息。",
+      "aliases": null
+    },
+    {
+      "id": "Abyssal Eye",
+      "name": "深淵之眼",
+      "description": "受到傷害時, 對造成傷害的目標造成相當於攻擊力{0}%的魔法傷害, 並使其攻擊速度於2.5秒內減少{1}%。若攻擊速度減少效果持續至效果結束時, 則使目標陷入石化狀態, 持續{2}秒。此效果每30秒僅會發動一次。",
+      "value": {
+        "0": "560.5, 672.6, 784.7, 896.8, 1008.9, 1121",
+        "1": "50, 60, 70, 80, 90, 100",
+        "2": "3.25, 3.9, 4.55, 5.2, 5.85, 6.5"
+      },
+      "thumbnail": "artifacts/Abyssal Eye.png",
+      "story": "深淵聖母札娜杜思的力量結晶，即使和本體分開，有時候看起來瞳孔也像是會移動一樣。",
+      "aliases": null
+    },
+    {
+      "id": "Abyssal Crown",
+      "name": "深淵的王冠",
+      "description": "戰鬥開始30秒後，使攻擊力最高的2名友軍的攻擊力增加{0}%。此效果無法解除，且不會與其他友軍的效果重複套用。",
+      "value": {
+        "0": "24.1, 28.9, 33.7, 38.6, 43.4, 48.2"
+      },
+      "thumbnail": "artifacts/Abyssal Crown.png",
+      "story": "深淵聖母札娜杜思的髮飾，王冠的外觀如同巨蛇，瀰漫一股致命的味道。",
+      "aliases": null
+    },
+    {
+      "id": "Abyssal Nail Ornament",
+      "name": "深淵的指甲裝飾",
+      "description": "攻擊時, 於10秒內每0.5秒對敵人造成相當於攻擊力{0}%的無視防禦持續物理傷害及無視防禦持續魔法傷害。此效果每20秒僅會發動一次。",
+      "value": {
+        "0": "27.1, 32.5, 37.9, 43.4, 48.8, 54.2"
+      },
+      "thumbnail": "artifacts/Abyssal Nail Ornament.png",
+      "story": "深淵聖母札娜杜思的指甲裝飾，使用來歷不明的特殊貴金屬合金製作而成。",
+      "aliases": null
+    },
+    {
+      "id": "Heart of the Abyss",
+      "name": "深淵核心",
+      "description": "戰鬥開始時，攻擊力最高的2名友方攻擊力提高{0}%，攻擊力最高的敵人攻擊力降低{1}%，持續15秒。攻擊力提升效果最多疊加5層，無法驅散。",
+      "value": {
+        "0": "4.5, 5.4, 6.3, 7.2, 8.1, 9",
+        "1": "19.6, 23.5, 27.4, 31.4, 35.3, 39.2"
+      },
+      "thumbnail": "artifacts/Heart of the Abyss.png",
+      "story": "深淵聖母札娜杜思召喚出的結晶體的核心。散發璀璨光彩的魔力晶體會蠱惑那些迷途羔羊，並引導他們邁向死亡的道路。",
+      "aliases": null
+    },
+    {
+      "id": "Abyssal Breath",
+      "name": "深淵氣息",
+      "description": "使除自身以外攻擊力最高的2名友軍對非英雄敵人造成的傷害增加{0}%, 並每10秒使全體友軍回復相當於攻擊力{1}%的生命值。若只有1名敵人, 回復量將變為2倍。所有效果均不會與其他友軍的效果重複套用。",
+      "value": {
+        "0": "10, 12, 14, 16, 18, 20",
+        "1": "35.1, 42.1, 49.1, 56.2, 63.2, 70.2"
+      },
+      "thumbnail": "artifacts/Abyssal Breath.png",
+      "story": "深淵聖母札娜杜思的手臂裝飾。外觀有如金色龍顏，散發著奇異的力量。",
+      "aliases": null
+    },
+    {
+      "id": "Mask of Dark Elf",
+      "name": "黑暗精靈面具",
+      "description": "對黑暗精靈造成的傷害增加{0}%, 受到黑暗精靈造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Mask of Dark Elf.png",
+      "story": "模仿黑暗精靈臉孔製作的面具，隱約散發月光的氣息。",
+      "aliases": null
+    },
+    {
+      "id": "Mask of Lizardman",
+      "name": "蜥蜴人面具",
+      "description": "對蜥蜴人造成的傷害增加{0}%, 受到蜥蜴人造成的傷害減少{1}%。",
+      "value": {
+        "0": "18, 21.6, 25.2, 28.8, 32.4, 36",
+        "1": "15.3, 18.4, 21.4, 24.5, 27.5, 30.6"
+      },
+      "thumbnail": "artifacts/Mask of Lizardman.png",
+      "story": "模仿蜥蜴人臉孔製作的面具，散發一股賢者的餘韻。",
+      "aliases": null
+    }
+  ],
+  "runes": [
+    {
+      "id": "Rune of Agility: Ancient",
+      "name": "敏捷符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalDodgeChance": "16.0%"
+      }
+    },
+    {
+      "id": "Rune of Agitation: Ancient",
+      "name": "激昂符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddMpOnAttackR": "21.3%"
+      }
+    },
+    {
+      "id": "Rune of Denial: Ancient",
+      "name": "抗拒符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "MagicalBlockPower": "12.8%"
+      }
+    },
+    {
+      "id": "Rune of Exclusion: Ancient",
+      "name": "封鎖的符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "MagicalBlockChance": "31.9%"
+      }
+    },
+    {
+      "id": "Rune of Fierce Attack: Ancient",
+      "name": "猛攻符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddPhysicalAttackR": "16.0%",
+        "AddMagicalAttackR": "16.0%"
+      }
+    },
+    {
+      "id": "Rune of Flexibility: Ancient",
+      "name": "靈活符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "MagicalDodgeChance": "16.0%"
+      }
+    },
+    {
+      "id": "Rune of Frenzy: Ancient",
+      "name": "狂暴符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalCriticalPower": "25.5%",
+        "MagicalCriticalPower": "25.5%"
+      }
+    },
+    {
+      "id": "Rune of Iron Wall: Ancient",
+      "name": "鐵壁符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalBlockPower": "12.8%"
+      }
+    },
+    {
+      "id": "Rune of Patience: Ancient",
+      "name": "忍耐符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddPhysicalDefenseR": "31.9%"
+      }
+    },
+    {
+      "id": "Rune of Potential: Ancient",
+      "name": "潛力符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddMpOnDamageR": "21.3%"
+      }
+    },
+    {
+      "id": "Rune of Precision: Ancient",
+      "name": "精密符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalHitChance": "12.8%",
+        "MagicalHitChance": "12.8%"
+      }
+    },
+    {
+      "id": "Rune of Protection: Ancient",
+      "name": "庇護符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddMagicalDefenseR": "31.9%"
+      }
+    },
+    {
+      "id": "Rune of Resistance: Ancient",
+      "name": "抵抗符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AntiCcChance": "21.3%"
+      }
+    },
+    {
+      "id": "Rune of Sharpness: Ancient",
+      "name": "銳利符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalPiercePower": "12.8%",
+        "MagicalPiercePower": "12.8%"
+      }
+    },
+    {
+      "id": "Rune of Stamina: Ancient",
+      "name": "體力符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "AddMaxHpR": "10.7%"
+      }
+    },
+    {
+      "id": "Rune of Steel: Ancient",
+      "name": "鋼鐵符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalBlockChance": "31.9%"
+      }
+    },
+    {
+      "id": "Rune of Thirst: Ancient",
+      "name": "枯竭符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "HpStealPower": "4.0%"
+      }
+    },
+    {
+      "id": "Rune of Toughness: Ancient",
+      "name": "強韌符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalToughness": "10.7%"
+      }
+    },
+    {
+      "id": "Rune of Willpower: Ancient",
+      "name": "精神力符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "MagicalToughness": "10.7%"
+      }
+    },
+    {
+      "id": "Rune of the Heartless: Ancient",
+      "name": "冷酷符石: 上古",
+      "grade": "Ancient",
+      "stats": {
+        "PhysicalCriticalChance": "12.8%",
+        "MagicalCriticalChance": "12.8%"
+      }
+    },
+    {
+      "id": "Rune of Agility: Heroic",
+      "name": "敏捷符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalDodgeChance": "13.2%"
+      }
+    },
+    {
+      "id": "Rune of Agitation: Heroic",
+      "name": "激昂符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddMpOnAttackR": "17.5%"
+      }
+    },
+    {
+      "id": "Rune of Denial: Heroic",
+      "name": "抗拒符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "MagicalBlockPower": "10.5%"
+      }
+    },
+    {
+      "id": "Rune of Exclusion: Heroic",
+      "name": "封鎖的符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "MagicalBlockChance": "26.3%"
+      }
+    },
+    {
+      "id": "Rune of Fierce Attack: Heroic",
+      "name": "猛攻符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddPhysicalAttackR": "13.2%",
+        "AddMagicalAttackR": "13.2%"
+      }
+    },
+    {
+      "id": "Rune of Flexibility: Heroic",
+      "name": "靈活符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "MagicalDodgeChance": "13.2%"
+      }
+    },
+    {
+      "id": "Rune of Frenzy: Heroic",
+      "name": "狂暴符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalCriticalPower": "21.0%",
+        "MagicalCriticalPower": "21.0%"
+      }
+    },
+    {
+      "id": "Rune of Iron Wall: Heroic",
+      "name": "鐵壁符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalBlockPower": "10.5%"
+      }
+    },
+    {
+      "id": "Rune of Patience: Heroic",
+      "name": "忍耐符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddPhysicalDefenseR": "26.3%"
+      }
+    },
+    {
+      "id": "Rune of Potential: Heroic",
+      "name": "潛力符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddMpOnDamageR": "17.5%"
+      }
+    },
+    {
+      "id": "Rune of Precision: Heroic",
+      "name": "精密符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalHitChance": "10.5%",
+        "MagicalHitChance": "10.5%"
+      }
+    },
+    {
+      "id": "Rune of Protection: Heroic",
+      "name": "庇護符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddMagicalDefenseR": "26.3%"
+      }
+    },
+    {
+      "id": "Rune of Resistance: Heroic",
+      "name": "抵抗的符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AntiCcChance": "17.5%"
+      }
+    },
+    {
+      "id": "Rune of Sharpness: Heroic",
+      "name": "銳利符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalPiercePower": "10.5%",
+        "MagicalPiercePower": "10.5%"
+      }
+    },
+    {
+      "id": "Rune of Stamina: Heroic",
+      "name": "體力符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AddMaxHpR": "8.8%"
+      }
+    },
+    {
+      "id": "Rune of Steel: Heroic",
+      "name": "鋼鐵符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalBlockChance": "26.3%"
+      }
+    },
+    {
+      "id": "Rune of Swiftness: Heroic",
+      "name": "神速符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "AttackSpeed": "8.8%"
+      }
+    },
+    {
+      "id": "Rune of Thirst: Heroic",
+      "name": "枯竭符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "HpStealPower": "3.3%"
+      }
+    },
+    {
+      "id": "Rune of Toughness: Heroic",
+      "name": "強韌符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalToughness": "8.8%"
+      }
+    },
+    {
+      "id": "Rune of Willpower: Heroic",
+      "name": "精神力符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "MagicalToughness": "8.8%"
+      }
+    },
+    {
+      "id": "Rune of the Heartless: Heroic",
+      "name": "冷酷符石: 英雄",
+      "grade": "Heroic",
+      "stats": {
+        "PhysicalCriticalChance": "10.5%",
+        "MagicalCriticalChance": "10.5%"
+      }
+    },
+    {
+      "id": "Rune of Agility: Rare",
+      "name": "敏捷符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalDodgeChance": "10.4%"
+      }
+    },
+    {
+      "id": "Rune of Denial: Rare",
+      "name": "抗拒符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "MagicalBlockPower": "8.3%"
+      }
+    },
+    {
+      "id": "Rune of Exclusion: Rare",
+      "name": "封鎖的符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "MagicalBlockChance": "20.7%"
+      }
+    },
+    {
+      "id": "Rune of Fierce Attack: Rare",
+      "name": "猛攻符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddPhysicalAttackR": "10.4%",
+        "AddMagicalAttackR": "10.4%"
+      }
+    },
+    {
+      "id": "Rune of Flexibility: Rare",
+      "name": "靈活符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "MagicalDodgeChance": "10.4%"
+      }
+    },
+    {
+      "id": "Rune of Frenzy: Rare",
+      "name": "狂暴符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalCriticalPower": "16.5%",
+        "MagicalCriticalPower": "16.5%"
+      }
+    },
+    {
+      "id": "Rune of Iron Wall: Rare",
+      "name": "鐵壁符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalBlockPower": "8.3%"
+      }
+    },
+    {
+      "id": "Rune of Patience: Rare",
+      "name": "忍耐符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddPhysicalDefenseR": "20.7%"
+      }
+    },
+    {
+      "id": "Rune of Potential: Rare",
+      "name": "潛力符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddMpOnDamageR": "13.8%"
+      }
+    },
+    {
+      "id": "Rune of Precision: Rare",
+      "name": "精密符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalHitChance": "8.3%",
+        "MagicalHitChance": "8.3%"
+      }
+    },
+    {
+      "id": "Rune of Protection: Rare",
+      "name": "庇護符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddMagicalDefenseR": "20.7%"
+      }
+    },
+    {
+      "id": "Rune of Resistance: Rare",
+      "name": "抵抗的符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AntiCcChance": "13.8%"
+      }
+    },
+    {
+      "id": "Rune of Sharpness: Rare",
+      "name": "銳利符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalPiercePower": "8.3%",
+        "MagicalPiercePower": "8.3%"
+      }
+    },
+    {
+      "id": "Rune of Stamina: Rare",
+      "name": "體力符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddMaxHpR": "6.9%"
+      }
+    },
+    {
+      "id": "Rune of Steel: Rare",
+      "name": "鋼鐵符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalBlockChance": "20.7%"
+      }
+    },
+    {
+      "id": "Rune of Swiftness: Rare",
+      "name": "神速符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AttackSpeed": "6.9%"
+      }
+    },
+    {
+      "id": "Rune of Thirst: Rare",
+      "name": "枯竭符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "HpStealPower": "2.6%"
+      }
+    },
+    {
+      "id": "Rune of Toughness: Rare",
+      "name": "強韌符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalToughness": "6.9%"
+      }
+    },
+    {
+      "id": "Rune of Willpower: Rare",
+      "name": "精神力符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "MagicalToughness": "6.9%"
+      }
+    },
+    {
+      "id": "Rune of the Agitation: Rare",
+      "name": "激昂符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "AddMpOnAttackR": "13.8%"
+      }
+    },
+    {
+      "id": "Rune of the Heartless: Rare",
+      "name": "冷酷符石: 稀有",
+      "grade": "Rare",
+      "stats": {
+        "PhysicalCriticalChance": "8.3%",
+        "MagicalCriticalChance": "8.3%"
+      }
+    },
+    {
+      "id": "Rune of Agility: Uncommon",
+      "name": "敏捷符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalDodgeChance": "7.6%"
+      }
+    },
+    {
+      "id": "Rune of Agitation: Uncommon",
+      "name": "激昂符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddMpOnAttackR": "10.0%"
+      }
+    },
+    {
+      "id": "Rune of Denial: Uncommon",
+      "name": "抗拒符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "MagicalBlockPower": "6.0%"
+      }
+    },
+    {
+      "id": "Rune of Exclusion: Uncommon",
+      "name": "封鎖的符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "MagicalBlockChance": "15.0%"
+      }
+    },
+    {
+      "id": "Rune of Fierce Attack: Uncommon",
+      "name": "猛攻符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddPhysicalAttackR": "7.6%",
+        "AddMagicalAttackR": "7.6%"
+      }
+    },
+    {
+      "id": "Rune of Flexibility: Uncommon",
+      "name": "靈活符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "MagicalDodgeChance": "7.6%"
+      }
+    },
+    {
+      "id": "Rune of Frenzy: Uncommon",
+      "name": "狂暴符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalCriticalPower": "12.0%",
+        "MagicalCriticalPower": "12.0%"
+      }
+    },
+    {
+      "id": "Rune of Iron Wall: Uncommon",
+      "name": "鐵壁符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalBlockPower": "6.0%"
+      }
+    },
+    {
+      "id": "Rune of Patience: Uncommon",
+      "name": "忍耐符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddPhysicalDefenseR": "15.0%"
+      }
+    },
+    {
+      "id": "Rune of Potential: Uncommon",
+      "name": "潛力符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddMpOnDamageR": "10.0%"
+      }
+    },
+    {
+      "id": "Rune of Precision: Uncommon",
+      "name": "精密符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalHitChance": "6.0%",
+        "MagicalHitChance": "6.0%"
+      }
+    },
+    {
+      "id": "Rune of Protection: Uncommon",
+      "name": "庇護符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddMagicalDefenseR": "15.0%"
+      }
+    },
+    {
+      "id": "Rune of Resistance: Uncommon",
+      "name": "抵抗的符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AntiCcChance": "10.0%"
+      }
+    },
+    {
+      "id": "Rune of Sharpness: Uncommon",
+      "name": "銳利符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalPiercePower": "6.0%",
+        "MagicalPiercePower": "6.0%"
+      }
+    },
+    {
+      "id": "Rune of Stamina: Uncommon",
+      "name": "體力符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AddMaxHpR": "5.0%"
+      }
+    },
+    {
+      "id": "Rune of Steel: Uncommon",
+      "name": "鋼鐵符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalBlockChance": "15.0%"
+      }
+    },
+    {
+      "id": "Rune of Swiftness: Uncommon",
+      "name": "神速符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "AttackSpeed": "5.0%"
+      }
+    },
+    {
+      "id": "Rune of Thirst: Uncommon",
+      "name": "枯竭符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "HpStealPower": "1.9%"
+      }
+    },
+    {
+      "id": "Rune of Toughness: Uncommon",
+      "name": "強韌符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalToughness": "5.0%"
+      }
+    },
+    {
+      "id": "Rune of Willpower: Uncommon",
+      "name": "精神力符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "MagicalToughness": "5.0%"
+      }
+    },
+    {
+      "id": "Rune of the Heartless: Uncommon",
+      "name": "冷酷符石: 高級",
+      "grade": "Uncommon",
+      "stats": {
+        "PhysicalCriticalChance": "6.0%",
+        "MagicalCriticalChance": "6.0%"
+      }
+    },
+    {
+      "id": "Rune of Agility: Common",
+      "name": "敏捷符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalDodgeChance": "4.7%"
+      }
+    },
+    {
+      "id": "Rune of Agitation: Common",
+      "name": "激昂符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddMpOnAttackR": "6.3%"
+      }
+    },
+    {
+      "id": "Rune of Denial: Common",
+      "name": "抗拒符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "MagicalBlockPower": "3.8%"
+      }
+    },
+    {
+      "id": "Rune of Exclusion: Common",
+      "name": "封鎖的符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "MagicalBlockChance": "9.4%"
+      }
+    },
+    {
+      "id": "Rune of Fierce Attack: Common",
+      "name": "猛攻符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddPhysicalAttackR": "4.7%",
+        "AddMagicalAttackR": "4.7%"
+      }
+    },
+    {
+      "id": "Rune of Flexibility: Common",
+      "name": "靈活符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "MagicalDodgeChance": "4.7%"
+      }
+    },
+    {
+      "id": "Rune of Frenzy: Common",
+      "name": "狂暴符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalCriticalPower": "7.5%",
+        "MagicalCriticalPower": "7.5%"
+      }
+    },
+    {
+      "id": "Rune of Iron Wall: Common",
+      "name": "鐵壁符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalBlockPower": "3.8%"
+      }
+    },
+    {
+      "id": "Rune of Patience: Common",
+      "name": "忍耐符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddPhysicalDefenseR": "9.4%"
+      }
+    },
+    {
+      "id": "Rune of Potential: Common",
+      "name": "潛力符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddMpOnDamageR": "6.3%"
+      }
+    },
+    {
+      "id": "Rune of Precision: Common",
+      "name": "精密符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalHitChance": "3.8%",
+        "MagicalHitChance": "3.8%"
+      }
+    },
+    {
+      "id": "Rune of Protection: Common",
+      "name": "庇護符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddMagicalDefenseR": "9.4%"
+      }
+    },
+    {
+      "id": "Rune of Resistance: Common",
+      "name": "抵抗的符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AntiCcChance": "6.3%"
+      }
+    },
+    {
+      "id": "Rune of Sharpness: Common",
+      "name": "銳利符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalPiercePower": "3.8%",
+        "MagicalPiercePower": "3.8%"
+      }
+    },
+    {
+      "id": "Rune of Stamina: Common",
+      "name": "體力符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AddMaxHpR": "3.2%"
+      }
+    },
+    {
+      "id": "Rune of Steel: Common",
+      "name": "鋼鐵符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalBlockChance": "9.4%"
+      }
+    },
+    {
+      "id": "Rune of Swiftness: Common",
+      "name": "神速符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "AttackSpeed": "3.2%"
+      }
+    },
+    {
+      "id": "Rune of Thirst: Common",
+      "name": "枯竭符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "HpStealPower": "1.2%"
+      }
+    },
+    {
+      "id": "Rune of Toughness: Common",
+      "name": "強韌符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalToughness": "3.2%"
+      }
+    },
+    {
+      "id": "Rune of Willpower: Common",
+      "name": "精神力符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "MagicalToughness": "3.2%"
+      }
+    },
+    {
+      "id": "Rune of the Heartless: Common",
+      "name": "冷酷符石: 一般",
+      "grade": "Common",
+      "stats": {
+        "PhysicalCriticalChance": "3.8%",
+        "MagicalCriticalChance": "3.8%"
+      }
+    }
+  ],
+  "bosses": {
+    "Gushak": {
+      "id": "Gushak",
+      "name": "裘夏克",
+      "title": "血祭壇酋長",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "獸人族",
+      "damage_type": "Physical",
+      "recommended_heroes": "里歐, 尼克斯, 譚雅",
+      "characteristics": "每次遭受傷害時BOSS會堆疊[獸人之怒]，最多可堆疊100次。超過最大堆疊數後會導致狂暴，大大提升戰力。透過解除[敵人強化效果]可以妨礙BOSS堆疊獸人之怒",
+      "thumbnail": "bosses/Gushak.png"
+    },
+    "Imet": {
+      "id": "Imet",
+      "name": "伊麥特",
+      "title": "沙漠的勇氣",
+      "type": [
+        "Temple of the God King"
+      ],
+      "race": "魔像",
+      "damage_type": "Physical",
+      "recommended_heroes": "高爾, 妮琪, 伯倫海姆",
+      "characteristics": "伊麥特將敵人們困進沙之牢獄後會使用[當場處決]技能，須保護物理防禦力最低的友軍，以免其陣亡。另外，在使用沙漠的守護劍術時，伊麥特若成功格擋將持續增加攻擊力，需額外注意才行。",
+      "thumbnail": "bosses/Imet.png"
+    },
+    "Lakreil": {
+      "id": "Lakreil",
+      "name": "勞格雷爾",
+      "title": "憎惡荊棘",
+      "type": [
+        "Guild Conquest",
+        "Guild Raid"
+      ],
+      "race": "蜥蜴人",
+      "damage_type": "Physical",
+      "recommended_heroes": "奈拉, 朱諾, 羅迪娜",
+      "characteristics": "使用[肉彈突擊]後施放[致命迴力鏢]對敵人造成永久性的傷痕。需要閃避勞格雷爾的攻擊或對勞格雷爾造成大量的物理傷害，才能結束[勞格雷爾的憤怒]效果，使其停止施放。",
+      "thumbnail": "bosses/Lakreil.png"
+    },
+    "Manticore": {
+      "id": "Manticore",
+      "name": "蠍尾獅",
+      "title": "渾沌魔獸",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "野獸",
+      "damage_type": "Physical",
+      "recommended_heroes": "凱瑟, 克勞斯, 米特拉",
+      "characteristics": "[劇毒]會召喚蝎子在短時間內對英雄造成巨大傷害，如果英雄撐不住，陣型會被摧毀必須多多利用[控場]來避免因[猛擊]而對英雄造成的巨大物理傷害",
+      "thumbnail": "bosses/Manticore.png"
+    },
+    "Maviel": {
+      "id": "Maviel",
+      "name": "馬彼耶爾",
+      "title": "瘋狂刺客",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "黑暗精靈",
+      "damage_type": "Physical",
+      "recommended_heroes": "黛彌兒, 巴杜因, 愛紗",
+      "characteristics": "[闇影隱形]會以一種特殊的狀態迴避所有攻擊，當累計迴避達100次時將現出原形。必須運用打擊次數多且攻擊速度快的英雄來進行有效應對。",
+      "thumbnail": "bosses/Maviel.png"
+    },
+    "Mountain Fortress": {
+      "id": "Mountain Fortress",
+      "name": "山脈堡壘",
+      "title": "古代魔導王國的遺產",
+      "type": [
+        "World Boss"
+      ],
+      "race": "魔像",
+      "damage_type": "Physical",
+      "recommended_heroes": "芙萊兒, 露娜, 珍",
+      "characteristics": "當山脈堡壘的核心暴露時，防禦力將大幅減少，所受到的魔法傷害也會大幅增加，使用[啟動防禦模式]技能時，可以使用魔法傷害使核心暴露以造成極大的傷害",
+      "thumbnail": "bosses/Mountain Fortress.png"
+    },
+    "Musama": {
+      "id": "Musama",
+      "name": "慕沙馬",
+      "title": "太陽之眼",
+      "type": [
+        "Temple of the God King"
+      ],
+      "race": "魔像",
+      "damage_type": "Physical",
+      "recommended_heroes": "倪婭, 查畢勒, 安妮特",
+      "characteristics": "蒼穹之聖物的回復結界會使聖物受到的傷害無效化，且持續解除負面效果並阻礙遠距離英雄們回復生命值。所有效果皆會在慕沙馬使用[太陽的象徵]技能時解除，因此必須抓緊時機將蒼穹之聖物給擊倒。",
+      "thumbnail": "bosses/Musama.png"
+    },
+    "Nordik": {
+      "id": "Nordik",
+      "name": "諾勒帝",
+      "title": "上古巫妖",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "不死族",
+      "damage_type": "Magical",
+      "recommended_heroes": "蕾娜, 羅迪娜, 弗魯斯",
+      "characteristics": "遭受魔法傷害時，會反射魔法傷害，並使敵人沉默。多多利用物理性英雄和狀態抵抗buff可以有更好的效果",
+      "thumbnail": "bosses/Nordik.png"
+    },
+    "Nubis": {
+      "id": "Nubis",
+      "name": "紐琵司",
+      "title": "囚禁女王",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "野獸",
+      "damage_type": "Magical, Physical",
+      "recommended_heroes": "卡爾洛, 愛比絲, 羅蘭",
+      "characteristics": "每當用[女王的兒女]召喚出蠍子時，會大幅增加boss自己的攻擊力與防禦力多多利用具有魔法傷害屬性的英雄可以有更好的效果",
+      "thumbnail": "bosses/Nubis.png"
+    },
+    "Protianus": {
+      "id": "Protianus",
+      "name": "普羅提努斯",
+      "title": "海底王國統治者",
+      "type": [
+        "World Boss"
+      ],
+      "race": "精怪",
+      "damage_type": "Magical",
+      "recommended_heroes": "弗魯斯, 米特拉, 萊雅絲",
+      "characteristics": "必須對普羅提努斯造成物理傷害，並有效地解救被困在［水之監獄］中的友軍。如果你沒能釋放水之監獄的話，會給友軍的戰鬥帶來很大的障礙",
+      "thumbnail": "bosses/Protianus.png"
+    },
+    "Sekmaha": {
+      "id": "Sekmaha",
+      "name": "賽克馬赫",
+      "title": "流動的使者",
+      "type": [
+        "Temple of the God King"
+      ],
+      "race": "魔像",
+      "damage_type": "Magical",
+      "recommended_heroes": "黎莉雅, 卡爾洛, 梅伊",
+      "characteristics": "當賽克馬赫的技能遇上適合的流動時會變得更強大，與相反的流動發生衝突時則會變弱。需運用狀態異常量條來控制流動才行。另外，[瀑布]與[海洋]的正面效果會根據魔力持有量而變強，因此要努力將魔力維持在高點才行。",
+      "thumbnail": "bosses/Sekmaha.png"
+    },
+    "Tyrfas": {
+      "id": "Tyrfas",
+      "name": "泰勒法斯",
+      "title": "絕對零度的神獸",
+      "type": [
+        "Guild Conquest",
+        "Guild Raid"
+      ],
+      "race": "野獸",
+      "damage_type": "Magical",
+      "recommended_heroes": "芙萊兒, 愛紗, 卡菈",
+      "characteristics": "泰勒法斯使用[雪崩]時會快速地造成魔法傷害，必須盡快中斷才行。此外，泰勒法斯的寒氣會降低生命回復，也須多加注意。",
+      "thumbnail": "bosses/Tyrfas.png"
+    },
+    "Xakios": {
+      "id": "Xakios",
+      "name": "查奇奧斯",
+      "title": "受詛咒的世界之樹",
+      "type": [
+        "Guild Raid"
+      ],
+      "race": "精怪",
+      "damage_type": "Physical, Magical",
+      "recommended_heroes": "高爾, 樂皮, 安妮特",
+      "characteristics": "[巨獸的打擊]對於瀕死的對象造成巨大的傷害可以透過解除[大地震]的瀕死狀態或是使用我方[控場]的保護技能來應對",
+      "thumbnail": "bosses/Xakios.png"
+    },
+    "Xanadus": {
+      "id": "Xanadus",
+      "name": "札娜杜思",
+      "title": "深淵聖母",
+      "type": [
+        "World Boss"
+      ],
+      "race": "精怪",
+      "damage_type": "Magical, Physical",
+      "recommended_heroes": "賽莉亞, 克莉莎, 克洛, 普莉西拉",
+      "characteristics": "她曾是被歷史遺忘的冥界女神。這位古老的存在獲得深淵黑暗的力量後，成為了世界首領。",
+      "thumbnail": "bosses/Xanadus.png"
+    }
+  }
+}

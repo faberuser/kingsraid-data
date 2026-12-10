@@ -1,0 +1,235 @@
+{
+  "id": "Clause",
+  "profile": {
+    "name": "Clause",
+    "title": "Knight of Iron Defense Clause",
+    "class": "Knight",
+    "position": "Front-700",
+    "attack_range": "1500",
+    "damage_type": "Physical",
+    "gender": "Male",
+    "age": "20",
+    "height": "195",
+    "race": "Human",
+    "constellation": "Asiphia the Empress",
+    "birth": {
+      "month": 10,
+      "day": 22,
+      "monthName": "Month of Friendship"
+    },
+    "like": "His new family",
+    "dislike": "Causing harm to friends",
+    "story": "This upright and righteous man protects Orvel as one of its knights. Many people consider him a dependable defender of Orvel, but due to his lack of interest in wealth and success, his actual rank within the order has never been very high. He grew up together with Kasel and Frey in the same orphanage, and he loves his land as the home of those precious to him. He recently volunteered to join the expedition to investigate the King's Plains.",
+    "thumbnail": "heroes/Clause/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Cut Ground",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Leaps and deals [ffc800]428*(0.7+(0.3*Skill Level*Awakening Coefficient))+271% of ATK[-] Physical DMG to enemies within range, and inflicts [fa96fa]Stun[-] for [64ffff]3 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/1.png"
+    },
+    "2": {
+      "name": "Shield Strike",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Deals [ffc800]263*(0.3*Skill Level*Awakening Coefficient)+100% of P.DEF[-] Physical DMG to enemies within range [64ffff]2 times[-], [fa96fa]knocking them back[-], and reduces their ATK by [ff6464]29%[-] and ATK Spd by [ff6464]15%[-] for [64ffff]6 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/2.png"
+    },
+    "3": {
+      "name": "Guardian Shield",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "For [64ffff]20 sec[-], increases the Absolute P.DEF of the [64ffff]4[-] allies with the lowest P.DEF by [64ff64]133*(0.7+(0.3*Skill Level*Awakening Coefficient))+25% of P.DEF[-] and P.Block Chance by [64ff64]200[-], and reduces P.DMG taken by [64ff64]17%[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/3.png"
+    },
+    "4": {
+      "name": "Vow of Knights",
+      "cost": null,
+      "cooldown": "4",
+      "description": "Using a skill lets the caster block physical damage for [64ffff]5.2[-] seconds regardless of physical block chance. During the effect, blocking an attack can deal physical damage equal to [ffc800]88*(0.7+(0.3*Skill Level*Awakening Coefficient))+55% × ATK[-] to enemies in front once every 4 seconds, reducing their attack by [ff6464]5%[-] for [64ffff]8[-] seconds. The attack reduction stacks up to [64ffff]4[-] times.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Increases DEF Boost by [64ff64]10%[-].",
+      "III": "Increases DEF Boost by [64ff64]15%[-].",
+      "IV": "Increases DEF Boost by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Cooldown is reduced by 2 sec.",
+          "thumbnail": "heroes/Clause/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana cost increases by 2000, but pulls nearby enemies toward the target.",
+          "thumbnail": "heroes/Clause/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "On block, cooldown is reduced by 0.5 sec.",
+          "thumbnail": "heroes/Clause/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "After knockback, stuns the target for 1 sec.",
+          "thumbnail": "heroes/Clause/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Increases P.DEF Boost by 50%.",
+          "thumbnail": "heroes/Clause/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Physical Block Chance additionally increases by 300.",
+          "thumbnail": "heroes/Clause/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "On Block, increases All DEF by 5%. This effect stacks up to 4 times.",
+          "thumbnail": "heroes/Clause/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "The effect's cooldown is reduced to 3 sec.",
+          "thumbnail": "heroes/Clause/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / P.Block +270",
+        "thumbnail": "heroes/Clause/perks/light.png"
+      },
+      "dark": {
+        "effect": "At the start of each battle, increases all allies' Max HP by 11%. This effect stacks up to 5 times and cannot be dispelled.",
+        "thumbnail": "heroes/Clause/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "The Guardian, Exian",
+    "description": "Every 3 Skill uses, increases P.DEF of the 4allies with the lowest P.DEF by {0}% and ATK by {1}% for 15 sec.",
+    "thumbnail": "heroes/Clause/uw.png",
+    "story": "A sword and shield set engraved with various Runes and infused with ancient magic. These legendary items are said to have been created eons ago by an ancient dragon named Exian, using its own scales. As one of the royal treasures of Orvel, the sword is bestowed only to the knight of the most honorable principles. Its wielder shall serve as the defender of the kingdom and its people, and the protector of life.",
+    "value": {
+      "0": {
+        "0": "28",
+        "1": "34",
+        "2": "39",
+        "3": "45",
+        "4": "50",
+        "5": "56"
+      },
+      "1": {
+        "0": "9",
+        "1": "11",
+        "2": "13",
+        "3": "14",
+        "4": "16",
+        "5": "18"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Cape of Justice",
+      "description": "[Cut Ground] reduces Cooldown by {0}% per enemy hit and increases Stun duration by 1 sec.",
+      "thumbnail": "heroes/Clause/ut/1.png",
+      "story": "A ceremonial cape used on special occasions of Orvelia.\nEver since it was bestowed upon Clause on the day he was knighted, it reminds Clause of his early resolutions. Whenever he wants to quit, exhausted from all the battles, Clause would bring it out and contemplate on it. Young Kasel used to watch Clause do this and dream of becoming a knight.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "2": {
+      "name": "Firm Determination",
+      "description": "[Shield Strike] reduces All DEF of hit enemies by {0}% and their All Crit Resistance by 70 for 6 sec.",
+      "thumbnail": "heroes/Clause/ut/2.png",
+      "story": "Old wooden shield of the knight of the Iron Wall. \nIt's a precious shield that Clause used when he first started training. He has since engraved the names of his deceased comrades in order to remember his determination as a guardian knight. \nEach time he pushes away enemies with the shield, the knight's firm determination helps him tap into power beyond his limits.",
+      "value": {
+        "0": {
+          "0": "7.5",
+          "1": "9",
+          "2": "10.5",
+          "3": "12",
+          "4": "13.5",
+          "5": "15"
+        }
+      }
+    },
+    "3": {
+      "name": "Guardian Knight Insignia",
+      "description": "[Guardian Shield] Removes negative effects from self and increases DEF boost by {0}%.",
+      "thumbnail": "heroes/Clause/ut/3.png",
+      "story": "Rune of the Orvel Guardian Knights. A Gold Lion Rune that is given to knights when they first join the Guardian Knights, along with the vow that they will give their lives to protect the kingdom. \nThe rune from the Guardian Knights bolsters a knight's iron will and loyalty, increasing the effectiveness of the Guardian Shield.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Mittens",
+      "description": "[Vow of Knights] Recovers HP equal to {0}% of Max HP and changes the ATK reduction effect to 10%.",
+      "thumbnail": "heroes/Clause/ut/4.png",
+      "story": "A pair of gloves that Clause cherishes the most.\nYoung Kasel and Frey gave him these when Clause was ordained a knight during a particularly cold winter.\nAlthough it wasn't knitted perfectly, each of them knitted each piece with their initials engraved on it.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]5[-] times.",
+    "description": "Summons the soul of The Guardian, Exian for [64ffff]18[-] seconds. All allies gain [64ff64]30%[-] physical defense. During this effect, normal attacks have a 20% chance to inflict [fa96fa]Stun[-] for [64ffff]0.2[-] seconds and reduce all of the target's defenses by [ff6464]3%[-] for [64ffff]5[-] seconds. The defense reduction stacks up to [64ffff]3[-] times.",
+    "cooldown": "22",
+    "uses": "5",
+    "thumbnail": "heroes/Clause/sw.png",
+    "advancement": {
+      "1": "The 4 allies with the lowest physical defense take [64ff64]23%[-] less physical damage.",
+      "2": "Normal attacks now reduce all defenses by [ff6464]5%[-] per stack."
+    },
+    "story": "Exian was always there with Clause. Exian saw how Clause swore to protect the ones precious to him, how he refused to be discouraged even facing loss, and how he cried in despair after losing his family. Exian has always regarded Clause's conviction and courage highly, and whenever Clause cried and directed his fury, Exian did the same. Ultimately, Exian resonated with Clause’s soul and unleashed its full power.\n'-Guardian knight, I shall guard you from now on, so that your conviction will never break!'\nExian’s power, awakened through ancient magic and ironclad will, shall accompany the unbreakable knight in his journey, even if the path is perilous and twisted..."
+  },
+  "splashart": "heroes/Clause/sa.png",
+  "costumes": "heroes/Clause/cos"
+}

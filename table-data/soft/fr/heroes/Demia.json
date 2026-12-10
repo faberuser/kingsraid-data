@@ -1,0 +1,251 @@
+{
+  "id": "Demia",
+  "profile": {
+    "name": "Demia",
+    "title": "Demia, Forteresse d'Acier",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2000",
+    "damage_type": "Physical",
+    "gender": "Femme",
+    "age": "25",
+    "height": "184",
+    "race": "Humain",
+    "constellation": "Mertis la Protectrice",
+    "birth": {
+      "month": 1,
+      "day": 30,
+      "monthName": "Mois de la Protection"
+    },
+    "like": "Un monarque vertueux à servir",
+    "dislike": "Les personnes sans volonté qui trahissent les autres",
+    "story": "Demia Si Ziltrion. Le commandant des Chevaliers Gardiens d'Orvel. C'est un chevalier puissant et digne maniant la lance et un bouclier géant. On dit qu'il est presque impossible de pénétrer son bouclier. En tant que commandant des chevaliers, elle prend soin de ses subordonnées et elle est prête à effectuer n'importe quelle tâche pour son pays. Vu le changement d'atmosphère dans le palais royal, elle espère pouvoir nommer rapidement Clause en tant que commandant afin qu'elle puisse protéger Scarlet de l'agression des nobles.",
+    "thumbnail": "heroes/Demia/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pénétration",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Frappe de sa lance un ennemi éloigné, lui inflige [ffc800]426*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 269% de l’ATQ[-] de dégâts physiques et [fa96fa]l’attire[-] devant le lanceur. Inflige ensuite [ffc800]1338*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 848% de l’ATQ[-] de dégâts physiques aux ennemis devant lui et [fa96fa]étourdit[-] ceux que cette seconde attaque touche pendant [64ffff]2 s[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/1.png"
+    },
+    "2": {
+      "name": "Volonté Gagneuse",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Pour [64ffff]20 sec[-], augmente propres Chance de Blocage total de [64ff64]600[-] et tous les blocs Réduction des DEG de [64ff64]80[-].\n Alors que cet effet est actif, sur Block, contre-attaque les ennemis à portée autour de soi, infligeant [ffc800]20*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+12.5% de l'ATQ[-] DEG P et réduisant leurs ATQ de [ff6464]25%[-].\n\n Si la chance de bloc de chaque attribut dépasse [64ffff]100%[-], chaque [64ffff]2.5%[-] de l'excédent Block Chance est converti en [64ff64]1%[-] Bloc Réduction des DEG de l'attribut correspondant.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/2.png"
+    },
+    "3": {
+      "name": "Forteresse d'Acier",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Pour [64ffff]7 sec[-], permet à tous les alliés de bloquer DEG indépendamment de Block Chance tout en se préparant à sauter.\n En se préparant à sauter, obtient immunité aux contrôles. Quand Demia blocs entrants DEG, augmente l'attaque de saut DEG de [64ff64]8%[-] et inflige [ffc800]47*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+29.4% de l'ATQ[-] DEG P à l'ennemi attaquant. Quand la préparation se termine, saute à l'ennemi le plus proche, infligeant [ffc800]464*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+293% de l'ATQ[-] DEG P et infligeant [fa96fa]Étourdissement[-] pour [64ffff]1 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/3.png"
+    },
+    "4": {
+      "name": "Fer de Lance",
+      "cost": null,
+      "cooldown": null,
+      "description": "Augmente Tous absolus DEF de [64ff64]143*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-], Chance de Blocage total de [64ff64]300[-], et tous les blocs Réduction des DEG de [64ff64]90[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente la durée de l'étourdissement de [64ff64]0.5[-] sec."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente ATQ Réduction de [ff6464]50%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente DEF Boost de [64ff64]10%[-].",
+      "III": "Augmente DEF Boost de [64ff64]15%[-].",
+      "IV": "Augmente DEF Boost de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM coût est augmenté de 1000, mais tire dans les ennemis 2.",
+          "thumbnail": "heroes/Demia/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Réduit tous DEF d'ennemis touchés de 7% pour 14 sec.",
+          "thumbnail": "heroes/Demia/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Demia/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Tous les DEF de tous les alliés sont également augmentés de 6%.",
+          "thumbnail": "heroes/Demia/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Lors de l'attaque de saut, charge vers l'ennemi avec la plus haute attaque.",
+          "thumbnail": "heroes/Demia/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "tous les alliés: statistique de réduction des dégâts +110 (12 s).",
+          "thumbnail": "heroes/Demia/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Augmente le bonus absolu DEF de 50%.",
+          "thumbnail": "heroes/Demia/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Chance de Blocage total de tous les alliés est également augmenté de 50.",
+          "thumbnail": "heroes/Demia/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / TOUS DEF +11%",
+        "thumbnail": "heroes/Demia/perks/light.png"
+      },
+      "dark": {
+        "effect": "Au début de chaque bataille, réduit tous les ennemis ATQ de 11% pour 10 sec. Cet effet ne peut pas être dissipé.",
+        "thumbnail": "heroes/Demia/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Arpheus de la Lumière bleue",
+    "description": "Augmente Tous les DEF de tous les alliés de {0}%.\nUpon Block, a une chance {1}% de récupérer {2} PM et de réduire le Temps de recharge de toutes les compétences de {3} sec.",
+    "thumbnail": "heroes/Demia/uw.png",
+    "story": "Un jour, une veine de mana puissante fut découverte dans le territoire de Ziltrion. En enquêtant là-dessus, Demia découvrit un minerai bleu qu'elle n'avait encore jamais vu. De nombreux mages et alchimistes étudièrent ce minerai étrange présentant des caractéristiques des gemmes et du métal, sans pouvoir l'identifier clairement. Jin le forgeron eut une idée différente : dès qu'il vit le minerai, il proposa joyeusement à Demia de fabriquer de puissants équipements avec. Il forgea une lance et un bouclier, luisant de mana bleu et plus solide que le diamant.",
+    "value": {
+      "0": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      },
+      "1": {
+        "0": "12.5",
+        "1": "15",
+        "2": "17.5",
+        "3": "20",
+        "4": "22.5",
+        "5": "25"
+      },
+      "2": {
+        "0": "150",
+        "1": "180",
+        "2": "210",
+        "3": "240",
+        "4": "270",
+        "5": "300"
+      },
+      "3": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Coffre des Ziltrion",
+      "description": "[Pénétration] Pendant l’utilisation, la précision augmente de 600 et la précision des effets de contrôle de {0}.",
+      "thumbnail": "heroes/Demia/ut/1.png",
+      "story": "Un vieux coffre qui fait partie des biens de famille des Ziltrion.\nIl renferme un album contenant des photos de tous les membres de la famille, de la première génération à nos jours. Grâce à un puissant sortilège, il protège la lignée. La mère de Demia s'inquiète à propos de sa fille, car elle a entrepris de servir de bouclier pour Orvelia. À chaque fois que Demia foule le champ de bataille, sa mère prie devant ce coffre pour que sa fille revienne saine et sauve.",
+      "value": {
+        "0": {
+          "0": "300",
+          "1": "360",
+          "2": "420",
+          "3": "480",
+          "4": "540",
+          "5": "600"
+        }
+      }
+    },
+    "2": {
+      "name": "Bouclier de résolution",
+      "description": "[Volonté Gagneuse] Augmente possède tout DEF de {0}% et réduit Tous DEF d'ennemis frappés par la contre-attaque de 14% pour 10 sec.",
+      "thumbnail": "heroes/Demia/ut/2.png",
+      "story": "Bouclier en bois que Demia utilisait pour s’entraîner pendant son enfance. Il a été ainsi manié des milliers de fois, d’où son usure avancée. \nDemia s’en sert encore aujourd’hui pour retrouver son sang-froid lorsqu’elle pense avoir franchi une limite.\nSa fierté de chevalier d’Orvelia réapparaît lorsqu’elle contemple ce vieux bouclier usé.",
+      "value": {
+        "0": {
+          "0": "12",
+          "1": "14",
+          "2": "17",
+          "3": "19",
+          "4": "22",
+          "5": "24"
+        }
+      }
+    },
+    "3": {
+      "name": "Énergie de protection",
+      "description": "[Forteresse d'Acier] Tout le bloc Réduction des DEG de tous les alliés est augmenté de 27%, et la durée Étourdissement de l'attaque de saut est augmentée de {0} sec.",
+      "thumbnail": "heroes/Demia/ut/3.png",
+      "story": "Une pierre censée protéger l’âme contre son absorption par le mal. Elle ne brille qu’un instant à l’aube, elle est donc dure à trouver. Un jour, quand Demia fut fatiguée par le combat, un camarade lui mit dans les mains. Hélas, elle ne revit jamais ce camarade... Demia emporte toujours la pierre lorsqu’elle part sur un champ de bataille. Elle fait de son mieux pour respecter son vœu et que le sacrifice de son camarade ne soit pas vain.",
+      "value": {
+        "0": {
+          "0": "1.6",
+          "1": "1.9",
+          "2": "2.2",
+          "3": "2.6",
+          "4": "2.9",
+          "5": "3.2"
+        }
+      }
+    },
+    "4": {
+      "name": "Anneau des Ziltrion",
+      "description": "[Fer de Lance] Chaque 1 sec, sur bloc, récupère PV égal à 32% de DEF et augmente le montant d'augmentation absolu DEF de {0}% pour 6 sec. L'effet DEF augmente jusqu'à 5 fois.",
+      "thumbnail": "heroes/Demia/ut/4.png",
+      "story": "Un anneau donné aux chefs de la famille Ziltrion.\nIl est orné d'une imposante gemme bleue offerte aux Ziltrion par la famille royale d'Orvel.\nSymbole de la loyauté indéfectible de la famille, il se transmet à ses chefs, qui sont toujours en première ligne pour combattre les traîtres.",
+      "value": {
+        "0": {
+          "0": "5.6",
+          "1": "6.7",
+          "2": "7.8",
+          "3": "9",
+          "4": "10",
+          "5": "11.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]4[-] fois.",
+    "description": "invocation de l’âme: Arpheus de la Lumière bleue ([64ffff]18[-] s). tous les alliés: chance de blocage +[64ff64]160[-], réduction des dégâts bloqués +[64ff64]80[-]. intervalle [64ffff]1[-] s → ennemis proches: dégâts physiques [ffc800]12.7% × ATQ[-]. à la fin de l’effet → dégâts physiques [ffc800]227% × ATQ[-], [fa96fa]Silence[-] ([64ffff]0.7[-] s).",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Demia/sw.png",
+    "advancement": {
+      "1": "intervalle [64ffff]1[-] s → alliés proches: mana +[64ff64]100[-].",
+      "2": "Lorsque la durée se termine, retire effets négatifs des alliés voisins."
+    },
+    "story": "La pierre brute mystérieuse, qui fut transformée en lance et bouclier de Demia, était autrefois un fragment de la pierre tombale du chevalier Arpheus.\nIl y a longtemps, les ancêtres lointains de la famille Ziltrion découvrirent dans la mine qu'ils exploitaient, les traces d'une cérémonie pour le repos d'un défunt. Trouvant cela extraordinaire, ils déclarèrent le lieu sacré et obstruèrent l'entrée afin que personne ne puisse y pénétrer à tort et à travers.\nAvec le temps, plusieurs séismes et bouleversements plongèrent la pierre tombale au plus profond de la mine. Elle y resta endormie, jusqu'à ce que Demia, la descendante lointaine de la famille Ziltrion, la fasse sortir de son sommeil.\n\nAucun des mages et alchimistes humains ne purent reconnaître les composants de cet étrange fragment de pierre. Seul Jin le forgeron, qui en réalité était un dragon, perçut la vérité.\nUne âme peu ordinaire habitait ce fragment.\n\n- Je vois, cette pierre l'a choisie.\n\nJin, comme s'il savait quoi faire depuis le début, utilisa cette pierre pour forger une lance et un bouclier.\nC'était un équipement destiné uniquement à Demia.\n\nDemia porta cette lance et ce bouclier pour veiller sur Orvelia. Au moment où elle se rua sur les ennemis au péril de sa vie, afin de protéger son pays et la princesse...\nArpheus, le chevalier légendaire, admiratif de sa bravoure, descendit sur terre, devant elle dans une intense lumière bleutée.\n\n- Moi, Arpheus, je lutterai auprès de cet éminent chevalier de la famille Ziltrion."
+  },
+  "splashart": "heroes/Demia/sa.png",
+  "costumes": "heroes/Demia/cos"
+}

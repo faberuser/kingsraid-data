@@ -1,0 +1,235 @@
+{
+  "id": "Miruru",
+  "profile": {
+    "name": "Miruru",
+    "title": "Verfluchte Piratenkaiserin Miruru",
+    "class": "Mechanic",
+    "position": "Middle-400",
+    "attack_range": "1200",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "27 (Geistig: 12)",
+    "height": "130",
+    "race": "Menschen",
+    "constellation": "Graham, der Dieb",
+    "birth": {
+      "month": 5,
+      "day": 31,
+      "monthName": "Monat der Hoffnung"
+    },
+    "like": "Schätze und alles was glitzert",
+    "dislike": "Die Marine",
+    "story": "Einst befuhr sie die See als Piratenkaiserin und versetzte die Herzen der Seefahrer in Angst und Schrecken. Doch ein verfluchter Gegenstand verwandelte sie in ein Kind und alle loyalen Verbündeten und Crewmitglieder verließen sie kurz darauf. Weil sie aber niemand ist, der schnell aufgibt, begann sie von Grund auf neu und träumt nun davon, ihren früheren Ruhm wiederzuerlangen. Unglücklicherweise sorgte der Kindheitsfluch aber auch dafür, dass ihre Denkweise wieder unreif wurde. Trotzdem verfolgt sie ihren Traum. Momentan befehligt sie die zweiten Miruru-Piraten, bestehend aus Goblins und Gnollen.",
+    "thumbnail": "heroes/Miruru/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Baaaam!",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]207*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 131% des ANG[-] Körp. Schaden an alle Gegner und [fa96fa] klopft sie zurück[-]. Diese Fertigkeit wird als Normaler Angriff behandelt.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Miruru/skills/1.png"
+    },
+    "2": {
+      "name": "Roll Roll~",
+      "cost": "2",
+      "cooldown": "14",
+      "description": "Verursacht [ffc800]229*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+144% des ANG[-] als Körp. Schaden [64ffff]3 Zeit[-] Feinde vorn.\n Jeder Treffer [fa96fa]Stößt sie nieder[-] für [64ffff]1 Sek[-] und erhöht erlittener Körp. Schaden um [ff6464]8%[-] für [64ffff]7 Sek[-]Dieser Effekt stapelt sich bis zu [64ffff]3 Mal[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Miruru/skills/2.png"
+    },
+    "3": {
+      "name": "Miruru Piraten!",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Trifft einen zufälligen Gegner und Gegner in seiner Nähe [64ffff]5[-]-mal. Jeder Treffer verursacht [ffc800]355*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+224% × ANG[-] physischen Schaden und senkt die Angriffsgeschwindigkeit der Ziele für [64ffff]8[-] Sekunden um [ff6464]12%[-]. Gegen Gegner, die keine Helden sind, verursacht jeder Treffer insgesamt [ffc800]568*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+358% × ANG[-] physischen Schaden.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Miruru/skills/3.png"
+    },
+    "4": {
+      "name": "Boooooom!",
+      "cost": null,
+      "cooldown": null,
+      "description": "Normale Angriffe und der Einsatz von [Baaaam!] feuern jeweils eine zusätzliche Kugel ab. Sie fügt allen Gegnern [ffc800]184*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+116% × ANG[-] zusätzlichen physischen Schaden zu und erhöht den Angriff des Anwenders für [64ffff]10[-] Sekunden um [64ff64]0.5%[-]. Angriff Bonus: max. [64ffff]100[-] Stapel · nicht entfernbar.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Miruru/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, wird der Schaden um 80% erhöht.",
+          "thumbnail": "heroes/Miruru/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Angriff erhöht um 50% für 4 Sek.",
+          "thumbnail": "heroes/Miruru/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Miruru/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Für jeden gegnerischen Treffer wird Abklingzeit reduziert um 8%.",
+          "thumbnail": "heroes/Miruru/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Der Schaden wird erhöht um 20%, und Skill-Bereich wird erhöht.",
+          "thumbnail": "heroes/Miruru/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Der Schaden wird reduziert um 30%, aber die Anzahl der Treffer wird verdoppelt.",
+          "thumbnail": "heroes/Miruru/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Hat eine 15% Chance auf Betäubung das Ziel für 1 Sek.",
+          "thumbnail": "heroes/Miruru/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Der Schaden wird reduziert um 30%, aber die Anzahl der Treffer wird verdoppelt.",
+          "thumbnail": "heroes/Miruru/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Chance +110",
+        "thumbnail": "heroes/Miruru/perks/light.png"
+      },
+      "dark": {
+        "effect": "Beim Treffer erhält [Dunkelheit] Stapel, die der Anzahl der getroffenen Gegner entsprechen. Wenn [Dunkelheit] 50-Stacks erreicht, werden alle [Dunkelheit] entfernt und Sie geben [Raserei] für 10 Sek, erhöht dabei ANG-GESCHW. um 60% und Attack um 31% ein.",
+        "thumbnail": "heroes/Miruru/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Ultimative Waffe, Leviathan",
+    "description": "Wenn Sie [Boooooom!]-Angriffe verwenden, hat eine 30%-Chance auf verursachen zusätzlichen Körp. Schaden gleich {0}% des ANG und erhöht die Körp. Schaden des Ziels, die um {1}% für 10 Sek genommen hat.",
+    "thumbnail": "heroes/Miruru/uw.png",
+    "story": "Früher, als Miruru noch als Piratenkaiserin herrschte, wurde sie von Seefahrern gefürchtet und stellte eine große Bedrohung für die Seestreitkräfte von Orvelia und dem Kaiserreich dar. Die Kanonen auf ihrem Schiff jagten vor allem der Marine Angst ein. Die mächtigste unter ihnen war Leviathan, die Hauptkanone des Schiffs. Als Miruru verflucht worden war, nahm sie auf der Flucht vor ihrer meuternden Besatzung eine Sache mit: Leviathan, die stärkste Kanone ihres Arsenals, deren Wert als Waffe wesentlich höher ist als jedes Gold oder andere Beute. Nach zahlreichen Modifikationen dient dieser ehemalige Schrecken der Meere ihr nun als mobile Artillerie.",
+    "value": {
+      "0": {
+        "0": "254",
+        "1": "289",
+        "2": "321",
+        "3": "372",
+        "4": "442",
+        "5": "509"
+      },
+      "1": {
+        "0": "16",
+        "1": "19",
+        "2": "22",
+        "3": "26",
+        "4": "29",
+        "5": "32"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Münze der Tiefe",
+      "description": "[Baaaam!] Erhöht während des Wirkens das Angriffstempo um 80% und senkt den Widerstand des Ziels gegen physische kritische Treffer für 10 Sek. um {0}.",
+      "thumbnail": "heroes/Miruru/ut/1.png",
+      "story": "Mirurus Glücksmünze ist ein uralter Schatz aus einem versunkenen Königreich.\nSie ist eine Trophäe ihrer ersten Schatzexpedition, nachdem sie die Gestalt eines Kindes angenommen hatte. Die Münze wurde mithilfe uralter Metallurgie hergestellt. Miruru trägt sie jetzt als Glücksbringer in ihrer Brusttasche. Sie hat ihr bereits mehrfach das Leben gerettet.",
+      "value": {
+        "0": {
+          "0": "75",
+          "1": "90",
+          "2": "105",
+          "3": "120",
+          "4": "135",
+          "5": "150"
+        }
+      }
+    },
+    "2": {
+      "name": "Sextant des Piratenkönigs",
+      "description": "[Roll Roll~] · bei jedem Einsatz: Schaden +{0}%. max. 10 Stapel. bei kritischem Treffer → Mana +120.",
+      "thumbnail": "heroes/Miruru/ut/2.png",
+      "story": "Sextant des Piratenkönigs Olga, der als Erster den neuen Kontinent entdeckte. \nPiratenkönig Olga fuhr jenseits des Orbis-Kontinents, um einen weiteren Kontinent zu entdecken, nachdem er eine Offenbarung von den Göttern erhalten hatte. Der Sextant kann die exaktesten Ort- und Winkelbestimmungen der Welt vornehmen. Miruru benutzt den Sextanten, um den Schaden von Rollbombenangriffen zu verstärken, aber sie weiß nicht mehr, wo sie ihn eigentlich her hat.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "3": {
+      "name": "Miruru-Kanonenkugel",
+      "description": "[Miruru Piraten!] Erhöht Schaden um 50% und verringert Abklingzeit um {0}%.",
+      "thumbnail": "heroes/Miruru/ut/3.png",
+      "story": "Kanonenkugel, in die das Symbol der Miruru-Piraten eingraviert ist. Miruru erinnert sich noch lebhaft an ihre ruhmreiche Vergangenheit. Ihre im Wind flatternde Haiflagge und die Geräusche von Explosionen, die sie befehligte. Angsterfüllte Feinde und deren sinkende Schiffe – das sind Erinnerungen, die sie hütet wie einen Schatz. Miruru benutzt besondere Kanonenkugeln, um Feinde anzugreifen, während sie darauf wartet, dass die ruhmreichen Tage noch einmal zurückkehren mögen.",
+      "value": {
+        "0": {
+          "0": "15",
+          "1": "18",
+          "2": "21",
+          "3": "24",
+          "4": "27",
+          "5": "30"
+        }
+      }
+    },
+    "4": {
+      "name": "Schildkröten-Schießpulverfässchen",
+      "description": "[Boooooom!] Erhöht Schaden von 50% und erhöht ANG-GESCHW. von {0}% für 3 Sek bei Aktivierung.",
+      "thumbnail": "heroes/Miruru/ut/4.png",
+      "story": "Eine Kanonenkugel, die Miruru gemeinsam mit einem befreundeten Sprengstoffexperten gelungen ist.\nAls sich Lakrak und Miruru letzten Sommer kennenlernten, entwickelten sie eine spezielle Kanonenkugel.\nDa das Schießpulver leicht entzündlich ist, hat es Miruru sicher in diesem Schildkrötenfässchen verwahrt, das sie in einem Schatzschiff gefunden hatte.",
+      "value": {
+        "0": {
+          "0": "16",
+          "1": "19",
+          "2": "22",
+          "3": "26",
+          "4": "29",
+          "5": "32"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]25[-] Sek.",
+    "description": "Seelenbeschwörung: Ultimative Waffe, Leviathan. Anwender: Angriff +26% (10 Sek.). Intervall 3 Sek. → alle Gegner: physischer Schaden (146% × Angriff), erlittener physischer Schaden +9% (5 Sek.).",
+    "cooldown": "18",
+    "uses": "8",
+    "thumbnail": "heroes/Miruru/sw.png",
+    "advancement": {
+      "1": "Ändert Körp. Schaden von Feinden in 19%.",
+      "2": "-"
+    },
+    "story": "Leviathan, die Hauptbewaffnung der Königin der Piraten, die einst das Meer beherrschte, ist immer noch bei ihrer Besitzerin. Ihre Besitzerin, die unter einem Fluch steht und geistig jung geworden ist, ist nicht mehr so wie zuvor, aber Leviathan erinnert sich an die Festung von Miruru. So trat er, derjenige der das Comeback nie aufgibt, vor Miruru als mystische Kreatur mit einer reinen Form auf. Das Erscheinen des Ozeandrachen, der alles im Ozean regiert, ist ihr Wunsch, das goldene Zeitalter der Königin der Piraten abzuwarten. Es hielt die Loyalität von Leviathan, der die Hoffnung von Miruru verwirklichen will."
+  },
+  "splashart": "heroes/Miruru/sa.png",
+  "costumes": "heroes/Miruru/cos"
+}

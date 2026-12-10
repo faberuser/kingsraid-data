@@ -1,0 +1,243 @@
+{
+  "id": "Laias",
+  "profile": {
+    "name": "Laias",
+    "title": "Heilige Wasserpriesterin Laias",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "3000",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "???",
+    "height": "175",
+    "race": "Drachen",
+    "constellation": "Notmun, der Stimmer",
+    "birth": {
+      "month": 7,
+      "day": 9,
+      "monthName": "Monat der Harmonie"
+    },
+    "like": "Schwimmen; Haarewaschen",
+    "dislike": "Alles, was die Ordnung der Welt gefährdet",
+    "story": "Diese schöne und sanftmütige Wasserpriesterin ist in Wahrheit ein verwandelter Blaudrache. Vor langer Zeit wurde sie von einigen Wüstenstämmen verehrt. Aus unbekannten Gründen war sie jedoch in einen ewigen Schlaf verfallen. Sie vermag, das Wasser zu befehligen und Land fruchtbar zu machen, und sie nutzte ihre Kräfte stets zum Wohle der Leute. Im Gegenzug errichteten die Menschen ihr zu Ehren unter dem See der Oase den goldenen Schrein des Flusses. Ein Strom böser Energie erweckte sie aus ihrem Schlaf und sie begann erneut, ihre Kräfte einzusetzen, um jenen in ihrer Nähe zu helfen.",
+    "thumbnail": "heroes/Laias/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Heilende Tropfen",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Restaurationen [ffc800]162*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 102% des ANG[-] TP an alle Verbündeten, erhöht Magic Block Chance um [64ff64]200[-] für [64ffff]6Sek[-], und zusätzlich wiederherstellt [ffc800]64*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 40% des ANG[-] TP alle [64ffff]1Sek[-].\n Wenn das Ziel TP ist [64ffff]50%[-] oder niedriger, die Heilung wird erhöht um [64ff64]50%[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/1.png"
+    },
+    "2": {
+      "name": "Schildblase",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Verleiht einen Schild, der absorbiert [ffc800]1918*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 1216% des ANG[-] Schäden für [64ffff]20Sek[-] bis [64ffff]4 Verbündeter[-] mit dem niedrigsten Strom TP Das abgeschirmte Ziel nimmt [64ff64]18%[-] reduzierten Schaden von Nicht-Helden-Feinden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/2.png"
+    },
+    "3": {
+      "name": "Fest des Wassers",
+      "cost": "4",
+      "cooldown": "25",
+      "description": "Verursacht [ffc800] 333*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+211% of ANG [-] Mag. Schaden zu nahe gelegenen Gegnern und, für [64ffff]0.8 Sek [-], verursacht [fa96fa]Knockdown[-].\nDann für [64ffff]30 Sek [-], erhöht Mana Erholung pro Sekunde aller Verbündeten außer sich selbst durch [64ff64]61%[-]. Jeder [64ffff]7 Sek [-]Ein Wirbel bricht bei einem zufälligen Feind aus, verursacht dabei [ffc800] 333*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+211% of ANG [-] Mag. Schaden und für [64ffff]0.8 Sek [-], verursacht dabei [fa96fa]Knockdown[-].\n\n[ffc800] Erweckungskoeffizient ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/3.png"
+    },
+    "4": {
+      "name": "Segen des Wasserdrachen",
+      "cost": null,
+      "cooldown": null,
+      "description": "Alle Verbündeten Mag. VERT erhöht um [64ff64]94*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 10% von Laias’ Mag. VERT[-] und Magie Krit. Widerstand erhöht um [64ff64]100[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Die Heilungsrate ist erhöht um [64ff64]10[-] %.",
+      "III": "Die Heilungsrate ist erhöht um [64ff64]15[-] %.",
+      "IV": "Die Heilungsrate ist erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Shield erhöht um [64ff64]10[-] %.",
+      "III": "Shield erhöht um [64ff64]15[-] %.",
+      "IV": "Die Mana Wiederherstellung des Ziels pro Sekunde erhöht um [64ff64]19%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Defense Boost erhöht um [64ff64]10[-] %.",
+      "III": "Defense Boost erhöht um [64ff64]15[-] %.",
+      "IV": "Defense Boost erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Die Heilungsrate ist erhöht um 50%.",
+          "thumbnail": "heroes/Laias/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Wird ein Verbündeter geheilt, steigt dessen Resistenz gegen magische kritische Treffer für 6 Sekunden um 300.",
+          "thumbnail": "heroes/Laias/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Ändert das Ziel an den Verbündeten mit dem höchsten Schaden.",
+          "thumbnail": "heroes/Laias/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Laias/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Der Schaden-Effekt tritt bei jedem 5.5 Sek auf.",
+          "thumbnail": "heroes/Laias/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Ändert das Ziel des Whirlpools in den Gegner mit dem höchsten ANG.",
+          "thumbnail": "heroes/Laias/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Magic Defense erhöht die Rate erhöht um 40% und Magic Critical Resistance erhöht um 100.",
+          "thumbnail": "heroes/Laias/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Laias’s Statuswiderstand erhöht um 500.",
+          "thumbnail": "heroes/Laias/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Massenkontroll-Widerstand +180",
+        "thumbnail": "heroes/Laias/perks/light.png"
+      },
+      "dark": {
+        "effect": "Wiederherstellt 249 Mana aller Verbündeten jedes 3 Sek.",
+        "thumbnail": "heroes/Laias/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Fließender Kreis, Eltoirre",
+    "description": "Erhöht alle Verbündeten Heilungsrate von {0}% und ihre Mag. VERT von {1}% von Laias’ Mag. VERT. Außerdem heilt jeder 5 Sek den Verbündeten mit dem niedrigsten Strom TP durch {2}% des ANG.",
+    "thumbnail": "heroes/Laias/uw.png",
+    "story": "Ein Ankh in Gestalt eines Phönix. Es symbolisiert den natürlichen Kreislauf des Lebens. In der Urzeit verehrten die Nomaden der Wüste die Blaue Drachin der Oase als ihre Beschützerin. Im Gegenzug segnete sie sie mit Regen und schenkte ihren Feldfrüchten Leben. Um ihre Dankbarkeit zu zeigen, boten die Nomaden allerlei Schätze dar, darunter Lazulia, den Edelstein des Wassers. Obwohl sie eigentlich kein Interesse an materiellem Reichtum hatte, nahm sie ihre Erkenntlichkeit dankend an und verwendete die Schätze dazu, einen Tempel in der Oase zu errichten. Dieses Ankh ist das geheiligte Symbol des Tempels und enthält die mächtige Kraft des Wassers.",
+    "value": {
+      "0": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "1": {
+        "0": "1",
+        "1": "1.2",
+        "2": "1.4",
+        "3": "1.6",
+        "4": "1.8",
+        "5": "2"
+      },
+      "2": {
+        "0": "138",
+        "1": "166",
+        "2": "194",
+        "3": "222",
+        "4": "250",
+        "5": "277"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Wasserdrachenschuppe",
+      "description": "[Heilende Tropfen] Erhöht die Heilung um 40 % und die vom Ziel erhaltene Heilung 6 Sek. lang um {0} %.",
+      "thumbnail": "heroes/Laias/ut/1.png",
+      "story": "Eine Schuppe, mit der Laias ihren Haarschmuck dekoriert. Darin ist ihre Heilkraft gespeichert, sollte ihr jemals die Energie ausgehen. Als sie im Schrein des Flusses von innigen Gebeten des Trovatia-Stammes aufgeweckt wurde, kam sie zu dem Schluss, dass die junge Lilia die Kinder der Wüste nicht beschützen konnte, sollte sie noch einmal in einen tiefen Schlaf wie vor 100 Jahren verfallen. Sie entschloss sich deshalb, ihre Kraft in der Schuppe zu speichern, damit sie sie an Lilia weitergeben kann, sollte etwas passieren.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "2": {
+      "name": "Oasenkristall",
+      "description": "[Schildblase] · Abklingzeit −{0} Sek.. bei Einsatz → Anwender: entfernt Kontrolleffekte.",
+      "thumbnail": "heroes/Laias/ut/2.png",
+      "story": "Wasseressenz, die von den Blauen Drachen beschützt wird. \nDie Essenz einer Oase, die von den Blauen Drachen zu Beginn der Welt in die Wüste gebracht wurde. Es ist die heilige Mission der Wasserpriesterin Laias, diese Essenz zu beschützen und es ist ihre liebste Aufgabe. Der Oasenkristall führt die Wasserpriesterin, die die Schildblase einsetzt, zu der Person, die ihre Hilfe am nötigsten braucht.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    },
+    "3": {
+      "name": "Papyrus des Flusses",
+      "description": "[Fest des Wassers] Ändert die Mana-Wiederherstellung pro Sekunde in 101% und stellt {0} Mana für alle Verbündeten außer sich selbst wieder her.",
+      "thumbnail": "heroes/Laias/ut/3.png",
+      "story": "Ein Ausschnitt aus der uralten Schrift, dem Buch des Chaos, das als verschwunden gilt. Das Buch des Chaos ist eine historische Schrift, die an den Priester des Wassers weitergegeben wurde und Aufzeichnungen über Kultur, Magie und viele andere Themen enthält. Es wurde zusammen mit Laias im goldenen Schrein des Flusses eingeschlossen, aber der größte Teil des Buches verschwand nach und nach, während sie schlief. Der verbleibende Papyrus des Flusses ist ein verstärkender Zauber für das „Fest des Wassers“.",
+      "value": {
+        "0": {
+          "0": "400",
+          "1": "480",
+          "2": "560",
+          "3": "640",
+          "4": "720",
+          "5": "800"
+        }
+      }
+    },
+    "4": {
+      "name": "Träne des Gottdrachen",
+      "description": "[Segen des Wasserdrachen] Erhöht das VERT Boost 50% Wenn eine Fertigkeit verwendet wird, verringert erlittener Mag. Schaden Alle Verbündeten von {0}% für 15 Sek . Die Mag. Schaden Reduktionsstapel bis zu 10 Mal .",
+      "thumbnail": "heroes/Laias/ut/4.png",
+      "story": "Ein bläuliches, durchsichtiges Juwel, das dort gefunden wurde, wo der erste Wasserdrache in die Umarmung des Manas zurückgekehrt ist.\nEs ist auch als die Verletzte Seele des Ersten Wasserdrachen bekannt, da die Leute glauben, dass es das Leid und die Sehnsucht des Drachen nach seinem verstorbenen Ehepartner enthält.\nSo hat es auch seinen Namen bekommen: Träne des Gottdrachens.",
+      "value": {
+        "0": {
+          "0": "0.7",
+          "1": "0.8",
+          "2": "1",
+          "3": "1.1",
+          "4": "1.3",
+          "5": "1.4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Zerstreuung negative Effekte von sich selbst und Verbündeten und ruft die Seele der Fließender Kreis, Eltoirre für [64ffff]12Sek[-]Heilung aller Verbündeten für [ffc800]25.8% des ANG[-] und Rückgewinnung [64ff64]40[-] Mana alle Sek.",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Laias/sw.png",
+    "advancement": {
+      "1": "Erhöht der geheilte Verbündete Mag. VERT um 3% und Mag. Blockchance um 59. Dieser Effekt stapelt sich bis zu 5 Mal.",
+      "2": "Anwender: immun gegen jeglichen Schaden ([64ffff]2[-] Sek.). Intervall 1 Sek. → alle verbleibenden Abklingzeiten −0.4 Sek."
+    },
+    "story": "Nach 100 Jahren Schlaf sah Laias die Menschen unter der Invasion der Dämonen leiden. Es erinnerte ihn an das, was vor dem Schlafengehen passiert ist. Zu der Zeit sollte sie schlafen, obwohl es viele Menschen gab, die gelitten haben. Das musste sie zwar tun, um die Menschen nicht in Gefahr zu bringen, aber Laias gibt sich immer noch die Schuld dafür. Nachdem sie erwachte, machte sie sich auf dem Weg, um der Wüste und den Menschen zu helfen. Aber sie kann nicht jedes Volk vor Dämonen retten. Laias war in Qual und dachte an Eltoirre, das Ankh, das sie in ihren Händen hielt. Die Kraft, die Eltoirre hat, ist die Kraft des Wassers und der Zirkulation. Die Kraft der Heilung. Laias dachte sich, dass je mehr Macht sie von Eltoirre verwenden kann, desto mehr Menschen könnte sie helfen. Daher gebann Laias, die Kraft von Eltoirre zu erforschen. Und als man spürte, dass man den Boden erreicht hat, ist ein wunderschöner Phönix aus Wasser vor Laias aufgetaucht. Die Kraft von Eltoirre ist wirklich freigesetzt worden."
+  },
+  "splashart": "heroes/Laias/sa.png",
+  "costumes": "heroes/Laias/cos"
+}

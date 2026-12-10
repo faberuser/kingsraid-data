@@ -1,0 +1,235 @@
+{
+  "id": "Kasel",
+  "profile": {
+    "name": "Kasel",
+    "title": "Kasel, Héros de l'Épée Sacrée",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "100",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "18",
+    "height": "185",
+    "race": "Humain",
+    "constellation": "Asiphia l'Impératrice",
+    "birth": {
+      "month": 10,
+      "day": 15,
+      "monthName": "Mois de l'Amitié"
+    },
+    "like": "Les nourritures de la nature",
+    "dislike": "Le fatalisme",
+    "story": "Un écuyer du royaume d'Orvelia. Traumatisé par la mort de ses parents des mains des démons ayant envahi son village et par l'assassinat de son maître d'escrime, il ne supporte pas l'idée que ses proches puissent mourir. Son passé l'a poussé à partir à la recherche de son frère de sang, Clause, rencontré durant son enfance à l'orphelinat, disparu alors qu'il était parti en expédition.",
+    "thumbnail": "heroes/Kasel/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Lame de Jugement",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "ennemis devant soi: dégâts physiques [ffc800]267*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+169% × ATQ[-], [fa96fa]Renversement[-] ([64ffff]0.8[-] s). puis → cible ([fa96fa]Renversement[-]): dégâts physiques [ffc800]427*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+270% × ATQ[-], repoussement ([64ffff]0.4[-] s).\n\n[fa96fa][Mandat de Dieu][-] · dégâts de base +[64ff64]69%[-], portée +[64ff64]50%[-], renversement durée +[64ffff]0.2[-] s.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/1.png"
+    },
+    "2": {
+      "name": "Ruée Vaillante",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "ruée · derrière l’ennemi → ennemis dans la zone: coups [64ffff]3[-], dégâts physiques [ffc800]166*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+105% × ATQ[-] par coup. à chaque coup au but → cible: dégâts physiques subis +[ff6464]14%[-] ([64ffff]6[-] s).\n\n[fa96fa][Mandat de Dieu][-] · dégâts de base +[64ff64]219%[-], temps d’incantation −[64ff64]46%[-]. premier coup → cible: [fa96fa]Étourdissement[-] ([64ffff]1.5[-] s).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/2.png"
+    },
+    "3": {
+      "name": "Mandat de Dieu",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "ennemis proches: dégâts physiques [ffc800]197*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+124% × ATQ[-], [fa96fa]Étourdissement[-] ([64ffff]1.2[-] s). lanceur: [fa96fa][Mandat de Dieu][-] ([64ffff]12[-] s).\n\n[fa96fa][Mandat de Dieu][-] · immunité au contrôle, attaque fixe +[64ff64]400*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-], chance d’esquive physique +[64ff64]500[-]. pendant l’effet: [fa96fa][Lame de Jugement][-] et [fa96fa][Ruée Vaillante][-] → renforcement.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/3.png"
+    },
+    "4": {
+      "name": "Frappe de la Déesse",
+      "cost": null,
+      "cooldown": null,
+      "description": "attaque fixe +[64ff64]307*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-], chance d’esquive magique +[64ff64]350[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente ATQ Boost de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Le bonus d’attaque accordé par [Frappe de la Déesse] augmente de [64ff64]10%[-].",
+      "III": "Le bonus d’attaque accordé par [Frappe de la Déesse] augmente de [64ff64]15%[-].",
+      "IV": "Le bonus d’attaque accordé par [Frappe de la Déesse] augmente de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "compétence: dégâts +50%.",
+          "thumbnail": "heroes/Kasel/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "premier coup: renversement durée +1.5 s.",
+          "thumbnail": "heroes/Kasel/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "dégâts +50%.",
+          "thumbnail": "heroes/Kasel/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "cible: défense physique −40% (6 s).",
+          "thumbnail": "heroes/Kasel/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Tout DEG reçus est réduit de 32% pour la durée.",
+          "thumbnail": "heroes/Kasel/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DEG infligés à ennemis non-héros est augmenté de 74% pour la durée.",
+          "thumbnail": "heroes/Kasel/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Le bonus d’attaque accordé par [Frappe de la Déesse] augmente de 50%.",
+          "thumbnail": "heroes/Kasel/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "après une esquive → lanceur: soins (1.6% × PV max.). intervalle minimal entre activations: 2 s.",
+          "thumbnail": "heroes/Kasel/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "attaque +5%, toutes les défenses +5%, PV max. +5%, chance d’esquive magique +135.",
+        "thumbnail": "heroes/Kasel/perks/light.png"
+      },
+      "dark": {
+        "effect": "à chaque coup au but → cible: supplémentaire dégâts physiques (254% × attaque). ennemis hors héros: dégâts (314% × attaque). intervalle minimal entre activations: 0.5 s.",
+        "thumbnail": "heroes/Kasel/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Aea, l'Épée-Sacrée",
+    "description": "à chaque coup au but (chance 35%) → cible: supplémentaire dégâts physiques ({0}% × attaque). intervalle minimal entre activations: 0.5 s.\n\nAugmente de {1}% les dégâts infligés aux ennemis autres que les héros et réduit de {1}% les dégâts qu’ils infligent au lanceur.",
+    "thumbnail": "heroes/Kasel/uw.png",
+    "story": "Une Épée Sacré légendaire donnée au monde par Lua. Cette épée légendaire se matérialisa il y a cent ans, lorsque les démons envahirent le continent via la Porte Dimensionnelle. D'après la légende, le roi héros Kyle l'utilisa pour transpercer le cœur du Seigneur des Ténèbres Angmund et mettre fin à la guerre. Cependant, ils disparurent tous les deux, ne laissant qu'Aea.",
+    "value": {
+      "0": {
+        "0": "280",
+        "1": "336",
+        "2": "392",
+        "3": "448",
+        "4": "504",
+        "5": "560"
+      },
+      "1": {
+        "0": "10",
+        "1": "12",
+        "2": "14",
+        "3": "16",
+        "4": "18",
+        "5": "20"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Couronne de Lumière",
+      "description": "[Lame de jugement] Le temps de recharge est réduit à 9 sec. Chaque utilisation augmente les DEG de {0}%. Cet effet peut se cumuler jusqu’à 10 fois et ne peut pas être dissipé.",
+      "thumbnail": "heroes/Kasel/ut/1.png",
+      "story": "Cette couronne a appartenu à Kyle, roi d'Orvelia et héros de l'Épée sacrée.\nPortée notamment lors de l'expédition au cours de laquelle il tua Angmund, le Seigneur des ténèbres, il y a cent ans, cette couronne d'or renferme le pouvoir de la déesse de la Lumière. Une fois Angmund vaincu, la couronne de Lumière ainsi qu'Aea, l'Épée Sacrée, furent laissées à l'endroit où le roi disparut.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Gantelet d’empereur",
+      "description": "[Ruée Vaillante] DEG P reçus par la cible est en outre augmenté de 13%, et sur Coup critique, Temps de recharge est réduit de {0}%.",
+      "thumbnail": "heroes/Kasel/ut/2.png",
+      "story": "Gantelet imprégné de la bénédiction de Lua, Déesse de la Lumière.\nIl a été transmis par les rois du continent Orbis et renferme les encouragements de la déesse vous permettant d’utiliser Ruée Vaillante vers vos ennemis sans la moindre peur.",
+      "value": {
+        "0": {
+          "0": "3.1",
+          "1": "3.7",
+          "2": "4.3",
+          "3": "5",
+          "4": "5.6",
+          "5": "6.2"
+        }
+      }
+    },
+    "3": {
+      "name": "Rune d'autorité",
+      "description": "[Mandat de Dieu] · état: impossible à dissiper. temps de recharge −{0} s.",
+      "thumbnail": "heroes/Kasel/ut/3.png",
+      "story": "Une rune prouvant qu’on est un préposé de Lua, déesse de la Lumière. La Rune d’autorité est une relique de l’Église de Lua et elle est offerte au chevalier maniant Aea, l’Épée de Lumière. La Rune d’autorité repousse les ennemis grâce au pouvoir de la lumière et augmente l’ATQ et le moral.",
+      "value": {
+        "0": {
+          "0": "2.5",
+          "1": "3",
+          "2": "3.5",
+          "3": "4",
+          "4": "4.5",
+          "5": "5"
+        }
+      }
+    },
+    "4": {
+      "name": "Larme de Lua",
+      "description": "[Frappe de la Déesse] Augmente Chance d'Esquive M de 258 et réduit la cible ATQ de {0}% pour 10 sec.",
+      "thumbnail": "heroes/Kasel/ut/4.png",
+      "story": "Un bijou couleur d'azur ornant Aea l'Épée sacrée.\nIl renferme une quantité impressionnante de détermination, liée par les larmes de Lua, et possède le mystérieux pouvoir de guider le gardien de l'Épée sacrée sur le chemin de la lumière.",
+      "value": {
+        "0": {
+          "0": "6",
+          "1": "7",
+          "2": "8",
+          "3": "10",
+          "4": "11",
+          "5": "12"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]16[-] sec.",
+    "description": "invocation de l’âme: [Aea, l'Épée-Sacrée] (10 s). Kasel: attaque +14%, défense physique +23%.\n\nâme suit Kasel. intervalle 1 s → alliés proches: soins (1.1% × PV max. de la cible), ennemis dans la zone: dégâts physiques (142% × Kasel attaque). ces soins ne peuvent pas être critiques.",
+    "cooldown": "24",
+    "uses": "5",
+    "thumbnail": "heroes/Kasel/sw.png",
+    "advancement": {
+      "1": "âme: durée +5 s.",
+      "2": "âme: dégâts physiques = 200% × attaque."
+    },
+    "story": "Aea, l'Épée-Sacrée, représentait la volonté protectrice de Lua, et le fruit de l'amour que la déesse ressentait pour le monde. Cependant, malgré qu'il soit noyé dans les ténèbres, malgré qu'il ait connu l'atroce vérité, celui qui tenait l'épée atteignit la lumière, et à cet instant, cet amour se matérialisa en un éclat éblouissant qui n'éclairait que lui.\n'-J'ai été créée afin de protéger ce monde. Mais... Ô être noble et droit, Héros au cœur sublime. Je vous présente mes respects. En tant que votre épée, je resterai à vos côtés pour vous aider dans votre mission.'\nElle le bénit avec un sourire rayonnant. Tant que Kasel continuera à vouloir protéger tout le monde, non pas pour obéir à Lua mais de sa propre volonté, elle l'éclairera et l'accompagnera, où qu'il aille."
+  },
+  "splashart": "heroes/Kasel/sa.png",
+  "costumes": "heroes/Kasel/cos"
+}

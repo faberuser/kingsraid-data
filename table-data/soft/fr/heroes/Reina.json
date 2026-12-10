@@ -1,0 +1,235 @@
+{
+  "id": "Reina",
+  "profile": {
+    "name": "Reina",
+    "title": "Reina, l'Éclair",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "1800",
+    "damage_type": "Physical",
+    "gender": "Femme",
+    "age": "17",
+    "height": "160",
+    "race": "Humain",
+    "constellation": "Gisla le Fin Tireur",
+    "birth": {
+      "month": 11,
+      "day": 30,
+      "monthName": "Mois de la Chance"
+    },
+    "like": "Les hommes attirants",
+    "dislike": "Les hommes ennuyeux",
+    "story": "Reina von Stein est la fille d'une noble famille de l'empire. Son esprit libre et sa personnalité enthousiaste donnent le sourire à tous ceux qui l'entourent. Elle préfère être libre en tant que mercenaire, plutôt que d'étouffer dans le carcan aristocratique. Après avoir travaillé comme mercenaire pendant longtemps, elle a oublié toute trace de son éducation noble. Même enfant, elle était douée pour le maniement des épées. Au fil des années, elle développa un talent pour la rapière, utilisant le style le plus adapté à son physique délicat. Récemment, elle a refusé un étrange contrat. Depuis, elle a l'impression que quelqu'un la suit et l'observe.",
+    "thumbnail": "heroes/Reina/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Vol du Papillon",
+      "cost": "1",
+      "cooldown": "3",
+      "description": "coup d’estoc rapide → ennemis: dégâts physiques [ffc800]411*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+260% × ATQ[-]. sur coup critique → [fa96fa][Blessure][-] (cumuls +[64ffff]1[-]), temps de recharge réinitialisation. [fa96fa][Blessure][-] (cumuls × 1) → compétence: dégâts +[64ff64]20%[-] par groupe.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/1.png"
+    },
+    "2": {
+      "name": "Pointe Tranchante",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Supprime les effets nocifs de l'auto et de augmente ATQ de [64ff64]214*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] et Crit de [64ff64]522[-] pour [64ffff]15 sec[-]Z.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/2.png"
+    },
+    "3": {
+      "name": "Étoile Filante",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "cible: coups [64ffff]9[-], dégâts physiques [ffc800]264*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+167% × ATQ[-] par coup. puis → coup puissant: dégâts physiques [ffc800]1583*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+1003% × ATQ[-], [fa96fa]Repoussement[-]. [fa96fa][Blessure][-] (cumuls × 1) → compétence: dégâts +[64ff64]20%[-] par groupe. dernier coup → [fa96fa][Blessure][-]: consomme tous les cumuls.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/3.png"
+    },
+    "4": {
+      "name": "Enfant Chanceux",
+      "cost": null,
+      "cooldown": null,
+      "description": "Sur une Coup critique, augmente Absolu ATQ de [64ff64]103*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] pour [64ffff]10 sec[-]. Cet effet empile jusqu'à [64ffff]8[-] fois.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente Crit Boost de [64ff64]50%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente Pénétration DEF de [64ff64]250[-] pour la durée de la compétence."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Le coût de PM est augmenté de de 1000, mais le nombre maximum de [Charges de Blessure] est augmenté à 10.",
+          "thumbnail": "heroes/Reina/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Immune aux affections d'état pendant l'incantation.",
+          "thumbnail": "heroes/Reina/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Reina/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Le coût PM est augmenté de 1000, mais l'effet d'augmentation Coup critique Chance est remplacé par un effet que augmente Dommages critiques de 65%, et DEG infligés aux patrons est augmenté de 30%.",
+          "thumbnail": "heroes/Reina/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Chaque fois qu'un coup critique se produit, les dommages du dernier coup sont augmentés de 10%.",
+          "thumbnail": "heroes/Reina/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Immune à tous les dommages pendant l'incantation.",
+          "thumbnail": "heroes/Reina/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Les dommages infligés aux ennemis non-héros sont augmentés de 4% par charge.",
+          "thumbnail": "heroes/Reina/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Obtient 45 Dodge physique par charge.",
+          "thumbnail": "heroes/Reina/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Reina/perks/light.png"
+      },
+      "dark": {
+        "effect": "compétence · à l’utilisation → lanceur: dégâts critiques +9% (10 s). max. 10 cumuls.",
+        "thumbnail": "heroes/Reina/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Livatis, la Foudre",
+    "description": "Sur chaque Coup critique, augmente possède Vitesse d'ATQ de {0}% et DEG Crit de {1}% pour 15 sec. Cet effet empile jusqu'à 8 fois.",
+    "thumbnail": "heroes/Reina/uw.png",
+    "story": "La lignée de la famille Stein remonte aux premiers jours de l'empire. Cependant, l'honneur de cette famille repose sur le talent de ses guerriers, pas de la noblesse de sa lignée. Aria Stein fut une maîtresse d'escrime légendaire. Tout le monde s'en souvient comme une des guerrières les plus réputées de l'empire. C'est elle qui fonda l'honneur de la famille Stein. Reina est sa descendante. L'épée d'Aria, Livatas, appartient actuellement à Reina. Aussi légère qu'une plume, mais assez solide pour résister à n'importe quel coup, cette épée aida Reina a gagner son surnom de « l'Éclair ».",
+    "value": {
+      "0": {
+        "0": "1.3",
+        "1": "1.6",
+        "2": "1.8",
+        "3": "2.1",
+        "4": "2.3",
+        "5": "2.6"
+      },
+      "1": {
+        "0": "2.7",
+        "1": "3.2",
+        "2": "3.8",
+        "3": "4.3",
+        "4": "4.9",
+        "5": "5.4"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Aile d'éclair",
+      "description": "[Vol du Papillon] Augmente DEG de {0}% et augmente Pénétration DEF de 800 pendant l'incantation.",
+      "thumbnail": "heroes/Reina/ut/1.png",
+      "story": "Ces boucles d'oreille mystiques décuplent la vitesse de leur porteur.\nNyx les offrit à Reina, qui ne cessait de lui demander d'ouvrir des portails, car elle n'aimait pas voyager. Elle les porte au combat. Lorsqu'elle brandit son épée, elles lui donnent l'air d'un joli papillon butinant à la vitesse de l'éclair.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Anneau de maître",
+      "description": "[Pointe Tranchante] Augmente le ATQ boost par {0}% et augmente Vitesse d'ATQ par 35% pour la durée.",
+      "thumbnail": "heroes/Reina/ut/2.png",
+      "story": "Anneau que Reina a reçu après avoir vaincu son maître. Il est si grand qu’elle le porte à son pouce. \nSon allure simple et inélégante dissimule le fait que l’esprit du combat se cache dans les lettres runiques dont il est orné.\nRien qu’à regarder l’anneau de son maître, Reina se dit qu’elle aura beaucoup de travail aujourd’hui.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Médaille de vitesse",
+      "description": "[Étoile Filante] Augmente DEG de {0}%, et ajoute 1 Blessure par attaque.",
+      "thumbnail": "heroes/Reina/ut/3.png",
+      "story": "Une médaille d’honneur donnée au mercenaire le plus rapide. On dit que c’est un souvenir d’Hersz, le guerrier le plus rapide du monde. Le porteur de cette médaille sent son corps devenir plus léger et capable de prédire les mouvements de l’adversaire.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Broche d'améthyste",
+      "description": "[Enfant Chanceux] Augmente le nombre maximal de piles par 3 et augmente DEG Crit par {0}% par charge.",
+      "thumbnail": "heroes/Reina/ut/4.png",
+      "story": "Une broche appartenant à la mère de Reina, chef réputée des mercenaires de l'empire.\nElle donna cette broche à sa fille lorsqu'elle partit seule pour le royaume d'Orvel, espérant que cela éloignerait le mauvais œil. Elle peut également servir d'arme si la situation l'exige.",
+      "value": {
+        "0": {
+          "0": "4",
+          "1": "4.8",
+          "2": "5.6",
+          "3": "6.4",
+          "4": "7.2",
+          "5": "8"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]10[-] fois.",
+    "description": "invocation de l’âme: Livatis, la Foudre (12 s). lanceur: attaque +85%. [Vol du Papillon]: dégâts +47%. [Étoile Filante]: dégâts +47%.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Reina/sw.png",
+    "advancement": {
+      "1": "Pour la durée de la compétence, augmente possède Pénétration DEF de 733.",
+      "2": "âme: durée +1.8 s. [Vol du Papillon]: dégâts supplémentaires = 66%."
+    },
+    "story": "Reina n'avait jamais apprécié entendre dire que son talent pour la rapière était dû à son arme. Ses compétences étaient le résultat d'efforts fournis durant de longues années et sa dextérité innée. Alors elle s'efforça consciemment de manier sa rapière d'une manière différente de ses ancêtres, et d'inventer des mouvements qui lui étaient propres. Son maître reconnut son obstination, mais la conseilla, s'inquiétant pour elle.\n'-Souviens-toi. Si tu oublies où tu as mis le pied, tu ne peux te poser sur le sol.'\nEt bien plus tard, Reina, qui s'entraînait à la rapière comme d'habitude, comprit soudain. Si elle se contentait de vouloir s'échapper de l'ombre d'Aria, elle ne pourrait jamais progresser dans son art. Sans comprendre les sentiments d'Aria tenant Livatis, ainsi que sa technique, Reina ne pourrait pas développer pleinement sa propre compétence. Dès qu'elle ait saisi cela, sa rapière devint tel un éclair. L'âme de l'expert en rapière contenue dans Livatis venait de renaître à l'intérieur de Reina."
+  },
+  "splashart": "heroes/Reina/sa.png",
+  "costumes": "heroes/Reina/cos"
+}

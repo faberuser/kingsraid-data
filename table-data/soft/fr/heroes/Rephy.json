@@ -1,0 +1,235 @@
+{
+  "id": "Rephy",
+  "profile": {
+    "name": "Rephy",
+    "title": "Rephy, Guide Spirituel",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "1600",
+    "damage_type": "Magical",
+    "gender": "Homme",
+    "age": "14",
+    "height": "110",
+    "race": "Tamia",
+    "constellation": "Asiphia l'Impératrice",
+    "birth": {
+      "month": 10,
+      "day": 16,
+      "monthName": "Mois de l'Amitié"
+    },
+    "like": "Les âmes, les gens gentils",
+    "dislike": "Faire du mal aux autres",
+    "story": "Ce guide des âmes tamien est un homme doux et pur, capable de communiquer avec les morts. Vivant en harmonie avec la nature, les Tamiens possèdent la capacité de lire ses flux et de guider les âmes des morts. Les talents de guide des âmes de Rephy sont exceptionnels, même pour un Tamien. Il les met à profit pour guider les âmes de ceux qui sont morts dans la forêt et les aider à passer dans l'au-delà, ce qui les empêche de devenir maléfiques. Il est le Tamien le plus doué pour ce qui est de déchiffrer les voies des étoiles, pacifier les âmes des morts et les guider sans accroc dans l'au-delà.",
+    "thumbnail": "heroes/Rephy/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Guérison spirituelle",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Restaurer PV des 4 alliés avec les plus bas PV de [ffc800]6.2%[-] des PV max, et restaure en outre [ffc800]57*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 36% ATQ[-] PV chaque [64ffff]1 sec[-] pour [64ffff]10sec[-]. Cet effet ne peut pas être dissipé.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/1.png"
+    },
+    "2": {
+      "name": "Rédemption",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Enlève tout effets négatifs de tous les alliés et augmente leur absolu DEF M de [64ff64]116*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] pour [64ffff]17 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/2.png"
+    },
+    "3": {
+      "name": "Tempête de l'Âme",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Inflige [ffc800]92*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+58% ATQ[-] DEG M aux ennemis à portée [64ffff]10 fois[-], et réduit leur Vitesse d'ATQ de [ff6464]55%[-] pendant [64ffff]10 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/3.png"
+    },
+    "4": {
+      "name": "Réglage Spirituel",
+      "cost": null,
+      "cooldown": "8",
+      "description": "Toutes les [64ffff]8 s[-], rend [64ffff]1500[-] PM et [ffc800]1296*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 821% ATQ[-] PV à [64ffff]1[-] allié ayant le moins de PV et augmente sa DÉF physique absolue de [64ff64]320*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] pendant [64ffff]13 s[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente Taux de récupération de [64ff64]10%[-].",
+      "III": "Augmente Taux de récupération de [64ff64]15%[-].",
+      "IV": "Augmente Récupération PM par seconde de la cible de [64ff64]15%[-]."
+    },
+    "2": {
+      "II": "Augmente DEF M Boost de [64ff64]10%[-].",
+      "III": "Augmente DEF M Boost de [64ff64]15%[-].",
+      "IV": "Augmente Résistance aux contrôles de [64ffff]120[-] pour [64ff64]17[-] sec."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Réduit la cible est PM de [ff6464]200[-]."
+    },
+    "4": {
+      "II": "Augmente Taux de récupération de [64ff64]10%[-].",
+      "III": "Augmente Taux de récupération de [64ff64]15%[-].",
+      "IV": "Augmente de [64ff64]500[-] la quantité de PM récupérée."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Le coût PM est augmenté de 1000, et l'effet s'applique maintenant à tous les alliés.",
+          "thumbnail": "heroes/Rephy/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Chaque fois que vous guérissez, a une chance 20% d'éliminer un effet nocif.",
+          "thumbnail": "heroes/Rephy/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Rephy/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Défense magique en outre augmente de 10%.",
+          "thumbnail": "heroes/Rephy/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Augmente la cible est DEG M reçus de 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Augmente la cible est DEG P reçus de 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Temps de recharge est réduit de 2 sec.",
+          "thumbnail": "heroes/Rephy/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Restaure également 500 PM aux alliés 2 avec la plus haute attaque.",
+          "thumbnail": "heroes/Rephy/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Résistance aux contrôles +180",
+        "thumbnail": "heroes/Rephy/perks/light.png"
+      },
+      "dark": {
+        "effect": "Tous les alliés de PM récupération par seconde augmente de 8%, et votre temps de recharge de toutes les compétences est réduit de 4%.",
+        "thumbnail": "heroes/Rephy/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Kurulati, la Lanterne divine",
+    "description": "Toutes les 20 s: alliés aux PV actuels les plus bas (2) → forme spirituelle ({0} s). forme spirituelle: immunité aux dégâts physiques, récupération de mana par seconde +{1}%.",
+    "thumbnail": "heroes/Rephy/uw.png",
+    "story": "Le devoir du guide des âmes consiste à mener les âmes perdues sur le droit chemin et les aider à passer dans la vie d'après. Cette lampe, alimentée par un orbe mystérieux créé il y a bien longtemps par un dragon d'une terre lointaine, est un trésor des Tamiens. Le cœur de l'orbe permet aux âmes proches de se matérialiser, ce qui permet à son porteur de leur parler. C'est donc l'outil ultime pour un guide des âmes. Les chefs Tamiens utilisèrent cette relique pour mener les devoirs sacrés des guides des âmes pendant des générations. Désormais, face au grand danger menaçant l'existence du monde, la lampe a été confiée à Rephy, le plus puissant guide des âmes existant.",
+    "value": {
+      "0": {
+        "0": "4.5",
+        "1": "5.4",
+        "2": "6.3",
+        "3": "7.2",
+        "4": "8.1",
+        "5": "9"
+      },
+      "1": {
+        "0": "10.5",
+        "1": "12.6",
+        "2": "14.7",
+        "3": "16.8",
+        "4": "18.9",
+        "5": "21"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Mélodie de l'Étoile bleue",
+      "description": "[Guérison spirituelle] · soins +{0}%. cible: précision du contrôle +250 (5 s).",
+      "thumbnail": "heroes/Rephy/ut/1.png",
+      "story": "Cette petite boîte à musique renferme la voix d'Asiphia, la reine de l'Étoile bleue. Rephy s'en sert pour guider les âmes.\nLes âmes en route vers le jardin du repos éternel reçoivent la grâce de l'Étoile bleue en écoutant la mélodie d'Asiphia enregistrée dans la boîte.\nLorsque la douce voix d'Asiphia, lumineuse comme les étoiles, résonne près des âmes, rien de malveillant ou de corrompu ne peut s'en approcher.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Graine de vie",
+      "description": "[Rédemption] Augmente de 50% le bonus de défense magique et réduit le temps de recharge de {0} secondes.",
+      "thumbnail": "heroes/Rephy/ut/2.png",
+      "story": "Concentration d’énergie générée à chaque naissance. Elle est douce et chaude, c’est pour cela que les âmes l’apprécient. Rephy s’en sert pour allumer une lampe et ainsi emprunter la puissance des âmes. Lorsqu’une graine est placée dans une lampe, elle émet une vive lumière comparable à celle du soleil au moment de sa naissance.",
+      "value": {
+        "0": {
+          "0": "1.8",
+          "1": "2.16",
+          "2": "2.52",
+          "3": "2.88",
+          "4": "3.24",
+          "5": "3.6"
+        }
+      }
+    },
+    "3": {
+      "name": "Havre des âmes",
+      "description": "[Tempête de l'Âme] Réduit PM Coût de 1000 et guérit tous les alliés PV de {0}% de DEG.",
+      "thumbnail": "heroes/Rephy/ut/3.png",
+      "story": "Un ornement utilisé pour les cérémonies mémorielles des rois défunts des anciens temps. Au sein du joyau vert se trouve une larme cristallisée d’une créature mythique menant les gens à leur mort. On l’utiliser pour apaiser le vide régnant dans certaines âmes.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Bonbon de l'Étoile bleue",
+      "description": "[Réglage Spirituel] Augmente la quantité de guérison par 50% et augmente la cible ATQ par {0}% pour 4 sec.",
+      "thumbnail": "heroes/Rephy/ut/4.png",
+      "story": "Une spécialité de Lanterneville.\nCe bonbon en forme d'étoile est la friandise préférée de Rephy.\nIl est fait à partir de « tressauteuse », une herbe bleue qui ne pousse qu'à Lanterneville. Chaque fois que Rephy quitte la ville pour ses pérégrinations, le chef du village glisse l'un de ces bonbons dans sa poche.",
+      "value": {
+        "0": {
+          "0": "32",
+          "1": "38",
+          "2": "45",
+          "3": "51",
+          "4": "58",
+          "5": "64"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Kurulati, la Lanterne divine ([64ffff]10[-] s). tous les alliés: vitesse d’attaque +[64ff64]16%[-], récupération de mana par seconde +[64ff64]27%[-]. intervalle [64ffff]3[-] s → ennemi aléatoire × 1: hallucination, précision −[ff6464]363[-] ([64ffff]3[-] s).",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Rephy/sw.png",
+    "advancement": {
+      "1": "hallucination → ennemis × 2: mana −235.",
+      "2": "à l’utilisation → alliés × 2: forme spirituelle."
+    },
+    "story": "La tribu Tamian avait vu naître d'innombrables guides spirituels. Et ces guides avaient utilisé Kurulati, la lanterne transmise de génération en génération dans la tribu, afin de guider les âmes. C'est ce que le chef de tribu avait toujours raconté à Rephy.\nMais que ce soit les anciens chefs de tribu ou les guides, personne n'était au courant que les mémoires des précédents guides étaient en train de s'accumuler peu à peu à l'intérieur de Kurulati.\nAu début, cela était de même pour Rephy, mais un jour, il comprit qu'il y avait une autre voix mêlée à celles des âmes.\nC'était une voix familière, bien qu'inconnue.\nEn écoutant calmement la voix, Rephy comprit, au bout de plusieurs discussions, qu'un être formé des souvenirs de ses prédécesseurs habitait dans la lanterne. L'être lui raconta tout ce qu'il avait vécu jusqu'à présent.\nGrâce à lui, Rephy put mieux connaître la puissance de Kurulati.\nLa lanterne brilla de plus belle, et devint capable de percevoir même les lueurs des âmes perdues au loin."
+  },
+  "splashart": "heroes/Rephy/sa.png",
+  "costumes": "heroes/Rephy/cos"
+}

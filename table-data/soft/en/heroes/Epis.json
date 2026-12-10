@@ -1,0 +1,251 @@
+{
+  "id": "Epis",
+  "profile": {
+    "name": "Epis",
+    "title": "Captivating Demon Epis",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "900",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "???",
+    "height": "164",
+    "race": "Demon",
+    "constellation": "Kandala the Conqueror",
+    "birth": {
+      "month": 8,
+      "day": 13,
+      "monthName": "Month of Vitality"
+    },
+    "like": "Anything that strikes interest or curiosity",
+    "dislike": "Boring atmosphere",
+    "story": "This playful and bewitching succubus acts on her own whims. As expected of her Demon lineage, she is a hedonist driven by what she finds fun and enjoyable. Even during the Demon War, she chose traveling around on her own over joining the invasion. In her eyes, fighting alongside Kyle was interesting enough for her to even betray her own kind. When she later met Kasel, she gladly joined his party, knowing that she found another fun adventure for herself. When she finds attractive men, she sometimes visits them in their dreams.",
+    "thumbnail": "heroes/Epis/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Absorbing Blow",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Deals [ffc800]861*(0.7+(0.3*Skill Level*Awakening Coefficient))+545% of ATK[-] Magic DMG to an enemy and recovers HP equal to [64ff64]25%[-] of the DMG dealt. Increases own ATK by [64ff64]6%[-] for [64ffff]12 sec[-]. This ATK increase effect stacks up to [64ffff]6 times[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/1.png"
+    },
+    "2": {
+      "name": "Nightmare",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Moves to the rearmost enemy and deals [ffc800]350*(0.7+(0.3*Skill Level*Awakening Coefficient))+221% of ATK[-] Magic DMG to the target and nearby enemies. Increases Magic DMG taken by [ff6464]18%[-] and reduces Status Resistance by [ff6464]150[-] for [64ffff]7 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/2.png"
+    },
+    "3": {
+      "name": "Devil's Prom",
+      "cost": "4",
+      "cooldown": "13",
+      "description": "Deals [ffc800]398*(0.7+(0.3*Skill Level*Awakening Coefficient))+252% of ATK[-] Magic DMG to enemies within range [64ffff]3 times[-], then performs a finishing attack that deals [ffc800]527*(0.7+(0.3*Skill Level*Awakening Coefficient))+333% of ATK[-] Magic DMG. While casting, becomes immune to CC and increases All DMG Reduction by [64ff64]600[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/3.png"
+    },
+    "4": {
+      "name": "Harvest",
+      "cost": null,
+      "cooldown": null,
+      "description": "Defeating an enemy reduces all remaining cooldowns by [64ff64]30%[-] and grants the caster [64ffff]1[-] stacks of [fa96fa][Harvest][-].\n\n[fa96fa][Harvest]:[-] Increases flat attack by [64ff64]130*(0.7+(0.3*Skill Level*Awakening Coefficient))[-]. Stacks up to [64ffff]10[-] times.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Upon a Crit Hit, heals [64ff64]25[-] % of DMG as HP."
+    },
+    "4": {
+      "II": "Increases ATK Boost by [64ff64]10%[-].",
+      "III": "Increases ATK Boost by [64ff64]15%[-].",
+      "IV": "When [fa96fa][Harvest][-] is triggered, restores 1000 of your Mana."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "If there is only 1 enemy, damage dealt is increased by 80%.",
+          "thumbnail": "heroes/Epis/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Cooldown is reduced by 2 sec.",
+          "thumbnail": "heroes/Epis/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Magic DMG taken is additionally increased by 11%.",
+          "thumbnail": "heroes/Epis/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Cost increases by 2000, but after using a Skill, if there are nearby enemies, uses [Absorbing Blow]. This effect is not affected by [Absorbing Blow]'s Cooldown.",
+          "thumbnail": "heroes/Epis/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Damage is reduced by 30%, but the number of hits is doubled.",
+          "thumbnail": "heroes/Epis/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Mana cost increases by 1000, but triggers [Harvest] once.",
+          "thumbnail": "heroes/Epis/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Increases Mana recovery per second by 7% per stack.",
+          "thumbnail": "heroes/Epis/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "If there are 6 or more stacks, Cooldown is additionally reduced by 1 sec every second.",
+          "thumbnail": "heroes/Epis/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit DMG +22%",
+        "thumbnail": "heroes/Epis/perks/light.png"
+      },
+      "dark": {
+        "effect": "Attacking with an active skill increases attack by 5% and defense penetration by 43. This effect stacks up to 5 times.",
+        "thumbnail": "heroes/Epis/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "The Seductress, Guillotine",
+    "description": "On hit, has a 25% chance to deal additional Magic DMG equal to {0}% of ATK and reduce the target's Mana by {2}. Then increases Epis's ATK by {1}% and restores {3} Mana. The ATK increase effect stacks up to 5 times.",
+    "thumbnail": "heroes/Epis/uw.png",
+    "story": "A deadly scythe that matches the characters of its wielder, Epis. It reaps the souls of those who approach it to admire its beauty. Created from within Epis's own body, the weapon is much like a succubus itself. It delivers extreme pleasure to its victims before absorbing their life energy. It seems that, in a way, Epis tried to show some sort of kindness with this weapon.",
+    "value": {
+      "0": {
+        "0": "56",
+        "1": "67",
+        "2": "78",
+        "3": "89",
+        "4": "100",
+        "5": "112"
+      },
+      "1": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "2": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      },
+      "3": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Green Fairy",
+      "description": "[Absorbing Blow] Increases DMG by {0}% and resets Cooldown upon killing an enemy.",
+      "thumbnail": "heroes/Epis/ut/1.png",
+      "story": "Epis's favorite liquor.\nThe most notorious liquor in Orvel, it is made from the strongest wormwood and can cause people to hallucinate. It is secretly used by artists to stoke their inspiration or as a cure for bad cases of insomnia. For Epis, however, it's a light, easy drink.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Succubus's Box",
+      "description": "[Nightmare] Increases the effect that raises the target’s M.DMG taken by {0}% and stuns targets hit for 1 sec.",
+      "thumbnail": "heroes/Epis/ut/2.png",
+      "story": "Box containing the Nightmare Queen's sand of sleep. \nA box from the Demon World that contains magic sand that causes one to fall asleep. \nWhen the enemy falls asleep, attacks the enemy and deals M. DMG through a nightmare that cannot be dispelled.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "3": {
+      "name": "Seductress Shoes",
+      "description": "[Devil's Prom] Pulls enemies in and increases DMG by {0}%.",
+      "thumbnail": "heroes/Epis/ut/3.png",
+      "story": "Epis's treasured item. When Epis first arrived in the human world, she really got into human culture and attended a masquerade. The dancing of a girl wearing red heels caught her eyes, and she made a deal with her in exchange for the those shoes. Epis wears her seductive heels and get carried away when inflicting pain on her enemies with her dance.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Memory of Dream",
+      "description": "[Harvest] Increases the ATK boost by {0}% and increases the maximum number of Harvest stacks by 5.",
+      "thumbnail": "heroes/Epis/ut/4.png",
+      "story": "A magical mirror that reflects the dreams Epis has absorbed.\nSince Epis has been using the mirror to store interesting dreams, it is now filled with countless traces of the deepest of secrets.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up over [64ff64]18[-] sec.",
+    "description": "Summons the soul of The Seductress, Guillotine for 8 seconds and increases the caster's attack by 59%. During the effect, normal attacks and skill attacks have a 20% chance to deal magic damage equal to 162% of attack to the target. This effect gains 1482 extra magic defense penetration and has a 100% chance to trigger when [Absorbing Blow] hits.",
+    "cooldown": "18",
+    "uses": "6",
+    "thumbnail": "heroes/Epis/sw.png",
+    "advancement": {
+      "1": "Increases DMG by 103%.",
+      "2": "Changes activation chance to 40%."
+    },
+    "story": "Guillotine was born from Epis, and it grew as her strength and will grew stronger.\nThrough the Trial of Souls, Guillotine broke its limit as a tool with a fixed shape, and took a form of two scythes in order to harvest more souls and pleasure.\nPainless death and eternal pleasure await those enchanted by Guillotine’s seductive appearance."
+  },
+  "splashart": "heroes/Epis/sa.png",
+  "costumes": "heroes/Epis/cos"
+}

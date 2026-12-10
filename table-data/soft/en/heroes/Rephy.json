@@ -1,0 +1,235 @@
+{
+  "id": "Rephy",
+  "profile": {
+    "name": "Rephy",
+    "title": "Spiritual Guide Rephy",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "1600",
+    "damage_type": "Magical",
+    "gender": "Male",
+    "age": "14",
+    "height": "110",
+    "race": "Tamia",
+    "constellation": "Asiphia the Empress",
+    "birth": {
+      "month": 10,
+      "day": 16,
+      "monthName": "Month of Friendship"
+    },
+    "like": "Souls, kind people",
+    "dislike": "Causing harm to others",
+    "story": "This pure and kindhearted Tamian soul guide can communicate with the dead. The Tamian race lives in harmony with nature, and they have the ability to read its flow and guide the souls of the dead. Rephy's ability as a soul guide is exceptional, even for a Tamian. He uses it to guide the souls of those who died in the forest and help them pass on, preventing them from turning evil. He is the most capable among the Tamians in discerning the paths of the stars, pacifying the souls of the dead, and properly guiding them to the afterlife.",
+    "thumbnail": "heroes/Rephy/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Healing Soul",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Restores HP of the 4 allies with the lowest HP by [ffc800]6.2%[-] of Max HP, and additionally restores [ffc800]57*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 36% ATK[-] HP every [64ffff]1sec[-] for [64ffff]10sec[-]. This effect cannot be dispelled.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/1.png"
+    },
+    "2": {
+      "name": "Salvation",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Removes all negative effects from all allies and increases their Absolute M.DEF by [64ff64]116*(0.7+(0.3*Skill Level*Awakening Coefficient))[-] for [64ffff]17 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/2.png"
+    },
+    "3": {
+      "name": "Soulrush",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Deals [ffc800]92*(0.7+(0.3*Skill Level*Awakening Coefficient))+58% ATK[-] Magic DMG to enemies within range [64ffff]10 time[-], and reduces their ATK Spd by [ff6464]55%[-] for [64ffff]10sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/3.png"
+    },
+    "4": {
+      "name": "Spiritual Tuning",
+      "cost": null,
+      "cooldown": "8",
+      "description": "Every [64ffff]8 sec[-], restores [64ffff]1500[-] Mana and [ffc800]1296*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 821% ATK[-] HP to the [64ffff]1[-] ally with the lowest HP and increases that ally’s Absolute P.DEF by [64ff64]320*(0.7+(0.3*Skill Level*Awakening Coefficient))[-] for [64ffff]13 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases Heal Rate by [64ff64]10%[-].",
+      "III": "Increases Heal Rate by [64ff64]15%[-].",
+      "IV": "Increases Mana Recovery per sec of the target by [64ff64]15%[-]."
+    },
+    "2": {
+      "II": "Increases M.DEF Boost by [64ff64]10%[-].",
+      "III": "Increases M.DEF Boost by [64ff64]15%[-].",
+      "IV": "Increases CC Resist by [64ffff]120[-] for [64ff64]17[-] sec."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Reduces the target's Mana by [ff6464]200[-]."
+    },
+    "4": {
+      "II": "Increases Heal Rate by [64ff64]10%[-].",
+      "III": "Increases Heal Rate by [64ff64]15%[-].",
+      "IV": "Increases Mana recovered by [64ff64]500[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana cost is increased by 1000, and the effect now applies to all allies.",
+          "thumbnail": "heroes/Rephy/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Each time you heal, has a 20% chance to remove a harmful effect.",
+          "thumbnail": "heroes/Rephy/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost is reduced by 1000.",
+          "thumbnail": "heroes/Rephy/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Magic Defense additionally increases by 10%.",
+          "thumbnail": "heroes/Rephy/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Increases the target's Magic DMG taken by 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Increases the target's Physical DMG taken by 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Cooldown is reduced by 2 sec.",
+          "thumbnail": "heroes/Rephy/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Additionally restores 500 Mana to the 2 allies with the highest Attack.",
+          "thumbnail": "heroes/Rephy/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / CC Resist +180",
+        "thumbnail": "heroes/Rephy/perks/light.png"
+      },
+      "dark": {
+        "effect": "All allies’ Mana recovery per second increases by 8%, and your cooldown of all skills is reduced by 4%.",
+        "thumbnail": "heroes/Rephy/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "God's Lamp, Kurulati",
+    "description": "Every 20 seconds, the 2 allies with the lowest current HP enter Spirit Form for {0} seconds. In this form they are immune to physical damage and their Mana recovery per second increases by {1}%.",
+    "thumbnail": "heroes/Rephy/uw.png",
+    "story": "It is the duty of a soul guide to lead the lost souls onto the right path, to help them move on to the next life. This lamp, powered by a mysterious orb created long ago by a dragon from a distant land, is a treasure of the Tamians. The orb at its core allows nearby souls to materialize, making it possible for its wielder to talk to them directly. As such, it is the ultimate medium for a soul guide. Tamian chieftains have used this relic to carry out the sacred duties of a soul guide for generations. Now, in the face a great danger that threatens the world, the lamp has been passed on to Rephy, the most powerful soul guide in existence.",
+    "value": {
+      "0": {
+        "0": "4.5",
+        "1": "5.4",
+        "2": "6.3",
+        "3": "7.2",
+        "4": "8.1",
+        "5": "9"
+      },
+      "1": {
+        "0": "10.5",
+        "1": "12.6",
+        "2": "14.7",
+        "3": "16.8",
+        "4": "18.9",
+        "5": "21"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Melody of Blue Star",
+      "description": "[Healing Soul] Increases healing by {0}% and grants the target 250 crowd control accuracy for 5 seconds.",
+      "thumbnail": "heroes/Rephy/ut/1.png",
+      "story": "A small music box containing the voice of Asiphia, Queen of Blue star. Rephy opens it when guiding souls.\nThe souls heading to the Garden of Rest receive the grace of the Blue Star by listening to the song of Asiphia recorded in the box.\nWhen Asiphia's voice flows, twinkling like starlight, nothing dark or corrupt can come near those souls.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Seed of Birth",
+      "description": "[Salvation] Increases the magic defense bonus by 50% and reduces cooldown by {0} seconds.",
+      "thumbnail": "heroes/Rephy/ut/2.png",
+      "story": "A collection of the energy that is created when a life is born. It's very warm and gentle, so souls like it. Rephy uses it to start a fire in a lamp to borrow the power of the souls. When a seed is put in a lamp, it shines brightly, like when the sun was first born.",
+      "value": {
+        "0": {
+          "0": "1.8",
+          "1": "2.16",
+          "2": "2.52",
+          "3": "2.88",
+          "4": "3.24",
+          "5": "3.6"
+        }
+      }
+    },
+    "3": {
+      "name": "Haven of Souls",
+      "description": "[Soulrush] Reduces Mana Cost by 1000 and heals all allies' HP by {0}% of DMG.",
+      "thumbnail": "heroes/Rephy/ut/3.png",
+      "story": "An ornament that was used for the memorial ceremonies of deceased royalty in ancient times. Inside the green jewel, there's a crystallized tear of the mythical creature that leads people to death. It's used as a resting places to comfort the emptiness within souls.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Blue Star Candy",
+      "description": "[Spiritual Tuning] Increases the healing amount by 50% and increases the target's ATK by {0}% for 4 sec.",
+      "thumbnail": "heroes/Rephy/ut/4.png",
+      "story": "A specialty of Lamp-keeper Town.\nThis candy that looks like a blue star is Rephy's favorite snack.\nIt is made from 'Jolt out of Sleep,' a blue herb that only grows in Lamp-keeper Town. Every time Rephy leaves town for journey, the village head always puts this candy in his pocket.",
+      "value": {
+        "0": {
+          "0": "32",
+          "1": "38",
+          "2": "45",
+          "3": "51",
+          "4": "58",
+          "5": "64"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]5[-] times.",
+    "description": "Summons the soul of God's Lamp, Kurulati, for [64ffff]10[-] seconds. All allies gain [64ff64]16%[-] attack speed and [64ff64]27%[-] Mana recovery per second. Every [64ffff]3[-] seconds, the soul causes 1 random enemies to hallucinate, reducing their accuracy by [ff6464]363[-] for [64ffff]3[-] seconds.",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Rephy/sw.png",
+    "advancement": {
+      "1": "Hallucination now affects 2 enemies and reduces the targets' Mana by 235.",
+      "2": "On activation, grants Spirit Form to 2 allies."
+    },
+    "story": "Tamian Tribe had trained many Spiritual Guides. Kurulati was the lamp the guides used to guide the spirits. These are the extent of what Rephy knows after a conversation with the chief.\nHowever, what guides and even chiefs did not know, was that memories of guides have been piling up inside Kurulati.\nThat applied to Rephy as well, but one day, Rephy realized that there was other voice among the voices of spirits.\nThe voices were unfamiliar, yet strangely familiar at the same time.\nAfter listening to the lamp carefully, and talking to the voice, Rephy found out that the voice came from the entity which is the cumulative of memories of all previous guides.\nThe entity told Rephy of what all the guides had experienced, and upon hearing them, Rephy gained deeper understanding of the power of Kurulati which even he did not know.\nThe lamp shined brighter, and lost spirits could find their way to the lamp more easily through that warm light."
+  },
+  "splashart": "heroes/Rephy/sa.png",
+  "costumes": "heroes/Rephy/cos"
+}

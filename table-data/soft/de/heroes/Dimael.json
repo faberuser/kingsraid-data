@@ -1,0 +1,235 @@
+{
+  "id": "Dimael",
+  "profile": {
+    "name": "Dimael",
+    "title": "Schattenjäger Dimael",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "1700",
+    "damage_type": "Magical",
+    "gender": "Männlich",
+    "age": "163 (Menschliche Jahre: 16)",
+    "height": "189",
+    "race": "Dunkelelfen",
+    "constellation": "Mira, die Bardin",
+    "birth": {
+      "month": 6,
+      "day": 13,
+      "monthName": "Monat der Liebe"
+    },
+    "like": "Seine Schwester",
+    "dislike": "Seine Verwandten, die seine Schwester sterben ließen",
+    "story": "Dieser einsame Dunkelelf schwor, für den Tod seiner Schwester Rache an seinem eigenen Volk zu nehmen. Nachdem er seinen Einsatz in der Aegina-Wüste knapp überlebt hatte, erwartete ihn zuhause nur die schreckliche Kunde, dass seine Schwester von den Elfen geopfert worden war. Als er ihren Namen in die Dunkelheit geschrien hatte, begann er, dem Wahnsinn zu erliegen. Schließlich schwor er einen Eid des Hasses und der Rache gegen sein eigenes Volk, die Mörder seiner Schwester.",
+    "thumbnail": "heroes/Dimael/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Dunkles Toben",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "Gegner × 1: Treffer [64ffff]4[-], magischer Schaden [ffc800]465*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+294% × ANG[-] pro Treffer. anschließend → starker Pfeil: magischer Schaden [ffc800]798*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+505% × ANG[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/1.png"
+    },
+    "2": {
+      "name": "Schwarze Fessel",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Ziel: magischer Schaden [ffc800]2183*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+1383% × ANG[-], [fa96fa]Festhalten[-] ([64ffff]3.5[-] Sek.). weitere nahe Gegner: magischer Schaden [ffc800]1819*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+1153% × ANG[-], [fa96fa]Festhalten[-] (gleiche Dauer).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/2.png"
+    },
+    "3": {
+      "name": "Schattenwelle",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "zielen · Gegner × 1 → Gegner auf einer geraden Linie: magischer Schaden [ffc800]2226*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+1411% × ANG[-], [fa96fa]Blindheit[-] ([64ffff]3.5[-] Sek.).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/3.png"
+    },
+    "4": {
+      "name": "Schwarzes Mal",
+      "cost": null,
+      "cooldown": null,
+      "description": "bei Treffer → Ziel: zusätzlich magischer Schaden [ffc800]73*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+46% × ANG[-]. magische Verteidigungsdurchdringung +[64ff64]1000[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Ziel nimmt [64ff64]30[-] % erhöht Mag. Schaden."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, wird der Schaden um 80% erhöht.",
+          "thumbnail": "heroes/Dimael/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Bei Treffer hat eine 25% Chance, das Ziel für 3 Sek zu blenden.",
+          "thumbnail": "heroes/Dimael/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Dimael/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Pulls betroffenen Ziele zusammen.",
+          "thumbnail": "heroes/Dimael/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000 und verursachter Schaden erhöht um 100%.",
+          "thumbnail": "heroes/Dimael/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Entfernt vorteilhafte Effekte von Feinden in Reichweite.",
+          "thumbnail": "heroes/Dimael/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Schaden erhöht um 50%.",
+          "thumbnail": "heroes/Dimael/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Auf Normaler Angriff hat eine 10% Chance, die [Dunkles Toben] Fertigkeit zu verwenden.",
+          "thumbnail": "heroes/Dimael/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG-GESCHW. +9%",
+        "thumbnail": "heroes/Dimael/perks/light.png"
+      },
+      "dark": {
+        "effect": "Auf Normaler Angriff, verursacht zusätzlichen Mag. Schaden gleich 52.8% des ANG und stellt 66 Mana wieder her. Es besteht eine 10%-Chance, dass sowohl die Schadens- als auch die Mana-Wiederherstellungseffekte verdoppelt werden.",
+        "thumbnail": "heroes/Dimael/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Tränen des Mondes, Nerius",
+    "description": "Beim Treffer hat eine {0}% Chance auf verursachen Mag. Schaden gleich {1}% des ANG und reduziert die Abklingzeit aller Fähigkeiten um 10%.",
+    "thumbnail": "heroes/Dimael/uw.png",
+    "story": "Ein Schatz der Dunkelelfen, der mithilfe eines mächtigen Mondlichtsteins aus Arrovina und einem Zweig des Mondbaums der höchsten Qualität erschaffen wurde. Nerius ist das perfekte Mittel für Mondlichtmagie und eine der mächtigsten magischen Waffen der Dunkelelfen. Doch es heißt, dass das wunderschöne silberne Licht des Mondes leicht von der Dunkelheit befleckt werden kann. Eine außergewöhnliche Liebe, verwandelt in tiefe Dunkelheit, und jener Dunkelelf, der nach Rache trachtet, bannte diese Dunkelheit in diese Waffe.",
+    "value": {
+      "0": {
+        "0": "12.5",
+        "1": "14.2",
+        "2": "15.8",
+        "3": "18.3",
+        "4": "20.8",
+        "5": "25"
+      },
+      "1": {
+        "0": "503",
+        "1": "572",
+        "2": "636",
+        "3": "737",
+        "4": "874",
+        "5": "1007"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Schwur des Schwarzen Mondes",
+      "description": "[Dunkles Toben] Zerstreut alle negative Effekte von sich selbst und verringert Abklingzeit um {0} Sek.",
+      "thumbnail": "heroes/Dimael/ut/1.png",
+      "story": "Einer der Dolche, die Dimael und seine Kameraden in Aegina bei sich trugen.\nAls der Schwarze Mond in der Wüste aufging, überreichte er ihnen diese Dolche und sie alle schworen, sich ihrem Schicksal zu stellen.\nSie unterstützen sich gegenseitig und versorgten ihre Wunden, während sie gegen die Kreaturen kämpften, die aus dem Riss strömten.\nAllerdings war er der Einzige, der lebendig aus Aegina zurückkehrte.",
+      "value": {
+        "0": {
+          "0": "1.25",
+          "1": "1.42",
+          "2": "1.58",
+          "3": "1.83",
+          "4": "2.17",
+          "5": "2.5"
+        }
+      }
+    },
+    "2": {
+      "name": "Unzerstörbarer Armreif",
+      "description": "[Schwarze Fessel] Erhöht Schaden durch 50% und erhöht erlittener Mag. Schaden durch das Ziel durch {0}% für 6 Sek .",
+      "thumbnail": "heroes/Dimael/ut/2.png",
+      "story": "Eine Halskette, die Epigael vor langer Zeit erhielt. Sie besitzt einen eingefassten Schatten-Morion, ein für die Dunkelelfen kostbares Juwel. \nEs heißt, dass diejenigen, die den Schatten-Morion losschneiden, durch einen Seelenfaden verbunden werden, der dazu führt, dass sie sich im nächsten Leben wiedertreffen.",
+      "value": {
+        "0": {
+          "0": "13",
+          "1": "15",
+          "2": "16",
+          "3": "19",
+          "4": "23",
+          "5": "26"
+        }
+      }
+    },
+    "3": {
+      "name": "Schattenauge",
+      "description": "[Schattenwelle] Erhöht Schaden von 50% und erhöht die Dauer von Blind von {0} Sek.",
+      "thumbnail": "heroes/Dimael/ut/3.png",
+      "story": "Tränenfragmente der Bestie Heltanios, die am Grund des Lebensbrunnens hauste. Sie speit schwarze Finsternis aus und alle, die ihre Augen sehen, deren Seelen werden von der mächtigen dunklen Energie geraubt.\nDiejenigen, die diesen Augen Herr werden können, erhalten große Macht und Erkenntnis. Als Dimael in Aegina gefangen genommen wurde und dem Tode nahe war, bettete Maria diese Augenfragmente ein.",
+      "value": {
+        "0": {
+          "0": "1.35",
+          "1": "1.62",
+          "2": "1.89",
+          "3": "2.16",
+          "4": "2.43",
+          "5": "2.7"
+        }
+      }
+    },
+    "4": {
+      "name": "Schwarze Krone",
+      "description": "[Schwarzes Mal] · Standardangriff: Reichweite +27%. [Dunkles Toben]: Reichweite +23%. bei Treffer: Schaden +{0}%. Schaden ↑ · max. 10 Stapel.",
+      "thumbnail": "heroes/Dimael/ut/4.png",
+      "story": "Die Krone der Dunkelelfen.\nAufgrund der Tragödie, die sein Volk und die königliche Familie ereilt hat, kann Dimael diese blutige Krone nicht tragen.\nAlles, was er tun kann, ist auf den Tag zu warten, an dem er sie dem wahren König der Dunkelelfen übergeben kann.",
+      "value": {
+        "0": {
+          "0": "3.1",
+          "1": "3.5",
+          "2": "4",
+          "3": "4.7",
+          "4": "5.4",
+          "5": "6.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Tränen des Mondes, Nerius → Gegner vor dem Anwender: magischer Schaden (522% × Angriff). Dauer 10 Sek. → Ziel: erlittener magischer Schaden +16%, erhaltene Heilung −16%. Anwender: kritischer Schaden +91%.",
+    "cooldown": "23",
+    "uses": "7",
+    "thumbnail": "heroes/Dimael/sw.png",
+    "advancement": {
+      "1": "Änderungen Mag. Schaden genommen Erhöhung zu 35%.",
+      "2": "Für die Dauer von Skill besitzt erhöht ANG um 84%."
+    },
+    "story": "Nerius hatte Angst vor den dauernden schrecklichen Erinnerungen von Dimael.\nFür Nerius war Dimael eine Wüste ohne Familie oder Freunde.\n\nDimael hat es sogar abgelehnt die Macht des Mondes, die Nerius absichtlich hervorgerufen hat, zu nutzen.\nVielleicht wollte er damit seine Dunkelelf-Erbschaft nicht akzeptieren. Vielleicht wollte er seine Existenz ablehnen.\n\nEs änderte sich jedoch alles, als sich das Symbol des Versprechens wieder an seiner Hand zeigte. Es erinnerte Dimael an jene Zeit, als er und seine Freunde ihn im dunklen Mondlicht brandmarkte. Dimaels Herz begann schnell zu schlagen.\n\nEr hat sich verändert.\n\nUm seine wertvollen Dinge zu beschützen, hat er sich versprochen sein Volk zu führen und war bereitwillig in die Welt einzutreten. In diesem Moment verschmolz die große Dunkelheit, die seine Seele reflektiert, mit der Macht des Dunkelelf-Mondes, die in seinen Adern fließt.\n\nNerius, die diese gigantische Mondfinsternis willkommen hieß, kniete nieder und folgte dem Ruf ihres wahren legendären Dunkelelfenmeisters."
+  },
+  "splashart": "heroes/Dimael/sa.png",
+  "costumes": "heroes/Dimael/cos"
+}

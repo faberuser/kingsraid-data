@@ -1,0 +1,235 @@
+{
+  "id": "Selene",
+  "profile": {
+    "name": "Selene",
+    "title": "Windreißer-Pfeil Selene",
+    "class": "Archer",
+    "position": "Back-200",
+    "attack_range": "1000",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "???",
+    "height": "169",
+    "race": "Elfen",
+    "constellation": "Notmun, der Stimmer",
+    "birth": {
+      "month": 7,
+      "day": 11,
+      "monthName": "Monat der Harmonie"
+    },
+    "like": "Jene, die in Harmonie arbeiten und Verantwortung übernehmen",
+    "dislike": "Jene, die sich von ihrem Glauben abwenden; Jene, die vor der Gefahr fliehen",
+    "story": "Diese adelige Elfenprinzessin bewundert das Heilige Schwert und dessen erwählten Krieger. Sie strebt mit aller Kraft danach, das Rechte zu tun und erwartet dies auch von Anderen. Aus diesem Grund übt sie überzeugt Kritik an jenen, die vom Pfad der Rechtschaffenheit abkommen, selbst, wenn es sich dabei um den Krieger des Heiligen Schwertes handelt. Unglücklicherweise wird ihre tapfere Entschlossenheit manchmal missverstanden. Sie besucht oft ihre jüngere Schwester Dosarta in ihrem Turm, um ihr Gesellschaft zu leisten.",
+    "thumbnail": "heroes/Selene/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pfeilregen",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]198*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+125% ANG[-] Körp. Schaden zu einem zufälligen Feind [64ffff]12 Mal[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Selene/skills/1.png"
+    },
+    "2": {
+      "name": "Ansturm",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Beschwöre [64ffff]5[-] homing Pfeile, die Feinde verfolgen. Beim Angriff verbraucht 1 Pfeil zu verursachen [ffc800]373*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+236% ANG[-] zusätzliche Körp. Schaden zum Feind.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Selene/skills/2.png"
+    },
+    "3": {
+      "name": "Mondlicht-Blitz",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]1500*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+951% ANG[-] Körp. Schaden Feinde in gerader Linie und [fa96fa]Stößt sie nieder[-] für [64ffff]3 Sek[-]. Dieser Schaden erhöht Basierend auf dem verlorenen Ziel TP bis zu maximal [ffc800]100%[-]. Zusätzlich gegen Bosse, verursacht [ffc800]643*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+407% ANG[-] zusätzliche Körp. Schaden Dieser Schaden wird mit [64ff64]500[-] Höherer physischer VERT-Durchdringung.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Selene/skills/3.png"
+    },
+    "4": {
+      "name": "Mondlicht-Pfeil",
+      "cost": null,
+      "cooldown": null,
+      "description": "Nach der Verwendung einer Fertigkeit oder Normaler Angriff, erhöht Absolut ANG um [64ff64]26*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] und Krit. Chance um [64ff64]87[-] für [64ffff]7 Sek[-]. [fa96fa][Mondlicht-Pfeil][-] Stapel bis [64ffff]6 Mal[-]bei max Stacks, [fa96fa][Mondlicht-Pfeil][-] kann während der Dauer nicht gewonnen werden, aber Normale Angriffe Feuer [64ffff]3[-] zusätzliche Pfeile, je verursacht dabei [ffc800]104% des ANG[-] Körp. Schaden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Selene/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Krit. Schaden erhöht zusätzlich um [64ff64]10%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Selene/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Hat eine 50% Chance auf Betäubung Gegner für 0.5 Sek getroffen.",
+          "thumbnail": "heroes/Selene/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Beschwöre 2 zusätzliche Pfeile.",
+          "thumbnail": "heroes/Selene/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Selene/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Selene/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Ignoriert die Blockeffekte des Ziels.",
+          "thumbnail": "heroes/Selene/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "ANG-GESCHW. erhöht um 5% pro Stapel.",
+          "thumbnail": "heroes/Selene/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Schäden an Chefs erhöht um 5% pro Stapel.",
+          "thumbnail": "heroes/Selene/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Selene/perks/light.png"
+      },
+      "dark": {
+        "effect": "Ihr Krit. Chance ist reduziert um 300, aber Krit. Schaden erhöht um 147%.",
+        "thumbnail": "heroes/Selene/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Grünwind, Notos",
+    "description": "Auf Crit, erhöht ANG-GESCHW. um {0}% für 10 Sek. Während der Dauer feuert Normale Angriffe einen zusätzlichen Pfeil, dass verursacht {1}% extra Körp. Schaden zum Ziel. Dieses zusätzliche Schaden kann einmal pro 0.5 Sek ausgelöst werden.",
+    "thumbnail": "heroes/Selene/uw.png",
+    "story": "Ein Bogen, gesegnet mit dem Atem Sylphid, des Wind-Elementars. Nur eine Person mit edlem Charakter vermag ihn zu führen. Wird er gezogen, spannt er sich selbst mit einem tödlichen, magischen Pfeil, der aus dem Atem des Elementars gefertigt ist. Vom Wind-Elementar geleitet verfehlt dieser Bogen niemals sein Ziel, egal wo es sich versteckt. Selene hat seit der Kindheit eine besondere Verbindung zu Elementaren. Zu Sylph hatte sie eine besonders intensive Beziehung und als Zeichen ihrer Freundschaft verzauberte diese dafür ihren Bogen.",
+    "value": {
+      "0": {
+        "0": "14",
+        "1": "17",
+        "2": "20",
+        "3": "22",
+        "4": "25",
+        "5": "28"
+      },
+      "1": {
+        "0": "170",
+        "1": "192",
+        "2": "215",
+        "3": "249",
+        "4": "294",
+        "5": "340"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Handschuhe des Scharfschützen",
+      "description": "[Pfeilregen] Erhöht das Ziel erlittener Körp. Schaden von {0}% für 4 Sek und verringert Abklingzeit von 2 Sek.",
+      "thumbnail": "heroes/Selene/ut/1.png",
+      "story": "Die Handschuhe wurden von einem Wind-Elementar gesegnet.\nDosarta schenkte diese Handschuhe ihrer Schwester Selene als Dank dafür, dass sie den Frieden der Elfen gewahrt hat. Sie wurden aus Stoff hergestellt, der mit der Magie des Wind-Elementars Sylphid verstärkt wurde. Anschließend bestickte Dosarta sie mit Mondlichtfaden.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Windgeist-Siegelstein",
+      "description": "[Ansturm] Erhöht Schaden von {0}%. normale Angriffe haben eine 15% Chance, 1 Rush Arrow zu beschwören.",
+      "thumbnail": "heroes/Selene/ut/2.png",
+      "story": "Ein Stein, in dem ein rücksichtsloser Windbogengeist eingeschlossen ist. \nDas Elementar richtete mit seinen bösen Streichen allerhand Ärger an, weshalb es vom Feenkönig eingeschlossen wurde. \nDas angriffslustige Windelementar durchwirkt Pfeile mit zerstörerischem Wund und erhöht so ihre Zerstörungskraft mindestens um das Fünffache.",
+      "value": {
+        "0": {
+          "0": "12.5",
+          "1": "15",
+          "2": "17.5",
+          "3": "20",
+          "4": "22.5",
+          "5": "25"
+        }
+      }
+    },
+    "3": {
+      "name": "Silberpfeil",
+      "description": "[Mondlicht-Blitz] Erhöht Schaden von {0}% und erhöht ANG-GESCHW. von 80% während des Wirkens.",
+      "thumbnail": "heroes/Selene/ut/3.png",
+      "story": "Eine Pfeilspitze, die vom Segen der Göttin der Jagd und des Mondes durchwirkt ist. Ein uraltes Artefakt, das dem besten Elfenjäger vererbt wird. Es heißt, dass sich die Göttin der Jagd und des Mondes um die Elfen kümmerte, die den heiligen Wald beschützten und sie verlieh ihnen durch dieses Artefakt ihre Macht. Der silberne Pfeil mit der Macht der Mondgöttin besitzt eine mysteriöse Kraft, die es dem Träger erlaubt, seinen Feind zu besiegen und den Schaden zu erhöhen.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Diadem des Windes",
+      "description": "[Mondlicht-Pfeil] Erhöht Schaden normaler Angriffe von 100% und erhöht verursachter Schaden bis Gegner, die keine Helden sind von {0}% pro Stapel.",
+      "thumbnail": "heroes/Selene/ut/4.png",
+      "story": "Ein Diadem, dem die Anmut von Notos und den Wind-Elementaren innewohnt.\nDas Diadem des Windes wird von Generation zu Generation an den besten Elfenbogenschützen weitergegeben. Aktuell gehört es Selene.",
+      "value": {
+        "0": {
+          "0": "3.3",
+          "1": "4",
+          "2": "4.6",
+          "3": "5.3",
+          "4": "5.9",
+          "5": "6.6"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf verursacht dabei Schaden [64ff64]60[-] Mal.",
+    "description": "Seelenbeschwörung: Grünwind, Notos (13 Sek.). Anwender: Angriff +47%, kritischer Schaden +52%. während der Wirkung · Intervall 4 Sek. → physischer Schaden (282% × Angriff, ignoriert Blocken), Rückstoß (1 Sek.). Anwender: alle verbleibenden Abklingzeiten −1 Sek.",
+    "cooldown": "20",
+    "uses": "8",
+    "thumbnail": "heroes/Selene/sw.png",
+    "advancement": {
+      "1": "Erhöht Schaden um 103%.",
+      "2": "Seele: physischer Schaden +51%."
+    },
+    "story": "Selene ist stolz auf ihre Fähigkeit. Sie dachte, dass sie die Kraft des Windes, der im Bug schläft, voll ausnutzen kann. Doch eines Tages war Selene schockiert, als sie merkte, dass sie den Wind nicht aushalten kann.\n-Ich habe mir nur die Kraft geliehen. Es ist erbärmlich ...! Ich kann mich den Elementaren stellen!\nDanach hat Selene sehr oft mit dem Bogen trainiert. Sie hat nie aufgehört, auch wenn sie sich stark verletzte ... Im Moment hat sie sich zu oft wiederholt und vergessen, dass sie auf den Pfeil schießt. Selene spürte, dass der freundliche Wind sie bedeckte.\n-Ich wusste, dass du es schaffen könntest.\n- Der Freund, der zum ersten Mal einen Atemzug machte, lächelte."
+  },
+  "splashart": "heroes/Selene/sa.png",
+  "costumes": "heroes/Selene/cos"
+}

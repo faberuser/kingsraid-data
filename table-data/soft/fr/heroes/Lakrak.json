@@ -1,0 +1,251 @@
+{
+  "id": "Lakrak",
+  "profile": {
+    "name": "Lakrak",
+    "title": "Lakrak, Chasseur du Canon à Main",
+    "class": "Mechanic",
+    "position": "Middle-400",
+    "attack_range": "700",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "19",
+    "height": "120",
+    "race": "Gobelin",
+    "constellation": "Graham le Grand Voleur",
+    "birth": {
+      "month": 5,
+      "day": 12,
+      "monthName": "Mois de l'Espoir"
+    },
+    "like": "La poudre à canon, les armes à feu, les canons",
+    "dislike": "Les gobelins stupides",
+    "story": "Ce Gobelin albinos excentrique adore plus que tout développer des armes puissantes. Après avoir été harcelé et ostracisé par les autres Gobelins du fait de sa couleur de peau, il n'éprouve plus aucune compassion pour ceux de son espèce. Il préfère tirer, exploser et fracasser un de ses comparses gobelins pour tester une de ses armes. Cependant, il sait faire preuve de gratitude envers ceux qui l'aident et c'est ainsi qu'il est devenu l'ami de Roi. Malheureusement, il a une mémoire effroyable pour se souvenir des visages et il tente souvent de tirer sur Roi avant de se souvenir qu'il s'agit de son ami.",
+    "thumbnail": "heroes/Lakrak/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Tir Rapide",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Inflige [ffc800]496*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+314% ATQ[-] DEG P aux ennemis dans une zone frontale droite et les étourdit pour [64ffff]1sec[-]. Les ennemis non-héros prennent des [ffc800]776*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+491% ATQ[-] DEG P.\n\n[fa96fa][L'expérience est réussie !]:[-] Cette compétence ne déclenche pas une temps de recharge.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/1.png"
+    },
+    "2": {
+      "name": "Bombe Fumigène",
+      "cost": "2",
+      "cooldown": "14",
+      "description": "Inflige [ffc800]330*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+209% ATQ[-] DEG P à la cible et aux ennemis voisins, infligeant [fa96fa][Élément explosif][-] pour [64ffff]7sec[-], augmentant DEG P reçus de [ff6464]20%[-] et infligeant [fa96fa]Aveugle[-] pour [64ffff]1sec[-].\n\n[fa96fa][L'expérience est réussie !]:[-] Enlève les effets bénéfiques des ennemis dans la zone.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/2.png"
+    },
+    "3": {
+      "name": "Bombe de Colle",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Attache une bombe collante à un ennemi aléatoire.\n Après [64ffff]3sec[-]La bombe explose, infligeant [ffc800]845*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+535% ATQ[-] DEG P à la cible et aux ennemis voisins, et les étourdir pour [64ffff]1sec[-]. Ennemis affligés [fa96fa][Élément explosif][-] prendre un supplément [ffc800]475*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+301% ATQ[-] DEG P.\n\n[fa96fa][L'expérience est réussie !]:[-] La bombe explose dès qu'elle est attachée.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/3.png"
+    },
+    "4": {
+      "name": "Charge de Canon",
+      "cost": null,
+      "cooldown": null,
+      "description": "Les attaques normales ont [64ffff]15%[-] de chances de tirer un obus qui inflige [ffc800]787*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+498% ATQ[-] de dégâts physiques à la cible et aux ennemis proches et les [fa96fa]étourdit[-] pendant [64ffff]3[-] s.\nÀ la fin de chaque compétence, tente [fa96fa][Expérience][-] avec [64ffff]50%[-] de chances de réussir et de renforcer la compétence suivante. Les compétences renforcées ne déclenchent pas [fa96fa][Expérience][-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Inflige DEG et étourdit l'ennemi pour 1 sec."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Dommages augmente de 50%.",
+          "thumbnail": "heroes/Lakrak/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Réduit la cible est PM de 700.",
+          "thumbnail": "heroes/Lakrak/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Lakrak/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Augmente la durée de Blind de 1 sec.",
+          "thumbnail": "heroes/Lakrak/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "PM coûte augmente de 2000, et le nombre de dépôts de bombes est changé en 2.",
+          "thumbnail": "heroes/Lakrak/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Change la cible vers l'ennemi avec le plus haut ATQ.",
+          "thumbnail": "heroes/Lakrak/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Les chances de déclenchement de l’obus passent à 25 %, et l’étourdissement dure 0.5 s de plus.",
+          "thumbnail": "heroes/Lakrak/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Avec le succès [Expérience], restaure 500 PM.",
+          "thumbnail": "heroes/Lakrak/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Lakrak/perks/light.png"
+      },
+      "dark": {
+        "effect": "Avec le succès [Expérience], augmente Vitesse d'ATQ de 18% et l'exactitude de l'état de 220 pour 10 sec.",
+        "thumbnail": "heroes/Lakrak/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "MK-1 de Lakrak",
+    "description": "[Expérience] chance de succès augmente de {0}%.\nSur [Expérience] succès, Attaque augmente de {1}%, Vitesse d'ATQ augmente de {2}%, et DEG infligés aux ennemis non-héros augmente de {3}%. Cet effet empile jusqu'à 3 fois et ne peut pas être dissipé.",
+    "thumbnail": "heroes/Lakrak/uw.png",
+    "story": "Le chef-d'œuvre destructeur, mais artistique, d'un inventeur gobelin futé. Ce canon à une main offre la meilleure puissance de feu qu'un Gobelin seul puisse manier. Malgré la dangereuse quantité de poudre utilisée, cette arme n'a encore jamais explosé. Heureusement.",
+    "value": {
+      "0": {
+        "0": "25",
+        "1": "30",
+        "2": "35",
+        "3": "40",
+        "4": "45",
+        "5": "50"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "3": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Balle-gourdin",
+      "description": "[Tir Rapide] Augmente DEG de 50%, et récupère {0} PM sur un Coup critique.",
+      "thumbnail": "heroes/Lakrak/ut/1.png",
+      "story": "Une balle d'autodéfense à faible pouvoir létal.\nInspirée des vastes connaissances de Lakrak en matière d'explosifs, cette balle est utilisée pour son effet de recul lors de Tir rapide. Afin de réduire le nombre de victimes, Lakrak met un point d'honneur à étiqueter tous ses explosifs.",
+      "value": {
+        "0": {
+          "0": "250",
+          "1": "300",
+          "2": "350",
+          "3": "400",
+          "4": "450",
+          "5": "500"
+        }
+      }
+    },
+    "2": {
+      "name": "Masque à gaz spécial",
+      "description": "[Bombe Fumigène] Réduit Temps de recharge de 30% et augmente la durée de Blind de {0} sec.",
+      "thumbnail": "heroes/Lakrak/ut/2.png",
+      "story": "Masque haute performance fabriqué à partir de matériaux spéciaux rassemblés par Lakrak dans tout le continent Orbis. \nCe masque contient plusieurs ingrédients rarissimes : une première plume de Harpie, une écaille de dragon, une feuille de l’Arbre Monde et du mithril impérial. \nIl protège contre le gaz toxique et l’effet aveuglant des bombes fumigènes.",
+      "value": {
+        "0": {
+          "0": "0.5",
+          "1": "0.6",
+          "2": "0.7",
+          "3": "0.8",
+          "4": "0.9",
+          "5": "1"
+        }
+      }
+    },
+    "3": {
+      "name": "Explosif spécial haute densité gobelin",
+      "description": "[Bombe de Colle] Augmente DEG de 50% et réduit la Taux de récupération de la cible atteinte de {0}% pour 7 sec.",
+      "thumbnail": "heroes/Lakrak/ut/3.png",
+      "story": "De la poudre à canon fabriquée avec la dangereuse recette de Lakrak. \nLakrak pensait que de simples explosions n’étaient pas assez efficaces pour les stratégies de bataille, il ajouta donc de l’acide formique et du poison d’ortie pour obtenir un résultat stupéfiant. \nIl fait en sorte de bien la filtrer et ne divulgue pas son secret pour éviter les abus.",
+      "value": {
+        "0": {
+          "0": "15",
+          "1": "18",
+          "2": "21",
+          "3": "24",
+          "4": "27",
+          "5": "30"
+        }
+      }
+    },
+    "4": {
+      "name": "Boulet de canon boum",
+      "description": "[Charge de Canon] Réduit PM de cibles touchées par {0}. Le premier coup au début de chaque bataille est garanti pour activer [Charge de Canon].",
+      "thumbnail": "heroes/Lakrak/ut/4.png",
+      "story": "Un projectile créé par Lakrak en collaboration avec les pirates de Miruru.\nAprès avoir surmonté moult obstacles, les pirates de Miruru et Lakrak se sont associés et ont travaillé main dans la main sur cette arme colossale.\nLa poudre spéciale de Miruru ajoute une vraie puissance destructrice au boulet de canon de Lakrak.",
+      "value": {
+        "0": {
+          "0": "700",
+          "1": "800",
+          "2": "1000",
+          "3": "1100",
+          "4": "1300",
+          "5": "1400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]18[-] sec.",
+    "description": "invocation de l’âme: MK-1 de Lakrak (12 s). intervalle 4 s → ennemis autour d’un ennemi aléatoire: coups 5, dégâts physiques (27.8% × attaque), étourdissement (1.3 s), dégâts physiques subis +19% (8 s).",
+    "cooldown": "19",
+    "uses": "6",
+    "thumbnail": "heroes/Lakrak/sw.png",
+    "advancement": {
+      "1": "Devient immunisé contre les contrôles pour 2.8 sec.",
+      "2": "Chaque 4 sec, réduit temps de recharge de toutes les compétences de 0.9 sec."
+    },
+    "story": "Jusqu'à présent, Lakrak avait fabriqué un nombre incalculable d'armes, mais aucune d'elles n'avait pu surpasser la perfection de Lakrak MK-1. Même s'il truffait l'arme de poudre à canon jusqu'à un niveau critique, elle fonctionnait sans problème, car Lakrak lui avait donné une puissance de feu idéale, et stable.\nCependant, Lakrak n'était pas satisfait.\nIl était un gobelin petit et chétif, mais il se consacra à l'évolution de l'arme la plus puissante qu'il put imaginer.\nEn fin de compte, le désir incessant de Lakrak sur le développement des armes puissantes finit par libérer l'âme endormie à l'intérieur de Lakrak MK-1.\nTout comme son créateur, cette arme aspirait à un pouvoir destructeur qui n'aurait d'égal dans le monde, mais semblait parfois oublier que cette obstination pourrait un jour menacer la vie de son propriétaire."
+  },
+  "splashart": "heroes/Lakrak/sa.png",
+  "costumes": "heroes/Lakrak/cos"
+}

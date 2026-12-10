@@ -1,0 +1,243 @@
+{
+  "id": "Morrah",
+  "profile": {
+    "name": "Morrah",
+    "title": "Teufelsflamme Morrah",
+    "class": "Knight",
+    "position": "Front-700",
+    "attack_range": "2300",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "???",
+    "height": "178",
+    "race": "Dämonen (Draconics)",
+    "constellation": "Armil, der Ehrwürdige",
+    "birth": {
+      "month": 4,
+      "day": 9,
+      "monthName": "Monat des Lebens"
+    },
+    "like": "Furchteinflößende Feinde; würdige Kämpfe",
+    "dislike": "Drachen",
+    "story": "Die ehemalige Kommandantin der Dark Dragon Knights ist die tapferste Dämonenritterin der Dämonenarmee. Derzeit folgt sie aus unbekannten Gründen der Hexe Maria und unterstützt ihre Arbeit. Viele finden es seltsam, dass der Krieger, der vor Jahren die Vorhut der Dämonenarmee 100 führte, unzählige Mitglieder der alliierten Streitkräfte abschlachtete und sogar die Drachen verschlang, die die Welt bewachten, jetzt für eine bloße Hexe als ihre Dienerin arbeitet. Dennoch dient sie weiterhin treu ihrem Meister.",
+    "thumbnail": "heroes/Morrah/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Wütende Kraft",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Verursacht [ffc800]55*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+34.5% des ANG[-] Mag. Schaden [64ffff]3 Mal[-] Für Feinde in Reichweite gilt: [fa96fa][Flammen][-] [64ffff]1 Stapel[-] beim Treffer und [fa96fa]Stößt sie nieder[-] für [64ffff]0.5Sek[-].\n Danach für [64ffff]12Sek[-], Normale Angriffe verursachen [ffc800]22*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+13.8% des ANG[-] Mag. Schaden und gelten [fa96fa][Flammen][-] [64ffff]1 Stapel[-]. Schaden dieser Fähigkeit erhöht um [64ff64]0.4% des ANG[-] pro Person [fa96fa][Flammen][-] Stapel.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/1.png"
+    },
+    "2": {
+      "name": "Höllenfeuer",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "für [64ffff]25 Sek[-], erhöht Das Absolute Mag. VERT von [64ffff]4 Verbündete[-] mit dem niedrigsten Mag. VERT um [64ff64]129*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+25% der Mag. VERT[-] und Mag. Blockchance um [64ff64]200[-], und gilt [64ffff]1 Stapel[-] von [fa96fa][Flammen][-] nahen Feinden jeden [64ffff]1 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/2.png"
+    },
+    "3": {
+      "name": "Lavaausbruch",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Verursacht [ffc800]45*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+28% des ANG[-] Mag. Schaden [64ffff]3 Mal[-] Feinde in Reichweite und [fa96fa]Stößt sie nieder[-]Diese Fertigkeit Schaden erhöht um [64ff64]0.4% des ANG[-] pro Person [fa96fa][Flammen][-] Stapel.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/3.png"
+    },
+    "4": {
+      "name": "Feuerschlag",
+      "cost": null,
+      "cooldown": "1",
+      "description": "beim Blocken → nahe Gegner: magischer Schaden [ffc800]123*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+77.9% × ANG[-], [fa96fa][Flamme][-] (Stapel +[64ffff]5[-]).\nbei erlittenem Treffer (Mindestabstand zwischen Auslösungen [64ffff]4[-] Sek.) → garantierter magischer Block ([64ffff]4.2[-] Sek.).\n\n[fa96fa][Flamme][-] · Dauer [64ffff]20[-] Sek.: magischer Schaden [ffc800]9.9% × ANG[-] (Intervall [64ffff]1[-] Sek.), erhaltene Heilung −[ff6464]0.7%[-]. max. [64ffff]100[-] Stapel.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Mag. VERT Boost wird erhöht um [64ff64]10[-] %.",
+      "III": "Mag. VERT Boost wird erhöht um [64ff64]15[-] %.",
+      "IV": "Mag. Blockchance Boost wird erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Erhöht ANG-GESCHW. um 11% für 15 Sek.",
+          "thumbnail": "heroes/Morrah/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "pro getroffenem Ziel → verbleibende Abklingzeit −3.6%.",
+          "thumbnail": "heroes/Morrah/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Magic Block Chance wird in 630 geändert.",
+          "thumbnail": "heroes/Morrah/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Beim Anwenden eines [Flammen]-Stacks entspricht verursacht zusätzlichen Mag. Schaden 35% der Mag. VERT.",
+          "thumbnail": "heroes/Morrah/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "erster Treffer: Schaden +50%. erneut: Schaden +40%.",
+          "thumbnail": "heroes/Morrah/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Wiederherstellt TP gleich 100% von verursachter Schaden.",
+          "thumbnail": "heroes/Morrah/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Die Dauer des Mag. Schaden Blockeffekts wird in 7 Sek geändert.",
+          "thumbnail": "heroes/Morrah/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Ziele mit 100 oder mehr [Flammen] Stacks nehmen 7% erhöht Alle Schaden.",
+          "thumbnail": "heroes/Morrah/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / M. Block +270",
+        "thumbnail": "heroes/Morrah/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Flammen] Stapel Schaden wird um 22% erhöht, und die maximale Anzahl von Stapeln wird zu 110 erhöht.",
+        "thumbnail": "heroes/Morrah/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Flamme des Triumphs, Carprain",
+    "description": "Auf Normaler Angriff hat eine 20% Chance, das Ziel ANG um {0}% und alle VERT um {1}% zu reduzieren und alle Schaden genommen um {2}% für 5 Sek zu erhöhen. Wenn das Ziel 100 oder mehr [Flammen]-Stacks hat, werden die ANG- und VERT-Reduktionseffekte verdoppelt.",
+    "thumbnail": "heroes/Morrah/uw.png",
+    "story": "Im Herzen des Dragia-Vulkans gibt es eine Schmiede. Vor hunderten von Jahren schuf Temeraire, der antike Feuerdrache, eine Reihe magischer Ausrüstungsgegenstände. Mithilfe von Lava und ihrer Kraft des vulkanischen Feuers schmiedete er einen Schild und ein Schwert mit der Fähigkeit, Dinge in Brand zu setzen. Während des Krieges gegen die Dämonen gab er diese Gegenstände einem menschlichen Krieger. Doch dieser Krieger wurde angeblich von Morrah getötet. Seitdem wurde diese legendäre Ausrüstung nicht mehr gesehen. Bis Morrah eines Tages wieder an der Front auftauchte.",
+    "value": {
+      "0": {
+        "0": "7",
+        "1": "8",
+        "2": "10",
+        "3": "11",
+        "4": "13",
+        "5": "14"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "3",
+        "1": "3.6",
+        "2": "4.2",
+        "3": "4.8",
+        "4": "5.4",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Höllenaugen",
+      "description": "[Wütende Kraft] Erhöht Schaden um {0}% und macht [Flammen] Stapel nicht zerstreut werden.",
+      "thumbnail": "heroes/Morrah/ut/1.png",
+      "story": "Das letzte Auge von Belzebuna, einer Bestie, die sich von der Lava der Hölle ernährt.\nEs ist das letzte Auge von 100 und lodert vor dunklem Wahnsinn.\nDie Bestie roch einen Siegelstein von Morrah, verlor die Kontrolle, erhob sich aus der Lava und stürmte direkt auf sie zu. Morrah zögert nicht und rammte ihm Carprain in die Augen. Die völlig andere Hitze trocknete Belzebuna völlig aus und sein Körper wurde absorbiert. Morrah stand über der zerschmetterten Leiche und sah, wie sein letztes Auge noch auf dem Boden zuckte. Sie befestigte es auf ihrem Schild, um die Bestie zu spotten.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Jungtier-Lederhandschuhe",
+      "description": "[Höllenfeuer] Erhöht das Ziel Mag. Blockchance Schadensverringerung um {0} und Mag. Krit. Widerstand um 300 für die Dauer.",
+      "thumbnail": "heroes/Morrah/ut/2.png",
+      "story": "Handschuhe, die aus den Knochen und der Haut eines Dunklen Jungtiers gefertigt wurden. \nMorrah stellte sie vor hundert Jahren her, indem sie die von ihr getöteten Jungtiere sammelte, wenn sie auf Drachenjagd ging. \nSie sind so robust, dass sie selbst Morrahs Flammen standhalten können und sind außerdem mit einem eigenen, stärkeren Zauber durchwirkt, der die Flammen noch höher auflodern lässt.\nMorrah mag diese Handschuhe wirklich sehr.",
+      "value": {
+        "0": {
+          "0": "85",
+          "1": "102",
+          "2": "119",
+          "3": "136",
+          "4": "153",
+          "5": "170"
+        }
+      }
+    },
+    "3": {
+      "name": "Versiegelter Höllenstein",
+      "description": "[Lavaausbruch] Erhöht Schaden um {0}% und verringert das Ziel ist alle VERT um 16% für 8 Sek.",
+      "thumbnail": "heroes/Morrah/ut/3.png",
+      "story": "Ein seltsames Fragment, das aus dem Dimensionsriss stammt. In dem Fragment ist eine Flamme, die alles Leben vernichten kann. Die Energie aus seiner Dimension ist darin kondensiert. Es ist absolut notwendig, um Marias Plan in die Tat umzusetzen.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Infernojuwel",
+      "description": "[Feuerschlag] Verringert das Ziel ANG-GESCHW. um {0}% für 5 Sek. Nach dem Block besitzt erhöht alle VERT um 5% für 6 Sek. Die VERT erhöhen Effekt-Stacks auf 5 Mal.",
+      "thumbnail": "heroes/Morrah/ut/4.png",
+      "story": "Ein Juwel mit der Essenz von Temeraires Feuer.\nAls Temeraire besiegt wurde, entriss Morrah dem Feuerdrachen das Infernojuwel, um damit ihren Feuerschlag zu verstärken.",
+      "value": {
+        "0": {
+          "0": "6",
+          "1": "7.2",
+          "2": "8.4",
+          "3": "9.6",
+          "4": "10.8",
+          "5": "12"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]18[-] Sek.",
+    "description": "nahe Gegner: magischer Schaden [ffc800]112% × ANG[-], [fa96fa]Niederschlag[-] ([64ffff]0.5[-] Sek.). anschließend · Seelenbeschwörung: Flamme des Triumphs, Carprain ([64ffff]10[-] Sek.). Anwender: Angriff +[64ff64]20%[-]. alle Verbündeten: erlittener magischer Schaden −[64ff64]11%[-]. nicht entfernbar.",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Morrah/sw.png",
+    "advancement": {
+      "1": "alle Verbündeten: erlittener magischer Schaden −[64ff64]42%[-].",
+      "2": "nahe Gegner: gesamter erlittener Schaden +[ff6464]11%[-]. gegen Bosse: +[ff6464]22%[-]. Dieser Effekt kann nicht entfernt werden."
+    },
+    "story": "Carprain war ursprünglich eine Waffe, die für den menschlichen Krieger bestimmt war, aber sie hat sich geändert, nachdem die Draconic-Kommandantin Morrah sie genommen hat.\nDie Kraft von Flammen und Lava, die Temeraire Carprain gab, wurde durch Morrahs Zerstörungstrieb verschmutzt,\nund das Schwert des Kriegers, das das Blut vieler Drachen absorbiert hat, wurde verdorben.\nSomit hat sich das Schwert, das hergestellt wurde, um die Welt zu schützen, zum Schwert der Zerstörung gewandelt. \n\nAber im letzten Kampf des Dämonenkriegs absorbierte Morrah den Gottesdrachen Oricana und wurde einer Veränderung der Seele unterlegt.\n\nSo hat sich auch Carprain verändert.\nDie Macht der Dunkelheit im Schwert wurde der Macht von Oricana ausgesetzt und ist neu gewachsen.\nObwohl Carprain in der Hand eines Draconics ist, behielt er das Licht des Schutzes, der das Leben der Welt schützt,\nund nicht die Macht für Tod und Zerstörung.\n\nDas Flammenschwert mit dem Licht wurde mit einer Heiligen Seele neu geboren\nund ist zum Flammenwächter geworden, um die kostbaren Menschen zu beschützen."
+  },
+  "splashart": "heroes/Morrah/sa.png",
+  "costumes": "heroes/Morrah/cos"
+}

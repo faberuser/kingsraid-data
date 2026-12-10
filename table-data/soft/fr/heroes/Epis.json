@@ -1,0 +1,251 @@
+{
+  "id": "Epis",
+  "profile": {
+    "name": "Epis",
+    "title": "Epis, Fascinante Démone",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "900",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "???",
+    "height": "164",
+    "race": "Démon",
+    "constellation": "Kandala le Conquérant",
+    "birth": {
+      "month": 8,
+      "day": 13,
+      "monthName": "Mois de la Vitalité"
+    },
+    "like": "Tout ce qui pique l'intérêt ou la curiosité",
+    "dislike": "Une atmosphère ennuyeuse",
+    "story": "Cette succube joyeuse et envoûtante vit en suivant ses caprices. Comme on peut s'y attendre, du fait de son héritage démoniaque, c'est une hédoniste qui ne fait que des choses amusantes et agréables. Même durant la guerre démoniaque, elle choisit de voyager seule plutôt que de se joindre à l'invasion. Elle trouvait que combattre au côté de Kyle était assez intéressant pour justifier de trahir les siens. Plus tard, lorsqu'elle rencontra Kasel, elle se joignit à son groupe avec plaisir en sachant qu'elle passerait des moments amusants. Lorsqu'elle tombe sur des hommes attirants, elle leur rend souvent visite dans leurs rêves.",
+    "thumbnail": "heroes/Epis/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Souffle absorbant",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Inflige [ffc800]861*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+545% de l'ATQ[-] DEG M à un ennemi et récupère PV égal à [64ff64]25%[-] du DEG infligés. Augmente propre ATQ de [64ff64]6%[-] pour [64ffff]12 sec[-]. Cet effet d'augmentation de ATQ augmente jusqu'à [64ffff]6 fois[-]Z.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/1.png"
+    },
+    "2": {
+      "name": "Cauchemar",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Déplace vers l'ennemi le plus en arrière et inflige [ffc800]350*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+221% de l'ATQ[-] DEG M vers la cible et les ennemis voisins. Augmente DEG M reçus de [ff6464]18%[-] et réduit Résistance aux effets de statut de [ff6464]150[-] pour [64ffff]7 sec[-]Z.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/2.png"
+    },
+    "3": {
+      "name": "Bal du Diable",
+      "cost": "4",
+      "cooldown": "13",
+      "description": "Inflige [ffc800]398*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+252% de l'ATQ[-] DEG M aux ennemis de la gamme [64ffff]3 fois[-], effectue ensuite une attaque de finition que inflige [ffc800]527*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+333% de l'ATQ[-] DEG M. Pendant l'incantation, devient immunisé contre les contrôles et augmente Tous Réduction des DEG de [64ff64]600[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/3.png"
+    },
+    "4": {
+      "name": "Moisson",
+      "cost": null,
+      "cooldown": null,
+      "description": "en éliminant un ennemi → tous les temps de recharge restants −[64ff64]30%[-], lanceur: [fa96fa][Moisson][-] (cumuls +[64ffff]1[-]).\n\n[fa96fa][Moisson]:[-] · attaque fixe +[64ff64]130*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-], max. [64ffff]10[-] cumuls.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Sur un Coup critique, guérit [64ff64]25[-] % de DEG comme PV."
+    },
+    "4": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Lorsque [fa96fa][Moisson][-] est déclenché, restaure 1000 de votre PM."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "S'il n'y a que l'ennemi 1, DEG infligés est augmenté de 80%.",
+          "thumbnail": "heroes/Epis/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Temps de recharge est réduit de 2 sec.",
+          "thumbnail": "heroes/Epis/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "DEG M reçus est également augmenté de 11%.",
+          "thumbnail": "heroes/Epis/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "PM Coût augmente de 2000, mais après avoir utilisé une compétence, s'il y a des ennemis voisins, utilise [Souffle absorbant]. Cet effet n'est pas affecté par [Souffle absorbant] Temps de recharge.",
+          "thumbnail": "heroes/Epis/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Les dommages sont réduits de 30%, mais le nombre de coups est doublé.",
+          "thumbnail": "heroes/Epis/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "PM coûte augmente de 1000, mais déclenche [Moisson] une fois.",
+          "thumbnail": "heroes/Epis/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Augmente PM récupération par seconde de 7% par charge.",
+          "thumbnail": "heroes/Epis/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "S'il y a des piles 6 ou plus, Temps de recharge est en outre réduit de 1 sec chaque seconde.",
+          "thumbnail": "heroes/Epis/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Epis/perks/light.png"
+      },
+      "dark": {
+        "effect": "compétence active · à chaque coup au but → attaque +5%, pénétration de défense +43. max. 5 cumuls.",
+        "thumbnail": "heroes/Epis/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Guillotine fascinante",
+    "description": "Au succès, a une chance 25% infliger supplémentaire DEG M égal à {0}% de l'ATQ et de réduire le PM de {2} de la cible. Ensuite augmente Epis ATQ de {1}% et restaure {3} PM. L'effet ATQ augmente jusqu'à 5 fois.",
+    "thumbnail": "heroes/Epis/uw.png",
+    "story": "Une faux mortelle adaptée à la personnalité de son porteur, Epis. Elle fauche l'âme de tous ceux qui s'approchent pour admirer sa beauté. Créée à partir du propre corps d'Epis, elle ressemble à une succube, offrant un plaisir extrême à ses victimes avant d'absorber leur énergie vitale. On dirait qu'Epis a voulu faire preuve d'un peu de bonté avec cette arme.",
+    "value": {
+      "0": {
+        "0": "56",
+        "1": "67",
+        "2": "78",
+        "3": "89",
+        "4": "100",
+        "5": "112"
+      },
+      "1": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "2": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      },
+      "3": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Fée verte",
+      "description": "[Souffle absorbant] Augmente DEG par {0}% et réinitialise Temps de recharge après avoir tué un ennemi.",
+      "thumbnail": "heroes/Epis/ut/1.png",
+      "story": "La boisson alcoolisée favorite d'Epis.\nIssu de l'absinthe la plus forte, capable de provoquer des hallucinations, c'est l'alcool le plus tristement célèbre d'Orvel. La fée verte est consommée en secret par les artistes pour trouver l'inspiration ou pour remédier aux insomnies les plus tenaces. Pour Epis, c'est quasiment de l'eau.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Boîte de succube",
+      "description": "[Cauchemar] Renforce de {0}% l’effet qui augmente les dégâts magiques subis par la cible et étourdit les cibles touchées pendant 1 s.",
+      "thumbnail": "heroes/Epis/ut/2.png",
+      "story": "Boîte renfermant les sables du sommeil de la reine des cauchemars. \nCette boîte provient du monde des démons et contient du sable magique qui provoque le sommeil. \nUne fois l’ennemi endormi, toute attaque à son encontre inflige des DEG M. par l’intermédiaire d’un cauchemar irrépressible.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "3": {
+      "name": "Soulier de séduction",
+      "description": "[Le bal du diable] Tire les ennemis dans et augmente DEG par {0}%.",
+      "thumbnail": "heroes/Epis/ut/3.png",
+      "story": "L’objet adoré d’Epis. Lorsqu’Epis arriva dans le monde humain, elle s’éprit de la culture humaine et assista à une mascarade. Une fille dansant en talons hauts attira son regard et elle passa un marché avec elle pour récupérer ces chaussures. Epis porte des talons de séductrice et se laisse emporter dans sa danse dangereuse pour ses ennemis.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Souvenir onirique",
+      "description": "[Moisson] Augmente le ATQ boost par {0}% et augmente le nombre maximum de piles Harvest par 5.",
+      "thumbnail": "heroes/Epis/ut/4.png",
+      "story": "Un miroir magique reflétant les rêves absorbés par Epis.\nComme Epis se sert du miroir pour capturer les rêves les plus fascinants, il renferme à présent une multitude de secrets inavouables.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]18[-] sec.",
+    "description": "invocation de l’âme: Guillotine fascinante (8 s). lanceur: attaque +59%. pendant l’effet · attaque normale ou compétence · à chaque coup au but (20% chance) → cible: dégâts magiques (162% × attaque). pénétration de défense magique +1482. [Souffle absorbant] · à chaque coup au but → effet supplémentaire (chance 100%).",
+    "cooldown": "18",
+    "uses": "6",
+    "thumbnail": "heroes/Epis/sw.png",
+    "advancement": {
+      "1": "Augmente DEG de 103%.",
+      "2": "Change la possibilité d'activation vers 40%."
+    },
+    "story": "Guillotine, née d'Epis, grandissait en même temps que la force et la volonté de sa propriétaire qui devenaient plus fortes.\nEn passant par l'expérience de l'âme, Guillotine devint bien plus qu'un instrument, et se matérialisa sous la forme de deux faux. Ainsi, elle permettait à Epis de pouvoir s'emparer plus d'âme et de ressentir plus de plaisir.\nSe perdre en contemplation devant l'apparence fascinante de Guillotine signifie une mort douce et un plaisir infini."
+  },
+  "splashart": "heroes/Epis/sa.png",
+  "costumes": "heroes/Epis/cos"
+}

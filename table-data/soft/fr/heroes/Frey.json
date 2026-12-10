@@ -1,0 +1,243 @@
+{
+  "id": "Frey",
+  "profile": {
+    "name": "Frey",
+    "title": "Frey, Prêtresse de la Lumière",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "200",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "18",
+    "height": "170",
+    "race": "Humain",
+    "constellation": "Mertis la Protectrice",
+    "birth": {
+      "month": 1,
+      "day": 1,
+      "monthName": "Mois de la Protection"
+    },
+    "like": "Lua, son métier",
+    "dislike": "L'injustice",
+    "story": "Une apprentie prêtresse servant la déesse Lua. L'Église attend beaucoup de son accession au poste de prêtresse. Depuis ses premières années de formation, elle a stupéfait les plus grands prêtres par sa foi puissante et son talent naturel pour canaliser la puissance de Lua. Elle considère que la prêtrise est sa destinée naturelle et elle fait preuve d'autant de bienveillance que de volonté. Cependant, elle ne montre aucune pitié envers les malfaisants.",
+    "thumbnail": "heroes/Frey/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Lumière Miraculeuse",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Élimine effets négatifs de l'allié avec le courant le plus bas PV et guérit leurs PV de [ffc800]298*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+188% de l'ATQ[-] [64ffff]3 fois[-]. En guérissant l'allié cible, guérit également les alliés voisins de [64ffff]25%[-] de la quantité de guérison.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/1.png"
+    },
+    "2": {
+      "name": "Bénédiction de Lumière",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Crée un bouclier sur le [64ffff]4[-] alliés avec les plus hauts DEG infligés pour [64ffff]20 sec[-] qui absorbe [ffc800]1229*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+779% de l'ATQ[-] DEG et augmente Taux de récupération de [64ff64]17%[-] et Résistance aux contrôles de [64ff64]240[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/2.png"
+    },
+    "3": {
+      "name": "Vengeance Céleste",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Inflige [ffc800] 486*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+308% of ATQ [-] DEG M [64ffff]6 fois [-] aux ennemis et aux ennemis voisins, et pour [64ffff]6 sec [-], inflige [fa96fa]Aveugle[-]. Cette compétence est appliquée avec [64ff64]450[-] supérieur Crit et [64ff64]70%[-] supérieur DEG Crit .\n\n[ffc800] Coefficient d'éveil ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/3.png"
+    },
+    "4": {
+      "name": "Grâce de la Déesse",
+      "cost": null,
+      "cooldown": "13",
+      "description": "alliés ayant le moins de PV actuels × [64ffff]4[-]: soins ([64ff64]3%[-] × PV max. de la cible) × [64ffff]10[-] (durée [64ffff]15[-] s). cible ([64ffff]18[-] s): toutes les défenses +[64ff64]100*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-], ennemis hors héros → dégâts subis de toutes sources −[64ff64]15%[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente Taux de récupération de [64ff64]10%[-].",
+      "III": "Augmente Taux de récupération de [64ff64]15%[-].",
+      "IV": "Augmente Taux de récupération de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente bouclier de [64ff64]10%[-].",
+      "III": "Augmente bouclier de [64ff64]15%[-].",
+      "IV": "Augmente bouclier de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente de [64ff64]10%[-] le bonus à toutes les DÉF.",
+      "III": "Augmente de [64ff64]15%[-] le bonus à toutes les DÉF.",
+      "IV": "Augmente de [64ff64]25%[-] le bonus à toutes les DÉF."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM coûte augmente de 1000, mais le nombre cible change pour 2.",
+          "thumbnail": "heroes/Frey/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Les alliés guéris prennent 10% réduit DEG M pour 11 sec.",
+          "thumbnail": "heroes/Frey/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Quantité du bouclier augmente de 50%.",
+          "thumbnail": "heroes/Frey/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Réduit Temps de recharge de 1 sec.",
+          "thumbnail": "heroes/Frey/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Le coût PM est augmenté de 1000, mais DEG est augmenté de 87%.",
+          "thumbnail": "heroes/Frey/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Augmente Tous DEG reçus par la cible de 13% pour 12 sec.",
+          "thumbnail": "heroes/Frey/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Active également [Grâce de la Déesse] au début de chaque bataille.",
+          "thumbnail": "heroes/Frey/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Tous les DEG reçus par Frey sont réduits de 7%.",
+          "thumbnail": "heroes/Frey/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Résistance aux contrôles +180",
+        "thumbnail": "heroes/Frey/perks/light.png"
+      },
+      "dark": {
+        "effect": "Augmente Tous alliés ATQ par 7% des Frey Autres ATQ .",
+        "thumbnail": "heroes/Frey/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Rosmerta, l'Autorité de Dieu",
+    "description": "intervalle 8 s → alliés ayant le moins de PV actuels × 4: soins ({0}% × attaque). alliés (attaque la plus élevée) × 4: chance de critique +{1}, dégâts critiques +{2}% (13 s).",
+    "thumbnail": "heroes/Frey/uw.png",
+    "story": "Les anges forment la race la plus proche de Lua que toutes les autres. Un de ces anges de haut rang nommé Rosmerta donna son noyau aux humains appartenant à l'Église de Lua. Et l'énergie divine provenant de ce noyau servit à créer ce bâton sacré.",
+    "value": {
+      "0": {
+        "0": "80",
+        "1": "96",
+        "2": "112",
+        "3": "128",
+        "4": "144",
+        "5": "160"
+      },
+      "1": {
+        "0": "90",
+        "1": "108",
+        "2": "126",
+        "3": "144",
+        "4": "162",
+        "5": "180"
+      },
+      "2": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "19",
+        "4": "22",
+        "5": "24"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Œuf d'ange",
+      "description": "[Lumière Miraculeuse] Augmente le taux de récupération de 50% et immunise la cible contre les DEG pendant {0} sec.",
+      "thumbnail": "heroes/Frey/ut/1.png",
+      "story": "Trésor chéri par Frey.\nIl s'agit d'un orbe de cristal qu'elle trouva sous l'Arbre Monde lorsqu'elle était enfant. Elle le baptisa « œuf d'ange » en raison de son éclat qui évoquait les cheveux d'un ange, et elle ne s'en sépara jamais.",
+      "value": {
+        "0": {
+          "0": "1",
+          "1": "1.2",
+          "2": "1.4",
+          "3": "1.6",
+          "4": "1.8",
+          "5": "2"
+        }
+      }
+    },
+    "2": {
+      "name": "Médaille miraculeuse",
+      "description": "[Bénédiction de Lumière] · capacité du bouclier +50%. cible: mana +{0} (intervalle 1 s, durée 4 s).",
+      "thumbnail": "heroes/Frey/ut/2.png",
+      "story": "Médaille confectionnée par Yvonne, la sainte patronne des miracles, grâce à la révélation de la déesse. \nLa médaille miraculeuse est une relique sacrée renfermant la magie de la lumière. L’on raconte que la sainte patronne Yvonne a sauvé la ville contre les démons grâce à la bénédiction de la lumière décuplée par cette médaille.",
+      "value": {
+        "0": {
+          "0": "90",
+          "1": "108",
+          "2": "126",
+          "3": "144",
+          "4": "162",
+          "5": "180"
+        }
+      }
+    },
+    "3": {
+      "name": "Plume de l'arbitre oublié",
+      "description": "[Vengeance Céleste] Le nombre de cibles est changé en 2, et la durée des aveugles est augmentée de {0} sec.",
+      "thumbnail": "heroes/Frey/ut/3.png",
+      "story": "Plume de la Gardienne du soleil. Plume d’un ange ayant autrefois sauvé des gens en combattant des démons. Il laissa cette plume comme preuve de sa promesse de revenir un jour si jamais le monde sombrait dans le chaos. Une relique de l’Église de Lua invoquant les rayons sacrés du soleil pour aveugler l’ennemi.",
+      "value": {
+        "0": {
+          "0": "2.7",
+          "1": "3.2",
+          "2": "3.8",
+          "3": "4.3",
+          "4": "4.9",
+          "5": "5.4"
+        }
+      }
+    },
+    "4": {
+      "name": "L'avènement des anges",
+      "description": "[Grâce de la Déesse] Augmente ATQ de 15% et Taux de récupération de {0}% pour la durée.",
+      "thumbnail": "heroes/Frey/ut/4.png",
+      "story": "Un ancien livre de contes que possède Frey.\nC'est le tout premier livre de contes que Frey reçut étant enfant. Il narre une guerre entre anges et démons.\nFrey aime particulièrement la partie où les anges triomphent de tous les démons.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Rosmerta, l'Autorité de Dieu ([64ffff]12[-] s). intervalle 1 s → alliés ayant le moins de PV actuels × [64ffff]1[-]: soins [ffc800]70% × ATQ[-]. intervalle [64ffff]3[-] s → ennemis (attaque la plus élevée) + ennemis proches: dégâts magiques [ffc800]143% × ATQ[-], [fa96fa]Étourdissement[-] ([64ffff]1[-] s).",
+    "cooldown": "25",
+    "uses": "6",
+    "thumbnail": "heroes/Frey/sw.png",
+    "advancement": {
+      "1": "âme: durée +[64ffff]5[-] s.",
+      "2": "âme · en soignant un allié → cible: [fa96fa]Blocage[-] (toutes les attaques, [64ffff]0.4[-] s)."
+    },
+    "story": "Rosmerta était un ange qui avait aimé les mortels. Bien que sa puissance n'était pas à la hauteur de celle de Lua, sa volonté de protéger les êtres chers égalait presque à celle de la déesse.\n'Même si la déesse les abandonne, je veux les protéger. Peu importe si cela me conduit sur la voie qui aboutirait à nier ma propre existence...'\nLes heures que Frey avait passées en pensant à quelqu'un s'accumulèrent, jusqu'à ce que sa volonté, brisant le silence, s'envola en déployant ses ailes.\nUne lumière qui ressemble à celle de Lua, mais pas tout à fait.\nCependant, c'était une lumière aussi généreuse et aimable que celle de la déesse.\n\nSi Frey continue à prier pour l'amour, Rosmerta répondra toujours à son appel afin de la bénir et aussi les êtres chers à son cœur."
+  },
+  "splashart": "heroes/Frey/sa.png",
+  "costumes": "heroes/Frey/cos"
+}

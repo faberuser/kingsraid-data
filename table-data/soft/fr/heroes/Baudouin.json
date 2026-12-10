@@ -1,0 +1,227 @@
+{
+  "id": "Baudouin",
+  "profile": {
+    "name": "Baudouin",
+    "title": "Baudouin, Bandit sacré",
+    "class": "Priest",
+    "position": "Middle-100",
+    "attack_range": "2400",
+    "damage_type": "Magical",
+    "gender": "Homme",
+    "age": "28",
+    "height": "190",
+    "race": "Humain",
+    "constellation": "Layan la Justiciére",
+    "birth": {
+      "month": 9,
+      "day": 12,
+      "monthName": "Mois de la Vérité"
+    },
+    "like": "Lua",
+    "dislike": "Lua",
+    "story": "Baudouin est le prêtre le plus improbable de l'Église de Lua. En gros, c'est une tête brûlée. Depuis son enfance, il a toujours été considéré comme le mouton noir de la pieuse Église de Lua. Il a réussi à entrer à l'Église grâce au Haut Prêtre Berman, mais la vie religieuse ne lui convenait pas. Un jour, il décida tout de même d'abandonner son comportement déviant et commença à suivre la voie menant à la haute prêtrise.",
+    "thumbnail": "heroes/Baudouin/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Nova Sacrée",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Guérit l'allié avec le courant le plus bas PV et alliés voisins pour [ffc800]527*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 333% ATQ[-] PV, inflige [ffc800]189*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 119% ATQ[-] DEG M aux ennemis voisins, et réduit leurs Vitesse d'ATQ de [ff6464]14%[-] pour [64ffff]10 sec[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/1.png"
+    },
+    "2": {
+      "name": "Lance de Lumière",
+      "cost": "2",
+      "cooldown": "15",
+      "description": "Inflige [ffc800]605*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+383% de l'ATQ[-] DEG M à un ennemi, [fa96fa]Ça les frappe.[-], [fa96fa]racines[-] pour [64ffff]6.4 sec[-]et augmente Tous DEG reçus de [ff6464]20%[-] pour [64ffff]6.4 sec[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/2.png"
+    },
+    "3": {
+      "name": "Sanctuaire Sacré",
+      "cost": "1",
+      "cooldown": "40",
+      "description": "Accorde tous alliés [fa96fa]Invincibilité[-] pour [64ffff]7 sec[-] et restaure PV de [ffc800]43*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 26.8% ATQ[-] chaque [64ffff]1 sec[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/3.png"
+    },
+    "4": {
+      "name": "Formation de Dieu",
+      "cost": null,
+      "cooldown": null,
+      "description": "En attaque, a une chance [64ffff]20%[-] infliger [ffc800]491*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 308% de l'ATQ[-] DEG M à la cible et [fa96fa]stun[-] pour [64ffff]1.2sec[-]. Lorsque cet effet déclenche, ATQ augmente de [64ff64]5%[-], et cet effet empile jusqu'à [64ffff]5 fois[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG et le taux de guérison sont augmentés de [64ff64]10[-] %.",
+      "III": "DEG et le taux de guérison sont augmentés de [64ff64]15[-] %.",
+      "IV": "DEG et le taux de guérison sont augmentés de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Le taux de guérison est augmenté de [64ff64]10[-] %.",
+      "III": "Le taux de guérison est augmenté de [64ff64]15[-] %.",
+      "IV": "Augmente la vitesse d’attaque de la cible de [64ff64]25%[-] pendant toute la durée de l’effet."
+    },
+    "4": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "DEG et taux de guérison est augmenté de 40%.",
+          "thumbnail": "heroes/Baudouin/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Les ennemis frappés sont stupéfaits pour 1 sec.",
+          "thumbnail": "heroes/Baudouin/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "S'il n'y a que l'ennemi 1, DEG infligés est augmenté de 80%.",
+          "thumbnail": "heroes/Baudouin/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Le coût PM est augmenté de 1000, mais le nombre d'objectifs est augmenté de 1.",
+          "thumbnail": "heroes/Baudouin/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Baudouin/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "PM les coûts sont augmentés de 3000 et Invincibilité durée réduite de 3 sec, mais tous les alliés L'attaque est augmentée de 50% pour 10 sec et temps de recharge est réduit de 15 sec.",
+          "thumbnail": "heroes/Baudouin/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "La chance d'activation est augmentée de 10%.",
+          "thumbnail": "heroes/Baudouin/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Les piles d'augmentation maximale d'attaque sont augmentées de 5.",
+          "thumbnail": "heroes/Baudouin/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Résistance aux contrôles +180",
+        "thumbnail": "heroes/Baudouin/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Nova Sacrée] ou [Lance de Lumière] · à chaque coup au but → supplémentaire dégâts magiques (90% × attaque), temps de recharge restant −18%.",
+        "thumbnail": "heroes/Baudouin/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Genesis, l'Ancien et le Nouveau",
+    "description": "Pendant l’incantation de la compétence 1 / 3: lanceur · vitesse d’attaque +15%. Pendant l’incantation de la compétence 2: vitesse d’attaque +12.5%. À l’utilisation d’une compétence: tous les alliés · ATQ, DÉF magique: +{0}%. cumul maximal: 7.",
+    "thumbnail": "heroes/Baudouin/uw.png",
+    "story": "Même parmi les reliques sacrées accordées aux hauts prêtres de l'Église de Lua, le Genesis, Ancien et Nouveau est spécial. D'après la légende, ce livre, gardé durant des siècles par les grands prêtres de l'Église, fut écrit par Lua en personne. Iris, le grand prêtre actuel, en recevant une révélation, confia le livre à son beau-père, Berman. Plus tard, il fut offert à Baudouin lorsqu'il devint haut prêtre. On dit que cette relique divine offre une énergie infinie à son propriétaire, ainsi que la puissance nécessaire pour débloquer le vrai potentiel de ceux qui ont la foi.",
+    "value": {
+      "0": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Vieux saint Graal",
+      "description": "[Nova Sacrée] Réduit PM Coût de 1000 et augmente Taux de récupération de {0}%.",
+      "thumbnail": "heroes/Baudouin/ut/1.png",
+      "story": "Un Graal en bois qui porte l'effigie de la déesse Lua.\nQuand les gens ont appris l'existence de Lua, ils sculptèrent un Graal en son honneur. Lors de la chute de la civilisation du continent Orbis, il fut enseveli et la seule trace de son existence se résuma à quelques mentions dans les archives. Le jour où Baudouin se repentit de ses péchés et embrassa la vérité du livre saint, le vieux Graal apparut devant lui, brillant comme le soleil.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Dernier chapitre de la Bible",
+      "description": "[Lance de Lumière] Le lanceur est insensible aux effets de contrôle pendant l’incantation. Pendant 10 secondes, les dégâts de toutes sources subis par la cible augmentent de {0}% supplémentaires.",
+      "thumbnail": "heroes/Baudouin/ut/2.png",
+      "story": "Dernier chapitre de la légende, bien trop horrible pour figurer dans la Bible. \nIl traite de la lumière sacrée capable de pourfendre l’ennemi gagné par les plus grandes ténèbres.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "3": {
+      "name": "Vieux rosaire",
+      "description": "[Sanctuaire Sacré] Pendant la durée de la compétence, augmente l’ATQ de 25% et restaure {0} PM par seconde.",
+      "thumbnail": "heroes/Baudouin/ut/3.png",
+      "story": "Le rosaire que la sainte prêtresse Evelyn de l’Église de Lua porta jusqu’à sa mort. On dirait que la voix de Lua en personne s’entend dans le rosaire, priant pour que le monde ne s’écroule pas. Une sainteté indéniable engouffre le corps et maximise les pouvoirs de Baudouin.",
+      "value": {
+        "0": {
+          "0": "75",
+          "1": "90",
+          "2": "105",
+          "3": "120",
+          "4": "135",
+          "5": "150"
+        }
+      }
+    },
+    "4": {
+      "name": "Journal calciné",
+      "description": "[Formation de Dieu] Augmente la durée Étourdissement par {0} sec et augmente tous DEG reçus par la cible 13% pour 5 sec.",
+      "thumbnail": "heroes/Baudouin/ut/4.png",
+      "story": "Le dernier journal d'un grand professeur.\nIl contient les détails du traitement qu'administrait le prêtre Berman aux patients atteints de la peste sombre et le récit de son propre combat contre la maladie.\nBaudouin réussit à le sauver des flammes lorsque les affaires du professeur furent brûlées après sa mort. Puis il le retranscrivit avec l'aide de Leo et l'appela le Journal de Berman, qui fut d'une aide précieuse dans le traitement contre la peste sombre.\nBaudouin conserve précieusement le journal d'origine, qui lui rappelle la détermination de son professeur.",
+      "value": {
+        "0": {
+          "0": "0.65",
+          "1": "0.78",
+          "2": "0.91",
+          "3": "1.04",
+          "4": "1.17",
+          "5": "1.3"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Genesis, l'Ancien et le Nouveau ([64ffff]10[-] s). attaque normale: ennemis × [64ffff]2[-]. intervalle [64ffff]2[-] s → tous les alliés: soins [ffc800]65% × ATQ[-], dissipe les effets négatifs. ces soins ne peuvent pas être critiques.",
+    "cooldown": "22",
+    "uses": "5",
+    "thumbnail": "heroes/Baudouin/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Réduit Tous les DEG que tous les alliés prennent de 4% et augmente leur Taux de récupération de 6% pour la durée de la compétence."
+    },
+    "story": "- Pas de doute, ce livre est ennuyeux.\nEn se disant cela, Baudouin referma le livre avant d'y poser la tête et s'apprêta à dormir. À cet instant, le livre se mit à briller d'une lumière intense, ce qui fit sursauter Baudouin, le faisant tomber à la renverse. Le livre s'ouvrit tout seul et les pages se mirent à tourner d'une vitesse rapide. Lorsqu'elles s'arrêtèrent, un vieil homme apparut dans une lueur éblouissante. Baudouin le considéra d'un air hébété.\n- Petit insolent ! Je ne peux plus te laisser faire ! À cause de ton pouvoir sacré appréciable et de tes talents innés, j'avais pourtant pensé à t'aider à prog...\n- Euh... Qui êtes-vous, papi... ?\n- Quoi ? Tu ignores encore le nom du livre qui t'a permis à progresser ! Je m'appelle Genesis ! Je suis l'incarnation du livre que tu as reçu de ton père adoptif !"
+  },
+  "splashart": "heroes/Baudouin/sa.png",
+  "costumes": "heroes/Baudouin/cos"
+}

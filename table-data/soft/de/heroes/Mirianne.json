@@ -1,0 +1,235 @@
+{
+  "id": "Mirianne",
+  "profile": {
+    "name": "Mirianne",
+    "title": "Zofe der Blauen Mirianne",
+    "class": "Assassin",
+    "position": "Middle-500",
+    "attack_range": "6500",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "12 (Körperliches Alter: 18)",
+    "height": "162",
+    "race": "Halbelfen",
+    "constellation": "Asiphia, die Herrscherin",
+    "birth": {
+      "month": 10,
+      "day": 5,
+      "monthName": "Monat der Freundschaft"
+    },
+    "like": "Sonia und alle anderen im Waisenhaus",
+    "dislike": "Insekten mit vielen Beinen",
+    "story": "Sie ist Sonias Magd und enge Freundin aus dem Waisenhaus. Als ihr Dorf, in dem Menschen und Elfen lebten, von den Dämonen angegriffen wurde, konnte sie als einzige überleben. Ricardo fand sie und nahm sie mit in sein Waisenhaus. Aus unbekannten Gründen begann sie im Alter von sechs Jahren plötzlich explosionsartig zu wachsen. Nun gleicht ihr Körper jenem einer 18-jährigen, doch ihr Verstand ist immer noch der eines Kindes. Sie ist rein und übertrieben fromm. Diese Eigenschaften hängen möglicherweise mit dem Verlust ihrer Kindheitserinnerungen zusammen.",
+    "thumbnail": "heroes/Mirianne/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Zielerfassung",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Greift den Feind mit dem niedrigsten Mag. VERT [64ffff]3 Mal[-], verursacht dabei [ffc800]209*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 132% des ANG[-] Mag. Schaden und [fa96fa]Betäubung[-] sie für [64ffff]0.6 Sek[-]Wenn das Ziel unterschritten ist [fa96fa][Zielerfassung][-], verursacht zusätzlichen [ffc800]126*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 79% des ANG[-] Mag. Schaden Der Endtreffer bringt [fa96fa][Zielerfassung][-] über den Feind für [64ffff]10 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/1.png"
+    },
+    "2": {
+      "name": "Bändigen und Beschützen",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Ziel und Gegner in seiner Nähe: [ffc800]383*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+242% × ANG[-] magischer Schaden, [fa96fa]Betäubung[-] ([64ffff]1.2[-] Sek.). Wechselt dann zum anderen Verbündeten mit dem höchsten verursachten Schaden. Anwender + dieser Verbündete: [fa96fa]Schild[-] ([ffc800]484*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+306% × ANG[-], [64ffff]6[-] Sek.), Kontrollresistenz +[64ff64]60%[-]. Ohne Verbündete wird dieser Effekt nicht ausgelöst.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/2.png"
+    },
+    "3": {
+      "name": "Auslöschung",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Bewegen Sie sich zum Feind mit der niedrigsten Strömung TP, verursacht dabei [ffc800]1092*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 692% des ANG[-] Mag. Schaden Dann kehrt er zum entferntesten Verbündeten zurück. Wenn das Ziel kein Held ist, verursacht zusätzlichen [ffc800]1638*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 1038% des ANG[-] Mag. Schaden Wenn das Ziel durch diese Fertigkeit getötet wird oder ein Boss ist, verwendet [fa96fa][Bändigen und Beschützen][-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/3.png"
+    },
+    "4": {
+      "name": "Ziel ausgelöscht",
+      "cost": null,
+      "cooldown": null,
+      "description": "Wenn es einen Feind unter [fa96fa][Zielerfassung][-], erhöht Absolut ANG um [64ff64]245*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] und alle Fähigkeiten priorisieren Feinde unter [fa96fa][Zielerfassung][-]Wenn ein Feind unter [fa96fa][Zielerfassung][-] Würfel, verursacht Ein weiterer Feind mit dem niedrigsten Mag. VERT mit [fa96fa][Zielerfassung][-] für [64ffff]10 Sek[-].\n\n[fa96fa][Zielerfassung]:[-] Erhöht erlittener Mag. Schaden um [ff6464]20%[-] Dieser Effekt kann nicht entfernt werden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Schaden und Shield sind erhöht um [64ff64]10[-] %.",
+      "III": "Schaden und Shield sind erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden und Shield sind erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "ANG Boost wird erhöht um [64ff64]10[-] %.",
+      "III": "ANG Boost wird erhöht um [64ff64]15[-] %.",
+      "IV": "ANG Boost wird erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es 1 Feind gibt, wird Schaden um 80% verstärkt.",
+          "thumbnail": "heroes/Mirianne/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Betäubung Dauer erhöht um 1 Sek.",
+          "thumbnail": "heroes/Mirianne/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Erlangen Sie Massenkontrolle Immunität, während Sie diese Fertigkeit verwenden.",
+          "thumbnail": "heroes/Mirianne/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Betäubung Dauer erhöht um 2 Sek.",
+          "thumbnail": "heroes/Mirianne/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Zerstreut das Ziel positive Effekte und fügt Betäubung für 1 Sek zu.",
+          "thumbnail": "heroes/Mirianne/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Schaden erhöht um 50%.",
+          "thumbnail": "heroes/Mirianne/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Wenn ein Gegner von 'Target Lock On' betroffen ist, wird Krit. Chance erhöht um 300.",
+          "thumbnail": "heroes/Mirianne/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Wenn ein Gegner von 'Target Lock On' betroffen ist, wird Schaden genommen um 12% reduziert.",
+          "thumbnail": "heroes/Mirianne/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Mirianne/perks/light.png"
+      },
+      "dark": {
+        "effect": "Beim Töten eines Feindes, verringert die Abklingzeit aller eigenen Fähigkeiten um 25% und gewinnt 416 Mana.",
+        "thumbnail": "heroes/Mirianne/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Endlose Beschleunigung, Riventina",
+    "description": "Beim Angriff auf einen Gegner, der von 'Target Lock On' betroffen ist, verursacht zusätzlichen Mag. Schaden gleich {0}% des ANG und erhöht ANG-GESCHW. um 1%. ANG-GESCHW. stapelt sich bis zu {1} Mal, und dieser Effekt kann nur einmal pro 1 Sek auslösen.",
+    "thumbnail": "heroes/Mirianne/uw.png",
+    "story": "Ein magischer Ausrüstungsgegenstand, der von Sonia, der Erzmagierin von Blau erschaffen wurde. Er ist mit Magie verzaubert, die es ihm erlaubt, enorme Geschwindigkeiten zu erreichen. Außerdem ist er mit einem speziellen Zauber ausgestattet, der ihn nach dem Wurf stets in die Hände seines Besitzers zurückkehren lässt. Sonia hätte Mirianne, die wie eine Schwester für sie ist, nicht besser beschenken können. Mit anderen Worten handelt es sich dabei um eine Liebesbekundung, die nur Mirianne gilt.",
+    "value": {
+      "0": {
+        "0": "302",
+        "1": "363",
+        "2": "423",
+        "3": "484",
+        "4": "544",
+        "5": "605"
+      },
+      "1": {
+        "0": "20",
+        "1": "24",
+        "2": "28",
+        "3": "32",
+        "4": "36",
+        "5": "40"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Anstrengungszeugnis",
+      "description": "[Zielerfassung] Erhöht Schaden um {0}% und verringert das Ziel M.Crit Resist um 160 für 10 Sek.",
+      "thumbnail": "heroes/Mirianne/ut/1.png",
+      "story": "Ein Wurfdolch, der von Ricardo hergestellt wurde. Mirianne hat ihn zu Übungszwecken verwendet.\nMirianne war die einzige Überlebende eines Dorfes, in dem Elfen und Menschen zusammenlebten. Als Ricardo sie zu einem Waisenhaus brachte, befürchtete er, dass sie ihr Herz verschließen würde, sobald sie herausfindet, dass sie sich von den anderen Stadtbewohnern unterscheidet. Sonia, die Orvelia besuchte, teilte seine Sorge. Er bat Sonia, sich um das kleine Mädchen zu kümmern, und schenkte ihr diesen Übungsdolch, um sich auf ihre Reise vorzubereiten.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Zwillingsring der sofortigen Teleportation",
+      "description": "[Bändigen und Beschützen] Verringert Mana Kosten um 1000, und auf Kritischer Treffer, erholt {0} Mana.",
+      "thumbnail": "heroes/Mirianne/ut/2.png",
+      "story": "Ring, den Mirianne im „Sehr Unglaublichen Magischen Spielzeugladen“ in Orvel kaufte. Sie gravierte ihren und Sonias Namen in den Ring. Die beiden bilden ein Paar, das es ihnen erlaubt, sich einmal am Tag zum jeweils anderen zu teleportieren. Sonia benutzt ihn jedoch nicht, da dies recht beschwerlich ist ...\nDer Ring mag zwar nur ein Spielzeug sein, aber Mirianne ist froh, dass es noch eine Möglichkeit gibt, Sonia zu beschützen.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    },
+    "3": {
+      "name": "Magisches Blitzpulver",
+      "description": "[Auslöschung] Erhöht Schaden um 50%, und auf Kritischer Treffer, erhöht eigene ANG um {0}% für 14 Sek.",
+      "thumbnail": "heroes/Mirianne/ut/3.png",
+      "story": "Eine Sammlung wunderschönen Materials, das im Innern von Sonias Kristallkugel wie Sterne verstreut ist. Mirianne sammelte das Pulver, um einen Streich zu spielen, aber es ist so mächtig, dass es als Mordwerkzeug genutzt wird.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Geburt eines Wunders",
+      "description": "[Ziel ausgelöscht] Erhöht ANG Boost um 50%, und jeder 5 Sek, betäubt Feinde unter 'Target Lock On' für {0} Sek.",
+      "thumbnail": "heroes/Mirianne/ut/4.png",
+      "story": "Eine Blätterhalskette, die Miriannes Mutter zur Feier ihrer Geburt angefertigt hat.\nIhre Mutter hoffte, dass ihre Tochter in Ella unbeschadet aufwachsen würde, und verzierte den hölzernen Anhänger mit einem elfischen Glücksjuwel.\nDas Schicksal hatte jedoch andere Pläne und Ella wurde von dämonischen Kreaturen angegriffen. Miriannes Mutter starb, übertrug dabei jedoch ihre Liebe in die Halskette.\nDie Halskette beschützte Mirianne, bis sie von Ricardo gefunden wurde, und zerfiel danach zu Staub.\nRicardo hatte Mitleid mit Mirianne, weil sie die Einzige war, die den Angriff auf Ella überlebte.\nEin paar Jahre später bat er Loman, eine ähnliche Halskette anzufertigen, und gab sie Mirianne.",
+      "value": {
+        "0": {
+          "0": "0.75",
+          "1": "0.9",
+          "2": "1.05",
+          "3": "1.2",
+          "4": "1.35",
+          "5": "1.5"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Endlose Beschleunigung, Riventina → [Blitzschwertformation] (10 Sek.). Gegner (Ziele mit der niedrigsten magischen Verteidigung): magischer Schaden (392% × Angriff), [Ziel] (gleiche Dauer) → erlittener magischer Schaden +18%.\n\n[Blitzschwertformation] · Intervall 3 Sek. → Gegner (Ziele mit der niedrigsten magischen Verteidigung): magischer Schaden (392% × Angriff), Betäubung (0.2 Sek.).",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Mirianne/sw.png",
+    "advancement": {
+      "1": "während der Wirkung · Mirianne: kritischer Schaden +72%, Genauigkeit +300.",
+      "2": "Für die Dauer, erhöht [Auslöschung] Schaden um 50%."
+    },
+    "story": "Die Zauberwaffe Riventina, die Sonia für Mirianne gemacht hat.\nAls sie Riventina die Macht des Donners gab,\nist auch das Vaikal, das in ihr steckt, auf die neue Waffe übertragen worden.\n\nNach und nach erlebte, lernte und fühlte Mirianne eine Menge Dinge,\nund das Donnerfragment in ihrem Dolch ist mit ihr gewachsen.\nMit ihrer Emotionen, Erfahrungen und ihrem Leben veränderte sich das Erscheinungsbild.\n\nWenn sie reiste, um sich an ihre verlorenen Erinnerungen zu erinnern,\nwenn sie einen Albtraum hatte und nicht mehr schlafen konnte,\nwenn sie ihre Tränen mit einem Lächeln verbarg.\nDas Donnerfragment beobachtete sie und war bei ihr.\nSie wartet auf den Tag, an dem sie mächtiger wird und sie beschützen kann ..."
+  },
+  "splashart": "heroes/Mirianne/sa.png",
+  "costumes": "heroes/Mirianne/cos"
+}

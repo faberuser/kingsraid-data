@@ -1,0 +1,243 @@
+{
+  "id": "Cleo",
+  "profile": {
+    "name": "Cleo",
+    "title": "Cleo, Mage du Purgatoire",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "300",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "17",
+    "height": "156",
+    "race": "Humain",
+    "constellation": "Kandala le Conquérant",
+    "birth": {
+      "month": 8,
+      "day": 1,
+      "monthName": "Mois de la Vitalité"
+    },
+    "like": "Le feu de camp, les oreillers (?)",
+    "dislike": "Les machines",
+    "story": "Les premiers souvenirs de Cleo remontent à la Tour du Sage. Orpheline élevée par Dominiks le Grand Sage, elle est à la fois une mage de génie et une fauteuse de troubles. Son incapacité à contrôler son propre pouvoir l'a souvent plongé dans le pétrin, notamment lorsqu'elle détruisit en partie la Tour Rouge, sa propre résidence. Cependant, elle s'est trouvée mise à l'écart de ses pairs, car le Grand Sage ne se fâchait jamais après elle. Cela a fait d'elle une fille égocentrique et irréfléchie. Néanmoins, au fond de son cœur, elle reste une petite fille bienveillante qui craint d'être rejetée par les autres.",
+    "thumbnail": "heroes/Cleo/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pointe de Feu",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Inflige [ffc800]110*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+69% de l'ATQ[-] de dégâts magiques [64ffff]5 fois[-] à un ennemi aléatoire. Le dernier coup [fa96fa]étourdit[-] la cible pendant [64ffff]1 s[-].\nUn coup critique rend [64ff64]100[-] PM. Les ennemis autres que les héros subissent [ffc800]11.2% de l'ATQ[-] de dégâts magiques supplémentaires par charge de [fa96fa][Braise][-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/1.png"
+    },
+    "2": {
+      "name": "Boule de Feu",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "ennemis dans la zone: dégâts magiques [ffc800]597*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+378% × ATQ[-], [fa96fa]Étourdissement[-] ([64ffff]1.5[-] s). ennemis hors héros: dégâts magiques [ffc800]1113*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+705% × ATQ[-] + ([ffc800]57% × ATQ[-] par cumul [fa96fa][Braise][-]).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/2.png"
+    },
+    "3": {
+      "name": "Pluie de Feu",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Inflige [ffc800]207*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+131% de l'ATQ[-] DEG M à tous les ennemis [64ffff]5 fois[-]. Cette attaque inflige [64ff64]121%[-] augmenté DEG Crit. ennemis non-héros prendre un supplément DEG M égale à [ffc800]10% de l'ATQ[-] par [fa96fa][Braise][-] pile.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/3.png"
+    },
+    "4": {
+      "name": "Diffusion de Flammes",
+      "cost": null,
+      "cooldown": null,
+      "description": "Les attaques de compétence active appliquent une charge de [fa96fa][Braise][-] à la cible. Attaquer un ennemi qui cumule au moins 10 charges de [fa96fa][Braise][-] rend [64ff64]50[-] PM.\n\n[fa96fa][Braise][-] : inflige [ffc800]49*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+30.8% de l'ATQ[-] de dégâts magiques toutes les [64ffff]1 s[-] pendant [64ffff]20 s[-]. Se cumule jusqu’à [64ffff]10 fois[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Quand il y a des ennemis 5 ou plus, les dommages sont réduits de 50%, mais tous les ennemis sont attaqués.",
+          "thumbnail": "heroes/Cleo/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "PM coûte augmente de 1000, mais endommage augmente de 100%.",
+          "thumbnail": "heroes/Cleo/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Lorsque vous frappez un ennemi avec 10 ou plusieurs piles [Braise], augmente la cible DEG M reçus de 20% pour 5 sec.",
+          "thumbnail": "heroes/Cleo/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Temps de recharge est réduit de 10% par tir ennemi.",
+          "thumbnail": "heroes/Cleo/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Dommages augmente de 50%.",
+          "thumbnail": "heroes/Cleo/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "ennemis ≥ 5 → coût en mana −2000 (10.5 s). intervalle minimal entre activations: 10 s.",
+          "thumbnail": "heroes/Cleo/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Chaque [Braise] empile augmente la cible DEG M reçus de 1%.",
+          "thumbnail": "heroes/Cleo/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Toutes les 10 s, étourdit pendant 1 s les ennemis affectés par [Braise]. Si la cible cumule au moins 10 charges de [Braise], l’étourdissement dure 1,5 s.",
+          "thumbnail": "heroes/Cleo/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Crit +110",
+        "thumbnail": "heroes/Cleo/perks/light.png"
+      },
+      "dark": {
+        "effect": "Applique la pile 1 de [Braise] à tous les ennemis non-héros 1 sec et inflige supplémentaires DEG M équivalents à 4.7% de l'ATQ par pile [Braise].",
+        "thumbnail": "heroes/Cleo/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Flenos, la Flamme primitive",
+    "description": "Augmente Crit de {0}, DEG Crit de {1}%, et le nombre max de piles [Braise] de {2}.",
+    "thumbnail": "heroes/Cleo/uw.png",
+    "story": "L'essence de la Première Flamme du monde. Le seigneur des Élementaires de Feu offrit cette gemme magnifique à un Humain qui était entré en contact avec lui. Au fil du temps, elle finit entre les mains d'un archimage, qui l'inséra au sein de son bâton. Plus tard, l'archimage offrit le bâton à son précieux disciple.",
+    "value": {
+      "0": {
+        "0": "42",
+        "1": "50",
+        "2": "59",
+        "3": "67",
+        "4": "76",
+        "5": "84"
+      },
+      "1": {
+        "0": "10",
+        "1": "12",
+        "2": "14",
+        "3": "16",
+        "4": "18",
+        "5": "20"
+      },
+      "2": {
+        "0": "3",
+        "1": "4",
+        "2": "4",
+        "3": "5",
+        "4": "5",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Lanterne de phénix",
+      "description": "[Pointe de Feu] Sur un Coup critique, empêche la cible de recevoir des effets bénéfiques pour 1 sec et réduit la cible PM de {0}. L'effet de réduction PM est doublé contre les héros.",
+      "thumbnail": "heroes/Cleo/ut/1.png",
+      "story": "Une lanterne magique provenant de la Tour du sage.\nLa première flamme de la Tour du sage, tirée du phénix qui jamais ne s'éteint, est enfermée à l'intérieur. Dominic en a toujours pris grand soin, car les phénix sont à présent menacés, mais Cleo, insouciante, s'en sert pour améliorer son sort Pointe de feu, malgré les mises en garde de son maître.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "2": {
+      "name": "Élixir de Flamel",
+      "description": "[Boule de feu] Augmente DEG de {0}% et augmente Étourdissement durée de 1.25 sec.",
+      "thumbnail": "heroes/Cleo/ut/2.png",
+      "story": "Élixir obtenu par Flamel, l’alchimiste de feu, en condensant des essences de flamme.\nTous les mages du monde envient le feu de Flamel, qui brûle sans interruption. L’essence de flamme qu’il a obtenue grâce aux salamandres du volcan Dragia décuple les effets de Boule de Feu.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Parchemin d'enfer brûlant",
+      "description": "[Pluie de Feu] Augmente les dégâts de {0}%. Un coup critique contre un ennemi qui cumule au moins 5 charges de Braise réduit le temps de recharge restant de 3%.",
+      "thumbnail": "heroes/Cleo/ut/3.png",
+      "story": "Un parchemin rédigé par une mage de feu connue sous le nom de Déesse du Feu. Un parchemin laissé par la grande Archimage du Feu d’Orvelia, Vesta, lorsqu’elle était à la Tour des Sages. Il est très puissant, mais demande beaucoup de mana. Cleo prit le Parchemin d’enfer brûlant dans la Tour des Sages, alors que c’est un parchemin interdit. Elle l’utilise désormais pour améliorer sa Pluie de Feu.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Initiation aux sorts de sorcière rouge",
+      "description": "[Diffusion de Flammes] Augmente Ember DEG de {0}% et rend Ember incapable d'être dissipé.",
+      "thumbnail": "heroes/Cleo/ut/4.png",
+      "story": "Un grimoire détaillant comment utiliser la magie de feu pour la Sorcière Rouge.\nLa plupart des mages jugent ce livre tabou, car la puissance destructrice des sorts qu'il contient peut faire sombrer la personne qui s'en sert dans la folie. Cependant, cela ne l'empêche pas de circuler secrètement au sein de l'empire.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]6[-] fois.",
+    "description": "Invoque l'âme de Flenos, la Flamme primitive, infligeant [64ff64]148% de l'ATQ[-] + [fa96fa][Braise][-] piles × [ffc800]11.9% de l'ATQ[-] DEG M à [64ffff]5[-] ennemis. Quand cette compétence inflige DEG, augmente Pénétration DEF de [64ff64]33[-] pour [64ffff]60[-] sec. Cet effet empile jusqu'à [64ffff]20[-] fois.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Cleo/sw.png",
+    "advancement": {
+      "1": "Augmente DEG de 111%.",
+      "2": "En outre augmente ATQ de 2% par charge."
+    },
+    "story": "La flamme contenue dans Flenos était arrogante. Cleo pouvait lui résister grâce à sa résistance contre le feu, mais courrait le risque d'être blessée par cette flamme. Elle le savait, mais faisait semblant de l'ignorer. Car elle avait l'assurance de faire sienne cette flamme, mais également une infime crainte.\nPourtant, lorsque son arrogance buta contre le mur de la réalité, Cleo considéra avec humilité la flamme de son for intérieur. Elle voulait accepter pleinement cette flamme féroce dont elle avait usé de façon démesurée. À cet instant, Flenos se matérialisa devant elle. Comme pour signifier qu'elle était émerveillée par sa volonté, elle prit l'apparence d'un être qui lui était cher..."
+  },
+  "splashart": "heroes/Cleo/sa.png",
+  "costumes": "heroes/Cleo/cos"
+}

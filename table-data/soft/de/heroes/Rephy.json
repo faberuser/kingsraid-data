@@ -1,0 +1,235 @@
+{
+  "id": "Rephy",
+  "profile": {
+    "name": "Rephy",
+    "title": "Führer der Seelen Rephy",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "1600",
+    "damage_type": "Magical",
+    "gender": "Männlich",
+    "age": "14",
+    "height": "110",
+    "race": "Tamia",
+    "constellation": "Asiphia, die Herrscherin",
+    "birth": {
+      "month": 10,
+      "day": 16,
+      "monthName": "Monat der Freundschaft"
+    },
+    "like": "Seelen; gütige Leute",
+    "dislike": "Anderen Schaden zuzufügen",
+    "story": "Dieser reine und gutherzige Tamian-Seelenführer kann mit den Toten kommunizieren. Das Volk der Tamian lebt im Einklang mit der Natur und verfügt über die Fähigkeit, ihren Verlauf zu deuten und die Seelen der Toten zu führen. Selbst für einen Tamian ist Rephy ein außerordentlicher Seelenführer. Er geleitet die Seelen der im Wald verstorbenen, hilft ihnen beim Übergang und beschützt sie vor dem Bösen. Er ist der fähigste der Tamian, wenn es darum geht, die Sterne zu deuten, die Seelen der Toten zu befrieden und sie angemessen ins Jenseits zu führen.",
+    "thumbnail": "heroes/Rephy/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Seelenheilung",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Restauriert TP der 4 Verbündeten mit dem niedrigsten TP um [ffc800]6.2%[-] der Max. TP und stellt zusätzlich [ffc800]57*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 36% ANG[-] TP jedes [64ffff]1Sek[-] für [64ffff]10Sek[-] wieder her. Dieser Effekt kann nicht entfernt werden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/1.png"
+    },
+    "2": {
+      "name": "Errettung",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Entfernt alle negative Effekte von allen Verbündeten und erhöht Ihr Absolutes Mag. VERT um [64ff64]116*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] für [64ffff]17 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/2.png"
+    },
+    "3": {
+      "name": "Seelensturm",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]92*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+58% ANG[-] Mag. Schaden Gegner in Reichweite [64ffff]10 Zeit[-], und verringert von ANG-GESCHW. um [ff6464]55%[-] für [64ffff]10Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/3.png"
+    },
+    "4": {
+      "name": "Spirituelle Anpassung",
+      "cost": null,
+      "cooldown": "8",
+      "description": "Stellt alle [64ffff]8 Sek.[-] bei [64ffff]1[-] Verbündeten mit den niedrigsten LP [64ffff]1500[-] Mana und [ffc800]1296*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 821% ANG[-] LP wieder her und erhöht dessen absolute physische Verteidigung für [64ffff]13 Sek.[-] um [64ff64]320*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rephy/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Heilungsrate um [64ff64]10%[-].",
+      "III": "Erhöht Heilungsrate um [64ff64]15%[-].",
+      "IV": "Erhöht Mana-Regeneration pro Sekunde des Ziels um [64ff64]15%[-]."
+    },
+    "2": {
+      "II": "Erhöht Mag. VERT Boost um [64ff64]10%[-].",
+      "III": "Erhöht Mag. VERT Boost um [64ff64]15%[-].",
+      "IV": "Erhöht Massenkontroll-Widerstand um [64ffff]120[-] für [64ff64]17[-] Sek."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Verringert das Ziel Mana um [ff6464]200[-]."
+    },
+    "4": {
+      "II": "Erhöht Heilungsrate um [64ff64]10%[-].",
+      "III": "Erhöht Heilungsrate um [64ff64]15%[-].",
+      "IV": "Erhöht die Menge des wiederhergestellten Manas um [64ff64]500[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000, und der Effekt gilt nun für alle Verbündeten.",
+          "thumbnail": "heroes/Rephy/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Jedes Mal, wenn Sie heilen, hat eine 20% Chance, eine schädliche Wirkung zu entfernen.",
+          "thumbnail": "heroes/Rephy/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Rephy/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Magic Defense zusätzlich erhöht um 10%.",
+          "thumbnail": "heroes/Rephy/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Erhöht das Ziel Mag. Schaden genommen um 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Erhöht das Ziel Körp. Schaden genommen um 20%.",
+          "thumbnail": "heroes/Rephy/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Abklingzeit ist reduziert um 2 Sek.",
+          "thumbnail": "heroes/Rephy/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Zusätzlich stellt 500 Mana zu den 2 Verbündeten mit dem höchsten Angriff wieder her.",
+          "thumbnail": "heroes/Rephy/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Massenkontroll-Widerstand +180",
+        "thumbnail": "heroes/Rephy/perks/light.png"
+      },
+      "dark": {
+        "effect": "Die Mana-Wiederherstellung aller Verbündeten pro Sekunde erhöht um 8%, und Ihre Abklingzeit aller Fähigkeiten ist reduziert um 4%.",
+        "thumbnail": "heroes/Rephy/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Lampe Gottes, Kurulati",
+    "description": "Alle 20 Sek.: Verbündete mit den niedrigsten aktuellen LP (2) → Geisterform ({0} Sek.). Geisterform: Immunität gegen physischen Schaden, Mana-Regeneration pro Sekunde +{1}%.",
+    "thumbnail": "heroes/Rephy/uw.png",
+    "story": "Es ist die Pflicht einer Seelenführerin, die verlorenen Seelen zurück auf den richtigen Pfad zu geleiten, und ihnen beim Übergang ins Jenseits zur Seite zu stehen. Diese Lampe, erleuchtet von einer geheimnisvollen Kugel, die vor langer Zeit von einem Drachen aus einem weit entfernten Land erschaffen wurde, ist ein Schatz der Tamian. Der Kern der Kugel erlaubt Seelen in der Nähe, sich zu materialisieren, wodurch ihr Besitzer direkt mit ihnen kommunizieren kann. Insofern ist sie das optimale Werkzeug für eine Seelenführerin. Tamian-Häuptlinge verwendeten diese Reliquie seit Generationen, um damit die heiligen Pflichten einer Seelenführerin zu verrichten. Jetzt, wo die Welt von großer Gefahr bedroht wird, ging die Lampe an Rephy, der mächtigsten Seelenführerin von allen.",
+    "value": {
+      "0": {
+        "0": "4.5",
+        "1": "5.4",
+        "2": "6.3",
+        "3": "7.2",
+        "4": "8.1",
+        "5": "9"
+      },
+      "1": {
+        "0": "10.5",
+        "1": "12.6",
+        "2": "14.7",
+        "3": "16.8",
+        "4": "18.9",
+        "5": "21"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Melodie eines Blauen Sterns",
+      "description": "[Seelenheilung] · Heilung +{0}%. Ziel: Kontrollgenauigkeit +250 (5 Sek.).",
+      "thumbnail": "heroes/Rephy/ut/1.png",
+      "story": "Eine kleine Spieldose, die die Stimme von Asiphia, der Königin des Blauen Sterns, beinhaltet. Rephy öffnet sie, wenn er Seelen führt.\nDie Seelen, die zum Garten der Ruhe unterwegs sind, erhalten den Segen des Blauen Sterns, indem sie dem Gesang von Asiphia lauschen.\nWenn Asiphias Stimme erklingt, kann weder Dunkelheit noch Verderbnis den Seelen etwas anhaben.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Saat der Geburt",
+      "description": "[Errettung] Erhöht den Bonus auf Magieverteidigung um 50% und verkürzt die Abklingzeit um {0} Sekunden.",
+      "thumbnail": "heroes/Rephy/ut/2.png",
+      "story": "Eine Sammlung der Energie, die freigesetzt wird, wenn ein Leben geboren wird. Sie ist sehr warm und gütig, weshalb Seelen sie mögen. Rephy nutzt sie, um in einer Lampe ein Feuer zu entfachen, um die Kraft der Seelen zu nutzen. Wenn eine Saat in eine Lampe gesetzt wird, leuchtet sie hell, als wäre die Sonne neu geboren.",
+      "value": {
+        "0": {
+          "0": "1.8",
+          "1": "2.16",
+          "2": "2.52",
+          "3": "2.88",
+          "4": "3.24",
+          "5": "3.6"
+        }
+      }
+    },
+    "3": {
+      "name": "Seelenhafen",
+      "description": "[Seelensturm] Verringert Mana Kosten um 1000 und heilt alle Verbündeten TP um {0}% von Schaden.",
+      "thumbnail": "heroes/Rephy/ut/3.png",
+      "story": "Ein Ornament, das in grauer Vorzeit für Gedenkfeiern verstorbener Könige benutzt wurde. In dem grünen Juwel befindet sich eine kristallisierte Träne des mythischen Wesens, das Menschen in den Tod führt. Es wird als Ruhestätte verwendet, um der Leere innerhalb von Seelen Trost zu spenden.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Blauer-Stern-Süßigkeit",
+      "description": "[Spirituelle Anpassung] Erhöht die Heilungsmenge durch 50% und erhöht das Ziel ANG durch {0}% für 4 Sek.",
+      "thumbnail": "heroes/Rephy/ut/4.png",
+      "story": "Eine Spezialität der Stadt der Lampenhüter.\nDiese Süßigkeit in Form eines Sterns ist Rephys Lieblingssnack.\nSie besteht aus „Wachrüttelblatt“, einem blauen Kraut, das nur in der Stadt der Lampenhüter wächst. Jedes Mal wenn Rephy die Stadt verlässt, gibt ihm das Oberhaupt der Stadt etwas davon mit.",
+      "value": {
+        "0": {
+          "0": "32",
+          "1": "38",
+          "2": "45",
+          "3": "51",
+          "4": "58",
+          "5": "64"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Lampe Gottes, Kurulati ([64ffff]10[-] Sek.). alle Verbündeten: Angriffsgeschwindigkeit +[64ff64]16%[-], Manaregeneration pro Sekunde +[64ff64]27%[-]. Intervall [64ffff]3[-] Sek. → zufälliger Gegner × 1: Halluzination, Genauigkeit −[ff6464]363[-] ([64ffff]3[-] Sek.).",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Rephy/sw.png",
+    "advancement": {
+      "1": "Halluzination → Gegner × 2: Mana −235.",
+      "2": "bei Einsatz → Verbündete × 2: Geisterform."
+    },
+    "story": "Der Tamian-Stamm hat die Führer vieler Seelen hervorgebracht. Und die Führer werden die Seelen mit der Lampe Kurulati geführt, die in Tamian-Stamm überliefert wird. Ab hier folgt die Geschichte, die Rephy vom Häutpling hörte. Sowohl die Führer als auch die Häuptlinge wussten nicht, dass sich die Erinnerungen vieler Führer in Kurulati ansammeln. Dies galt auch für  Rephy, der der Führer dieser Ära ist, aber er erkannte, dass es eine andere Stimme in der Stimme der Seelen gibt. Eine vertraute Stimme, auch wenn sie neu ist. Rephy hörte es sich sorgfältig an und erkannte, dass es ein Wesen ist, das aus den Erinnerungen der Ahnen besteht. Dieses Wesen hat Rephy über all seine Abenteuer und Geschichten erzählt. Er bekam tieferes Verständnis über die Kraft von Kurulati, die er vorher nicht kannte. Daher ist er nun in der Lage, ein warmes Licht auch aus der Ferne zu finden, weil die Lampe heller scheint."
+  },
+  "splashart": "heroes/Rephy/sa.png",
+  "costumes": "heroes/Rephy/cos"
+}

@@ -1,0 +1,235 @@
+{
+  "id": "Arch",
+  "profile": {
+    "name": "Arch",
+    "title": "Pfeil der Reinheit Arch",
+    "class": "Archer",
+    "position": "Back-200",
+    "attack_range": "3100",
+    "damage_type": "Magical",
+    "gender": "Männlich",
+    "age": "???",
+    "height": "193",
+    "race": "Engel",
+    "constellation": "Layan, der Richter",
+    "birth": {
+      "month": 9,
+      "day": 17,
+      "monthName": "Monat der Wahrheit"
+    },
+    "like": "Frieden und Stabilität",
+    "dislike": "Dämonen",
+    "story": "Ein Engelskrieger, der aus den Himmeln herabstieg, um Dämonen zu bestrafen und der Ausbreitung des Chaos auf der Erde Einhalt zu gebieten. Seine Pflichten umfassen Spähen, Aufklärung und die Exekution aller auf der Erde entdeckten Dämonen. Er hat ein starkes Verantwortungsgefühl und tritt schnell und bestimmt gegen alles Unrecht auf. Er liebt die Menschheit und alle Lebensformen, die die Welt bewohnen. Deshalb ist er bemüht, die Dämonen daran zu hindern, diese Welt zu entweihen.",
+    "thumbnail": "heroes/Arch/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Himmlischer Pfeil",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Verursacht [ffc800]776*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 492% des ANG[-] Mag. Schaden bis [64ffff]2 Feind[-], [fa96fa]Stößt sie zurück[-], und Gravuren [fa96fa][Urteilssiegel][-] für [64ffff]15Sek[-].\n\n[fa96fa][Urteilssiegel]:[-] Mag. Schaden genommen wird erhöht um [ff6464]15%[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/1.png"
+    },
+    "2": {
+      "name": "Reinigende Flamme",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Verursacht [ffc800]257*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 162% des ANG[-] Mag. Schaden [64ffff]3 Mal[-] Feinde in einer Frontallinie.\n\n[fa96fa][Urteilssiegel]:[-] Verursacht [ffc800]385*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 244% des ANG[-] zusätzliche Mag. Schaden [64ffff]3 Mal[-], verringert Heilung um [ff6464]30%[-] für [64ffff]7Sek[-]Dieser zusätzliche Schadensgewinn [64ff64]500[-] extra VERT-Durchdringung.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/2.png"
+    },
+    "3": {
+      "name": "Schlichter",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]2065*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 1309% des ANG[-] Mag. Schaden Feinde in Reichweite und [fa96fa]Stillschweigen[-] sie für [64ffff]2Sek[-]Dann, für [64ffff]5Sek[-]Alle Verbündeten gewinnen [fa96fa]Mag. Schaden Immunität[-].\n\n[fa96fa][Urteilssiegel]:[-] Mag. Schaden genommen wird erhöht um [ff6464]40%[-] für [64ffff]5Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/3.png"
+    },
+    "4": {
+      "name": "Das jüngste Gericht",
+      "cost": null,
+      "cooldown": null,
+      "description": "Fähigkeit · bei Einsatz → Gegner ([fa96fa][Zeichen des Urteils][-]): Zusatzeffekt. einmal pro Kampf · bei tödlichem Schaden → [fa96fa][Todeswiderstand][-] → Gegner ([fa96fa][Zeichen des Urteils][-]): magischer Schaden [ffc800]578*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+366% × ANG[-], [fa96fa]Betäubung[-] ([64ffff]1.2[-] Sek.). anschließend → alle Verbündeten: Schild ([64ffff]5[-] Sek., Schildstärke [ffc800]1766*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+286% × ANG[-]), Kontrollresistenz +[64ff64]600[-].\n\n[fa96fa][Todeswiderstand]:[-] Verhindert tödlichen Schaden, verlängert die verbleibende Abklingzeit aller Fähigkeiten um [64ffff]50%[-] und verbraucht das gesamte Mana des Anwenders.\n[fa96fa][Zeichen des Urteils]:[-] · Intervall [64ffff]15[-] Sek. → magischer Schaden [ffc800]1163*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+737% × ANG[-]. Verteidigungsdurchdringung +[64ff64]500[-] (zusätzlich).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Arch/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "Schaden und Shield sind erhöht um [64ff64]10[-] %.",
+      "III": "Schaden und Shield sind erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden und Shield sind erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Arch/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Bei Treffer verringert Mana um 500.",
+          "thumbnail": "heroes/Arch/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Heilungsrate Reduktion gilt auch für Gegner ohne [Urteilssiegel].",
+          "thumbnail": "heroes/Arch/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Gewinne Immunität gegen Massenkontrolle während des Wirkens.",
+          "thumbnail": "heroes/Arch/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Arch/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Schaden Boost gilt auch für Gegner ohne [Urteilssiegel], und die Effektdauer wird erhöht um 5 Sek.",
+          "thumbnail": "heroes/Arch/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Nach [Wiederbelebung], für 20Sek, traf Normale Angriffe 2 Gegner.",
+          "thumbnail": "heroes/Arch/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Der Effekt tritt 3 Sek schneller auf.",
+          "thumbnail": "heroes/Arch/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Chance +110",
+        "thumbnail": "heroes/Arch/perks/light.png"
+      },
+      "dark": {
+        "effect": "Zu Beginn des Gefechts erhalten Sie Immunität gegen Mag. Schaden für 4.5Sek.",
+        "thumbnail": "heroes/Arch/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Klarer blauer Himmel, Sherrkyle",
+    "description": "Alle 10 Sek, gilt [Urteilssiegel] zu einem zufälligen Feind für {0} Sek und verursacht Mag. Schaden gleich {1}% des ANG Wenn das Ziel kein Held ist, VERT-Durchdringung wird erhöht um 500.",
+    "thumbnail": "heroes/Arch/uw.png",
+    "story": "Eine mächtige Lichtwaffe, die die Form eines Speeres, Dolches oder Bogens annehmen kann. Einer der göttlichen Schätze der Engel, gesegnet durch einen Erzengel. Es heißt, sie wäre in der Lage, das Böse zu entzünden. Wegen ihrer Vielseitigkeit gab man sie traditionell dem talentiertesten Späher. Die Zahl der Dämonen, die angesichts ihres Lichts ihr Ende fanden, ist schier unendlich.",
+    "value": {
+      "0": {
+        "0": "7.5",
+        "1": "9",
+        "2": "10.5",
+        "3": "12",
+        "4": "13.5",
+        "5": "15"
+      },
+      "1": {
+        "0": "916",
+        "1": "1099",
+        "2": "1282",
+        "3": "1465",
+        "4": "1649",
+        "5": "1832"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Heiliger goldener Pfeil",
+      "description": "[Himmlischer Pfeil] Erhöht Schaden um {0}% und die Anzahl der Ziele um 2.",
+      "thumbnail": "heroes/Arch/ut/1.png",
+      "story": "Eine goldener Pfeil, der durch Archs göttliche Kraft erschaffen wurde.\nEr beschwört und materialisiert das reinste und heiligste Licht des Himmels. Wie stark der Pfeil tatsächlich ist, hängt davon ab, wie viel göttliche Kraft ihm gewährt wird. Für gutherzige Wesen ist es ein wunderschönes Schauspiel, doch wenn eine böse Kreatur davon getroffen wird, wird sie verstümmelt und in eine immaterielle Dimension befördert.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Magisches Quadrat der Verfolgung",
+      "description": "[Reinigende Flamme] Verringert Mana Kosten um 1000 und erhöht Schaden um {0}%.",
+      "thumbnail": "heroes/Arch/ut/2.png",
+      "story": "Das Symbol der Armee der Feuerschlichter, die einen erbitterten Kampf gegen uralte Dämonen fochten. \nBei Benutzung des von Lua, der Göttin des Lichts gesegneten Magischen Quadrats der Verfolgung wird Arch zu einem gnadenlosen Schlichter.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Himmelsauge",
+      "description": "[Schlichter] Erhöht den Schaden um {0}% und den ANG aller Verbündeten für 5 Sek. um 25%.",
+      "thumbnail": "heroes/Arch/ut/3.png",
+      "story": "Das Seelen-Ei des Engelsschlichters Pilier. Pilier wurde aus Luas erster Flamme geboren und ist der Meister von Arch. Pilier war der Beste unter den Engelskriegern und einer von denen, die den Krieg gegen die Dämonen beendeten. Nachdem er jedoch all seine Kraft aufgebraucht hatte, kehrte er zurück und wurde wieder ein Himmlisches Auge, seine Gestalt als Seelen-Ei, und Arch trägt die Seele seines Meisters immer bei sich.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Glocke der Bestrafung",
+      "description": "[Das jüngste Gericht] Nach der Einnahme von tödlichen Schaden heilt alle Verbündeten für 15% der Max. TP und zum Schweigen bringt alle Feinde für {0} Sek.",
+      "thumbnail": "heroes/Arch/ut/4.png",
+      "story": "Eine himmlische Glocke, die im Morgenstern geläutet wird.\nDie Glocke läutet, um die Engelskrieger zu warnen, wenn die Welt mit großen Problemen zu kämpfen hat und auf ein göttliches Eingreifen hofft.\nSobald die Glocke erklingt, wissen die Krieger, dass sie Luas Überbringern der Apokalypse die Kehlen aufschlitzen müssen.",
+      "value": {
+        "0": {
+          "0": "1",
+          "1": "1.2",
+          "2": "1.4",
+          "3": "1.6",
+          "4": "1.8",
+          "5": "2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]18[-] Sek.",
+    "description": "Seelenbeschwörung: Klarer blauer Himmel, Sherrkyle → alle Gegner: magischer Schaden (442% × Angriff), [Zeichen des Urteils] (15 Sek.). Anwender: kritischer Schaden +63% (11 Sek.).",
+    "cooldown": "20",
+    "uses": "6",
+    "thumbnail": "heroes/Arch/sw.png",
+    "advancement": {
+      "1": "Für die Dauer, verringert Abklingzeit aller eigenen Fähigkeiten um 0.5 Sek jedes 2 Sek.",
+      "2": "während der Wirkung · Intervall 2 Sek. → zufälliger Gegner: magischer Schaden (54% × Angriff). Ziel · [Zeichen des Urteils] → entfernt die Markierung, zusätzlich magischer Schaden (109% × Angriff, Verteidigungsdurchdringung +500). Ziel ohne Markierung → [Zeichen des Urteils] (15 Sek.)."
+    },
+    "story": "Sherrkyle ist eine starke Lichtwaffe, die gleichzeitig ein Schatz von Engeln ist, das vom Erzengel gesegnet wurde. Mit Arch als seinem Meister beseitigte er Dämonen und böse Wesen, die die Welt befleckten.\nArch war ein kalter Bezwinger, und Sherrkyle teilte auch die Eigenschaft seines Besitzers.\n\nNachdem Arch in die Welt hinabgestiegen war, begann er sich langsam zu verändern.\nAls Arch die Menschen und Lebensformen der Welt beobachtete, begann er langsam, das Gefühl von Liebe und Barmherzigkeit zu entwickeln.\n\nSchließlich erkannte er die Wärme, die in seinem Herzen blühte. Auch Sherrkyle, der von seinem Besitzer beeinflusst wurde, begann sich zu verändern.\nVon der Waffe eines kalten, unnachgiebigen Besiegers zur Waffe des Beschützers der Welt ... Sherrkyle veränderte sich.\n\nAls Arch schließlich herabstieg, um Leben vor der Gefahr zu retten, leuchtete Sherrkyle immer heller und erwachte in Form eines Wächters.\nArchs Wille, andere zu beschützen, hat den großen Wächter geweckt."
+  },
+  "splashart": "heroes/Arch/sa.png",
+  "costumes": "heroes/Arch/cos"
+}

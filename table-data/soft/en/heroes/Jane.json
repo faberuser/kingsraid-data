@@ -1,0 +1,235 @@
+{
+  "id": "Jane",
+  "profile": {
+    "name": "Jane",
+    "title": "Alabaster Corpse Jane",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2500",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "118",
+    "height": "150",
+    "race": "Undead",
+    "constellation": "Armil the Saint",
+    "birth": {
+      "month": 4,
+      "day": 17,
+      "monthName": "Month of Life"
+    },
+    "like": "I don't remember exactly... My...",
+    "dislike": "Large bones...",
+    "story": "She was once the princess of the fallen Dukedom of Gray. The Dukedom of Gray, wiped off the map by the Demon invaders during the Demon War, was the protector of countless secrets, including the ruins and technologies of an ancient civilization. Jane, too, lost her life to protect those secrets. Later, she was brought back to the world as an undead by Malduk, a high-ranking officer and a strategist of the Demon Army. She was given a new consciousness by a strange, dark magic. Now, she seeks to go on a journey to find her past self and her lost memories.",
+    "thumbnail": "heroes/Jane/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Funeral Rites",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "Deals magic damage equal to [ffc800]313*(0.7+(0.3*Skill Level*Awakening Coefficient))+198% × ATK[-] to enemies in range, pushes them back for [64ffff]1.1[-] seconds, then inflicts [fa96fa]Stun[-] for [64ffff]1.1[-] seconds.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/1.png"
+    },
+    "2": {
+      "name": "Mark of Death",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Engraves [fa96fa][Mark of Death][-] on nearby enemies for [64ffff]15 sec[-], dealing [ffc800]16*(0.7+(0.3*Skill Level*Awakening Coefficient))+9.6% of ATK[-] M.DMG every [64ffff]1 sec[-] and increasing all DMG taken by [ff6464]4%[-]. If recast within [64ffff]15 sec[-], all DMG taken is additionally increased by [64ff64]0.8%[-]. This effect cannot be dispelled and stacks up to [64ffff]5 times[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/2.png"
+    },
+    "3": {
+      "name": "Day of Ruin",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Deals [ffc800]138*(0.7+(0.3*Skill Level*Awakening Coefficient))+87% of ATK[-] M.DMG to nearby enemies every [64ffff]1 sec[-] for [64ffff]22 sec[-], and recovers HP equal to [ffc800]60%[-] of DMG dealt. Deals additional M.DMG equal to [ffc800]87% of ATK[-] to enemies inflicted with [fa96fa][Mark of Death][-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/3.png"
+    },
+    "4": {
+      "name": "Rest in Peace",
+      "cost": null,
+      "cooldown": "75",
+      "description": "Increases flat ATK by [64ff64]233*(0.7+(0.3*Skill Level*Awakening Coefficient))[-] and max HP by [64ff64]20%[-]. Upon taking fatal damage, the caster enters [fa96fa][Coffin][-] and becomes immune to all damage for [64ffff]5 sec[-].\n\n[fa96fa][Coffin][-] fixes attack speed. Restores HP 6 times, each time for [ffc800]71.8% × ATK[-] plus [ffc800]1% × caster's max HP[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "Recovers [64ff64]100[-] Mana every 1 sec."
+    },
+    "4": {
+      "II": "Heal rate is increased by [64ff64]10[-] %.",
+      "III": "Heal rate is increased by [64ff64]15[-] %.",
+      "IV": "Heal rate is increased by [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Recovers HP equal to 100% of DMG dealt.",
+          "thumbnail": "heroes/Jane/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana cost increases by 1000, but pulls the target toward you.",
+          "thumbnail": "heroes/Jane/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Debuff duration is reduced to 10 sec, but all DMG taken is additionally increased by 4%.",
+          "thumbnail": "heroes/Jane/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "[Mark of Death] cannot be removed by cleansing harmful effects.",
+          "thumbnail": "heroes/Jane/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Damage increases by 50%.",
+          "thumbnail": "heroes/Jane/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "For 25 seconds, increases the damage reduction stat of all allies by 53.",
+          "thumbnail": "heroes/Jane/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "When the effect triggers, removes all harmful effects from all allies.",
+          "thumbnail": "heroes/Jane/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "When the effect triggers, stuns all enemies for 1 sec.",
+          "thumbnail": "heroes/Jane/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / ATK +14%",
+        "thumbnail": "heroes/Jane/perks/light.png"
+      },
+      "dark": {
+        "effect": "On hit, the caster gains 1% attack and receives 0.7% more healing for 20 seconds. This effect stacks up to 100 times.",
+        "thumbnail": "heroes/Jane/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Unchanging Mind, Erekura",
+    "description": "Deals M.DMG equal to {0}% of ATK to nearby enemies every 1 sec, reduces their ATK by {1}%, and recovers HP equal to 100% of DMG dealt by this attack.",
+    "thumbnail": "heroes/Jane/uw.png",
+    "story": "When Malduk's magic resurrected Jane as an undead, she should not have felt anything. Yet, she felt warm and comfortable as mysterious energy surrounded her dead body. She should not have been able to even feel it. But when Malduk took her, she instinctively reached out to the warm presence. Later, when a mysterious magic brought her back to consciousness, the first thing she did was to inspect her coffin, which radiated with tragic yet warm love. Inside, she found the following message carefully engraved: 'My unchanging love for you.'",
+    "value": {
+      "0": {
+        "0": "37",
+        "1": "44.5",
+        "2": "51.9",
+        "3": "59",
+        "4": "66.8",
+        "5": "74"
+      },
+      "1": {
+        "0": "6.5",
+        "1": "8",
+        "2": "9",
+        "3": "10",
+        "4": "12",
+        "5": "13"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Funeral Doll",
+      "description": "[Funeral Rites] Reduces the target's CC Resist by 170 for 4.5 sec and increases the Stun duration by {0} sec.",
+      "thumbnail": "heroes/Jane/ut/1.png",
+      "story": "A doll used in funeral ceremonies in the Dukedom of Gray.\n It is normally made to look like the deceased and put in front of the tombstone. After the Dukedom fell and Jane died, people put this doll beside her body.",
+      "value": {
+        "0": {
+          "0": "0.55",
+          "1": "0.66",
+          "2": "0.77",
+          "3": "0.88",
+          "4": "0.99",
+          "5": "1.1"
+        }
+      }
+    },
+    "2": {
+      "name": "Death-imbued Cushion",
+      "description": "[Mark of Death] Further increases all damage taken by 2%. When a marked enemy dies, the caster's attack increases by {0}%. This effect stacks up to 10 times and cannot be dispelled.",
+      "thumbnail": "heroes/Jane/ut/2.png",
+      "story": "The cushion that Jane hugs to sleep inside the coffin. It's imbued with the spirits that fell asleep with her inside the coffin. \nThey constantly give the hollowness of death to Jane.",
+      "value": {
+        "0": {
+          "0": "2.5",
+          "1": "3",
+          "2": "3.5",
+          "3": "4",
+          "4": "4.5",
+          "5": "5"
+        }
+      }
+    },
+    "3": {
+      "name": "Flowers of a Forgotten Dukedom",
+      "description": "[Day of Ruin] Increases DMG by 50% and own Heal Rate by {0}% for the duration.",
+      "thumbnail": "heroes/Jane/ut/3.png",
+      "story": "A flower of the Dukedom that can no longer be found. It is also known as the Flower of Boundaries that connects life and death, and it gets its nourishment from destruction. A painfully beautiful flower. If you gift it to someone, you will be able to share that person's last moment in a dream.",
+      "value": {
+        "0": {
+          "0": "28.5",
+          "1": "34.2",
+          "2": "39.9",
+          "3": "45.6",
+          "4": "51.3",
+          "5": "57"
+        }
+      }
+    },
+    "4": {
+      "name": "First Friend Doll",
+      "description": "[Rest in Peace] Sets the Cooldown to 50 sec, and after activation, increases All DMG Reduction by {0} for 15 sec.",
+      "thumbnail": "heroes/Jane/ut/4.png",
+      "story": "A doll that looks just like Rephy, Jane's first friend.\nJane froze in front of a shop selling poison.\nSeeing Jane's eyes locked on the limited edition of Rephy Doll on the shop display, Epis decided to buy her the doll.\nSince the doll could only be purchased with mileage, Epis was almost crying after spending all her pocket money. However, Jane's smile after getting this doll as her first friend was probably worth it.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up every sec and every time self deals DMG. This Skill can be cast upon gaining [64ff64]80[-] charges.",
+    "description": "Summons the soul of Unchanging Mind, Erekura, for [64ffff]10[-] seconds and increases healing received by all allies by [64ff64]8%[-]. Every [64ffff]0.5[-] seconds, reduces all defenses of all enemies by [ff6464]1%[-] for [64ffff]2[-] seconds. The defense reduction stacks up to [64ffff]5[-] times. When the summon ends, consumes the target's stacks and deals magic damage equal to [ffc800]75% × ATK[-] per stack.",
+    "cooldown": "20",
+    "uses": "6",
+    "thumbnail": "heroes/Jane/sw.png",
+    "advancement": {
+      "1": "Increases the maximum HP of all allies by [64ff64]23%[-].",
+      "2": "The reduction to all defenses increases to [ff6464]6%[-] per stack."
+    },
+    "story": "The unwavering love of the one who yearns for his dearest and endearing Jane, and the ardent wish of Jane to meet that person became the very seed that was planted in Erekura. Whenever Jane recovered her lost emotion, the seed entwined deeper with Jane and took the form of a thorny vine that protects her.\nThe soul of Erekura which started sprouting and extending its reach bloomed every time her emotions became stronger and deeper, as if it was resonating with Jane.\nWhen Jane finally reunited with the one whom she yearned for so dearly, the slumbering flower buds resonated with her overjoyed heart and fully blossomed into flowers. Wherever the pollen from these bloomed flowers touch, the place becomes covered in flowers of the fallen dukedom, leaving scarlet hills behind."
+  },
+  "splashart": "heroes/Jane/sa.png",
+  "costumes": "heroes/Jane/cos"
+}

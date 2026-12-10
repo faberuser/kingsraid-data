@@ -1,0 +1,235 @@
+{
+  "id": "Leo",
+  "profile": {
+    "name": "Leo",
+    "title": "Leo, Scribe Éternel",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "2700",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "???",
+    "height": "144",
+    "race": "Gnome",
+    "constellation": "Lasiphil la Prophétesse",
+    "birth": {
+      "month": 3,
+      "day": 23,
+      "monthName": "Mois de la Clairvoyance"
+    },
+    "like": "La lecture, l'écriture, l'enregistrement",
+    "dislike": "La solitude",
+    "story": "Dans le palais royal d'Orvel, on dit qu'il existe une bibliothèque infinie. Leo est un Gnome qui protège cette bibliothèque depuis très longtemps. Il a mémorisé chaque ouvrage et il est donc la personne la plus érudite de tout le palais. Beaucoup de visiteurs viennent le voir pour bénéficier de sa sagesse. Cependant, il a du mal à interagir avec les autres.",
+    "thumbnail": "heroes/Leo/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Rune de Fragilité",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Grave un sigil sur [64ffff]2[-] ennemis, infligeant [ffc800]555*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+351% de l'ATQ[-] DEG P et réduisant Tous DEF de [ff6464]20%[-] pour [64ffff]7 sec[-]. Cette compétence obtient un montant supplémentaire [64ff64]450[-] Pénétration DEF et DEG augmente jusqu'à [ffc800]100%[-] basé sur le manque de la cible PV.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/1.png"
+    },
+    "2": {
+      "name": "Rune de Soin",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "alliés ayant le moins de PV actuels × [64ffff]4[-]: soins [ffc800]360*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+228% × ATQ[-]. puis: soins [ffc800]116*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+73% × ATQ[-] (intervalle [64ffff]1[-] s, durée [64ffff]5[-] s). cible: dégâts physiques subis −[64ff64]15%[-] ([64ffff]5.5[-] s).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/2.png"
+    },
+    "3": {
+      "name": "Rune de Silence",
+      "cost": "3",
+      "cooldown": "40",
+      "description": "Inflige [ffc800]741*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+469% de l'ATQ[-] DEG P à tous les ennemis, enlève effets positifs et [fa96fa]silences[-] pour [64ffff]2.5 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/3.png"
+    },
+    "4": {
+      "name": "Rune de Protection",
+      "cost": null,
+      "cooldown": "10",
+      "description": "Toutes les [64ffff]10 sec[-], [fa96fa]annule[-] les dégâts [64ffff]1 fois[-] pour les [64ffff]2[-] alliés dont les PV actuels sont les plus faibles.",
+      "thumbnail": "heroes/Leo/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Le taux de guérison est augmenté de [64ff64]10[-] %.",
+      "III": "Le taux de guérison est augmenté de [64ff64]15[-] %.",
+      "IV": "Le taux de guérison est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "La durée du silence est augmentée de [64ff64]0.25[-] sec.",
+      "III": "La durée du silence est augmentée de [64ff64]0.25[-] sec.",
+      "IV": "La durée du silence est augmentée de [64ff64]0.5[-] sec."
+    },
+    "4": {
+      "II": "Réduit de [64ffff]1 s[-] l’intervalle entre deux activations du sceau.",
+      "III": "Réduit de [64ffff]1.5 s[-] l’intervalle entre deux activations du sceau.",
+      "IV": "cible: résistance au contrôle +[64ff64]212[-] (7 s)."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Réduit le temps de recharge de 3 s et augmente le coût en mana de 1000.",
+          "thumbnail": "heroes/Leo/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "ennemis × 1 → dégâts +80%.",
+          "thumbnail": "heroes/Leo/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Le taux de guérison est augmenté de 40%.",
+          "thumbnail": "heroes/Leo/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Augmenter l'allié DEF P pour 25% pour 5.5 sec après guérison.",
+          "thumbnail": "heroes/Leo/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Leo/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DEG est augmenté de 100%, et la cible ennemie prend 15% augmenté Tous DEG. Le coût PM est augmenté de 2000.",
+          "thumbnail": "heroes/Leo/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Rune de Protection]: nombre de cibles +1.",
+          "thumbnail": "heroes/Leo/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Après avoir guéri un allié, augmenter la cible DEF P pour 92% pour une durée de 7 sec.",
+          "thumbnail": "heroes/Leo/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / ATQ +14%",
+        "thumbnail": "heroes/Leo/perks/light.png"
+      },
+      "dark": {
+        "effect": "à chaque coup au but (chance 10%) → ennemi aléatoire: dégâts physiques (77% × attaque), mana −194, silence (0.6 s). intervalle minimal entre activations: 0.5 s.",
+        "thumbnail": "heroes/Leo/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Belisa, la Plume de Phénix",
+    "description": "intervalle 20 s: toutes les défenses +{0}%, vitesse d’attaque +{1}% (12 s). première compétence utilisée → effet supplémentaire.\n[Rune de Fragilité]: pénétration de défense +500 (supplémentaire).\n[Rune de Soin] · à l’utilisation → lanceur: dissipe les effets de contrôle.\n[Rune de Silence]: silence durée +0.5 s.",
+    "thumbnail": "heroes/Leo/uw.png",
+    "story": "Le phénix est une créature céleste symbolisant la vie éternelle. Sa plume est aussi rare que la bête elle-même. On raconte qu'une plume basée sur celle du phénix est un puissant outil magique. Les runes gravées sur cette plume aident considérablement la Magie Runique.",
+    "value": {
+      "0": {
+        "0": "43",
+        "1": "52",
+        "2": "60",
+        "3": "69",
+        "4": "77",
+        "5": "86"
+      },
+      "1": {
+        "0": "43",
+        "1": "52",
+        "2": "60",
+        "3": "69",
+        "4": "77",
+        "5": "86"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Encyclopédie littéraire antique, volume I",
+      "description": "[Rune de Fragilité] La réduction de défense ne peut pas être dissipée. Les dégâts augmentent de {0}%.",
+      "thumbnail": "heroes/Leo/ut/1.png",
+      "story": "Cette encyclopédie, la préférée de Leo, traite de l'interprétation de textes anciens.\nElle faisait partie d'une série de 3 volumes, mais les deux autres ont été brûlés, ne laissant que le [Vol. I - Lettres de malédiction et de soin]. Leo se dit souvent que les secrets des textes anciens étaient peut-être révélés dans les deux autres volumes. Quoi qu'il en soit, ce livre est sous le coup d'un sort mystique qui rend sa lecture impossible, à moins que le livre lui-même ne décide du contraire.",
+      "value": {
+        "0": {
+          "0": "20",
+          "1": "24",
+          "2": "28",
+          "3": "32",
+          "4": "36",
+          "5": "40"
+        }
+      }
+    },
+    "2": {
+      "name": "Encre de vitalité",
+      "description": "[Rune de Soin] Augmente le montant de guérison par 50% et augmente alliés Résistance Crit P par {0} pour 5.5 sec.",
+      "thumbnail": "heroes/Leo/ut/2.png",
+      "story": "Encre produite par extraction des jeunes pousses de l’Arbre Monde. Seules 10 gouttes peuvent ainsi être récoltées par an.\nLes sorts écrits avec cette encre assurent une vitalité hors du commun.\nComme elle est précieuse et difficile à obtenir, Leo ne s’en sert que pour les occasions spéciales.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "3": {
+      "name": "Parchemin de mémoire",
+      "description": "[Rune de Silence] Augmente DEG la cible prend de 15% et réduit Résistance aux contrôles de {0} pour 10 sec.",
+      "thumbnail": "heroes/Leo/ut/3.png",
+      "story": "Un ancien grimoire de mage, rédigé par des mages respectés et contenant les principes de la magie de la vie et de la création. Il est rédigé dans une langue inconnue et une seule partie a pu être déchiffrée. Si on découvrait la clé de cette langue ancienne, il serait possible d’utiliser des sorts sans payer le moindre coût.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "4": {
+      "name": "Loupe dorée",
+      "description": "[Rune de Protection] nombre de cibles +1. cible · vitesse d’attaque +{0}% (7 s).",
+      "thumbnail": "heroes/Leo/ut/4.png",
+      "story": "Une loupe en or transmise aux historiens.\nElle constitue un gage de reconnaissance possédé par les spécialistes de l'histoire d'Orvel les plus fidèles et objectifs.\nLa Loupe dorée est sans conteste la plus haute distinction pour un historien.",
+      "value": {
+        "0": {
+          "0": "17",
+          "1": "20",
+          "2": "24",
+          "3": "27",
+          "4": "31",
+          "5": "34"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Belisa, la Plume de Phénix. alliés (attaque la plus élevée) × 4: bouclier ([64ffff]10[-] s, capacité du bouclier [ffc800]230% × ATQ[-], immunité au contrôle), dégâts +[64ff64]20%[-]. puis → ennemis devant soi · ennemis en ligne droite: dégâts physiques [ffc800]230% × ATQ[-], dissipe les effets positifs.",
+    "cooldown": "23",
+    "uses": "5",
+    "thumbnail": "heroes/Leo/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Empêche les ennemis touchés de recevoir effets positifs pour 0.7 sec."
+    },
+    "story": "Le phénix, symbole de l'éternité et créature céleste de flammes, était une parfaite représentation de la volonté infinie de Leo pour ses études.\nBeaucoup enviaient son intelligence en tant qu'expert des caractères antiques, mais Leo lui-même s'efforçait incessamment de déchiffrer les caractères encore non décodés, et de connaître la vérité historique qu'ils contenaient.\nIl ne cessait jamais ses études sur les caractères antiques, afin de découvrir leur but et leur signification. Et sa vocation finit par éveiller l'âme endormie dans son stylo à plume.\nBelisa, qui s'était transformé en phénix, partagea avec son propriétaire le souvenir de toute une éternité de sa forme d'origine, et lui proposa des réponses sur les interrogations que Leo portait sur les caractères antiques."
+  },
+  "splashart": "heroes/Leo/sa.png",
+  "costumes": "heroes/Leo/cos"
+}

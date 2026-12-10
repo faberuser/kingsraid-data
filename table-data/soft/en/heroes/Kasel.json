@@ -1,0 +1,235 @@
+{
+  "id": "Kasel",
+  "profile": {
+    "name": "Kasel",
+    "title": "Warrior of the Holy Sword Kasel",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "100",
+    "damage_type": "Physical",
+    "gender": "Male",
+    "age": "18",
+    "height": "185",
+    "race": "Human",
+    "constellation": "Asiphia the Empress",
+    "birth": {
+      "month": 10,
+      "day": 15,
+      "monthName": "Month of Friendship"
+    },
+    "like": "Food from the nature",
+    "dislike": "Fatalism",
+    "story": "A squire of the Kingdom of Orvelia. Traumatized by witnessing the deaths of his parents at the hands of the Demons invading the village, and later, the assassination of his sword teacher, he fears the idea of anyone around him dying. His past has driven him to seek out his sworn brother from his early years in the orphanage, Clause, who joined an expedition, but never returned.",
+    "thumbnail": "heroes/Kasel/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Judgment Blade",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Deals physical damage equal to [ffc800]267*(0.7+(0.3*Skill Level*Awakening Coefficient))+169% × ATK[-] to enemies in front and inflicts [fa96fa]Knockdown[-] for [64ffff]0.8[-] seconds. Then deals physical damage equal to [ffc800]427*(0.7+(0.3*Skill Level*Awakening Coefficient))+270% × ATK[-] and pushes enemies affected by [fa96fa]Knockdown[-] back for [64ffff]0.4[-] seconds.\n\n[fa96fa][Proxy of God][-] increases base damage by [64ff64]69%[-], attack range by [64ff64]50%[-] and knockdown duration by [64ffff]0.2[-] seconds.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/1.png"
+    },
+    "2": {
+      "name": "Valiant Dash",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Dashes behind the enemy, hitting enemies in the area [64ffff]3[-] times for physical damage equal to [ffc800]166*(0.7+(0.3*Skill Level*Awakening Coefficient))+105% × ATK[-] per hit. Each hit increases physical damage taken by the target by [ff6464]14%[-] for [64ffff]6[-] seconds.\n\n[fa96fa][Proxy of God][-] increases base damage by [64ff64]219%[-] and reduces casting time by [64ff64]46%[-]. The first hit inflicts [fa96fa]Stun[-] on the target for [64ffff]1.5[-] seconds.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/2.png"
+    },
+    "3": {
+      "name": "Proxy of God",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Deals physical damage equal to [ffc800]197*(0.7+(0.3*Skill Level*Awakening Coefficient))+124% × ATK[-] to nearby enemies and inflicts [fa96fa]Stun[-] for [64ffff]1.2[-] seconds. Enters the [fa96fa][Proxy of God][-] state for [64ffff]12[-] seconds.\n\n[fa96fa][Proxy of God][-] grants immunity to crowd control, increases flat attack by [64ff64]400*(0.7+(0.3*Skill Level*Awakening Coefficient))[-] and physical dodge chance by [64ff64]500[-]. Enhances [fa96fa][Judgment Blade][-] and [fa96fa][Valiant Dash][-] for the duration.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/3.png"
+    },
+    "4": {
+      "name": "Goddess Strike",
+      "cost": null,
+      "cooldown": null,
+      "description": "Increases flat attack by [64ff64]307*(0.7+(0.3*Skill Level*Awakening Coefficient))[-] and magic dodge chance by [64ff64]350[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kasel/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Increases ATK Boost by [64ff64]10%[-].",
+      "III": "Increases ATK Boost by [64ff64]15%[-].",
+      "IV": "Increases ATK Boost by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases the attack bonus granted by [Goddess Strike] by [64ff64]10%[-].",
+      "III": "Increases the attack bonus granted by [Goddess Strike] by [64ff64]15%[-].",
+      "IV": "Increases the attack bonus granted by [Goddess Strike] by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Increases this skill's damage by 50%.",
+          "thumbnail": "heroes/Kasel/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Extends the knockdown caused by the first hit by 1.5 seconds.",
+          "thumbnail": "heroes/Kasel/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Increases damage by 50%.",
+          "thumbnail": "heroes/Kasel/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Reduces the target's physical defense by 40% for 6 seconds.",
+          "thumbnail": "heroes/Kasel/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "All DMG taken is reduced by 32% for the duration.",
+          "thumbnail": "heroes/Kasel/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DMG dealt to non-Hero enemies is increased by 74% for the duration.",
+          "thumbnail": "heroes/Kasel/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Increases the attack bonus granted by [Goddess Strike] by 50%.",
+          "thumbnail": "heroes/Kasel/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "After dodging, the caster recovers HP equal to 1.6% of their maximum HP. This effect can only activate once every 2 seconds.",
+          "thumbnail": "heroes/Kasel/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "Increases attack by 5%, all defenses by 5%, maximum HP by 5% and magic dodge chance by 135.",
+        "thumbnail": "heroes/Kasel/perks/light.png"
+      },
+      "dark": {
+        "effect": "On hit, deals bonus physical damage equal to 254% of attack to the target. Against enemies other than heroes, deals damage equal to 314% of attack. This effect can only activate once every 0.5 seconds.",
+        "thumbnail": "heroes/Kasel/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "The Holy Sword, Aea",
+    "description": "On hit, has a 35% chance to deal bonus physical damage equal to {0}% of attack to the target hit. This effect can only activate once every 0.5 seconds.\n\nDeals {1}% more damage to non-hero enemies and takes {1}% less damage from them.",
+    "thumbnail": "heroes/Kasel/uw.png",
+    "story": "A legendary Holy Sword given to the world by Lua. This legendary artifact materialized 100 years ago when the Demons invaded the Orbis Continent through the Dimensional Gate. According to the legend, the Hero King Kyle used this sword to pierce the heart of the Dark Lord Angmund and brought an end to the war. However, the two simply vanished, and only Aea remained.",
+    "value": {
+      "0": {
+        "0": "280",
+        "1": "336",
+        "2": "392",
+        "3": "448",
+        "4": "504",
+        "5": "560"
+      },
+      "1": {
+        "0": "10",
+        "1": "12",
+        "2": "14",
+        "3": "16",
+        "4": "18",
+        "5": "20"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Crown of Light",
+      "description": "[Judgment Blade] Cooldown is reduced to 9 sec, and each use increases DMG by {0}%. The DMG increase effect stacks up to 10 times and cannot be dispelled.",
+      "thumbnail": "heroes/Kasel/ut/1.png",
+      "story": "The crown of Kyle, the king of Orvelia and the Hero of Holy Sword.\nWorn by King Kyle during his expedition to kill Dark Lord Angmund 100 years ago, this golden grown contains the will of the Goddess of Light. After Angmund was defeated, the Crown of Light, along with the Holy Sword, Aea, was left in the place where the king disappeared.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Emperor's Gauntlet",
+      "description": "[Valiant Dash] P.DMG taken by the target is additionally increased by 13%, and upon Crit Hit, Cooldown is reduced by {0}%.",
+      "thumbnail": "heroes/Kasel/ut/2.png",
+      "story": "Gauntlet imbued with the blessing of Lua, the Goddess of Light.\nGauntlet passed down to the kings of the Orbis Continent. Contains the encouragement of the goddess that allows you to use Valiant Dash towards enemies without any fear.",
+      "value": {
+        "0": {
+          "0": "3.1",
+          "1": "3.7",
+          "2": "4.3",
+          "3": "5",
+          "4": "5.6",
+          "5": "6.2"
+        }
+      }
+    },
+    "3": {
+      "name": "Proxy's Insignia",
+      "description": "[Proxy of God] The state cannot be dispelled. Reduces cooldown by {0} seconds.",
+      "thumbnail": "heroes/Kasel/ut/3.png",
+      "story": "A rune that proves that one is an agent of Lua, the Goddess of Light. The Rune of Proxy is an artifact of the Church of Lua, and it's given to the knight who wields the Aea, the Sword of Light. The Rune of Proxy pushes enemies with the power of light and increases ATK and morale.",
+      "value": {
+        "0": {
+          "0": "2.5",
+          "1": "3",
+          "2": "3.5",
+          "3": "4",
+          "4": "4.5",
+          "5": "5"
+        }
+      }
+    },
+    "4": {
+      "name": "Lua's Tear",
+      "description": "[Goddess Strike] Increases M.Dodge Chance by 258, and upon hit, reduces the target's ATK by {0}% for 10 sec.",
+      "thumbnail": "heroes/Kasel/ut/4.png",
+      "story": "An azure-colored jewel that adorns the Holy Sword, Aea.\nIt is an intense condensation of sacred nature's spirit, bound by the teardrops of Lua, and has the mysterious power to guide the Guardian of Holy Sword on the path of light.",
+      "value": {
+        "0": {
+          "0": "6",
+          "1": "7",
+          "2": "8",
+          "3": "10",
+          "4": "11",
+          "5": "12"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up over [64ff64]16[-] sec.",
+    "description": "Summons the soul of [The Holy Sword, Aea] for 10 seconds. Kasel's attack increases by 14% and his physical defense by 23%.\n\nThe soul follows Kasel. Every 1 seconds, it heals nearby allies for 1.1% of their own maximum HP and deals physical damage equal to 142% of Kasel's attack to enemies in range. This healing cannot be a critical hit.",
+    "cooldown": "24",
+    "uses": "5",
+    "thumbnail": "heroes/Kasel/sw.png",
+    "advancement": {
+      "1": "Extends the Soul Weapon effect by 5 seconds.",
+      "2": "The soul's physical damage increases to 200% of attack."
+    },
+    "story": "The Holy Sword Aea was Lua’s protective will realized, and the essence of Lua’s love towards the world. However, the moment the warrior reached the light with Aea in his hands - even after finding out the harsh truth - her love took the form of a brilliant ray of light and shined solely only for the warrior.\n-'I was created to protect this world.\nHowever, from now on, I shall serve you solely as your sword in your mission. Noble, righteous warrior with a sublime heart, I give you my sincerest respect.'\nShe smiled brightly and blessed Kasel. So long as Kasel is determined to protect those precious to him, not because of Lua’s mission, but because of his own volition, Aea’s light will eternally shine upon him."
+  },
+  "splashart": "heroes/Kasel/sa.png",
+  "costumes": "heroes/Kasel/cos"
+}

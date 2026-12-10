@@ -1,0 +1,235 @@
+{
+  "id": "Kaulah",
+  "profile": {
+    "name": "Kaulah",
+    "title": "Kaulah, Chaman de la Foudre",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "800",
+    "damage_type": "Magical",
+    "gender": "Homme",
+    "age": "46",
+    "height": "210",
+    "race": "Orc",
+    "constellation": "Lasiphil la Prophétesse",
+    "birth": {
+      "month": 3,
+      "day": 11,
+      "monthName": "Mois de la Clairvoyance"
+    },
+    "like": "Ses congénères, la paix mondiale",
+    "dislike": "Malduk, la guerre",
+    "story": "Ce grand chaman orque manie la puissance de l'éclair. Il est le chef de la tribu Vent du Ciel et le doyen respecté de l'Alliance orque. Il a formé d'innombrables chamans orques qui le considèrent comme leur leader spirituel. Il est également un des rares chamans ayant des rêves clairvoyants et la sagesse nécessaire pour les interpréter.",
+    "thumbnail": "heroes/Kaulah/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Foudre",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Inflige [ffc800]183*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+115% ATQ[-] DEG M à un ennemi aléatoire [64ffff]5 fois[-] et inflige [fa96fa]Électrocute[-]. Ennemis affligés [fa96fa]Électrocute[-] sont stupéfaits pour [64ffff]2sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/1.png"
+    },
+    "2": {
+      "name": "Pluie de Soin",
+      "cost": "2",
+      "cooldown": "20",
+      "description": "Rend [ffc800] 124*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+78% ATQ [-] PV toutes les [64ffff]1 s[-], pour un total de [64ffff]5[-] soins. Pendant la compétence, le lanceur ne peut effectuer aucune autre action et les dégâts magiques subis par tous les alliés sont réduits de [64ff64]64 %[-].\n\n[ffc800] Coefficient d'éveil ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/2.png"
+    },
+    "3": {
+      "name": "Vent Rapide",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Pour [64ffff]9 sec[-], augmente l'Absolu ATQ de tous les alliés de [64ff64]351*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-], Vitesse d'ATQ de [64ff64]15%[-] et Crit de [64ff64]176[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/3.png"
+    },
+    "4": {
+      "name": "Chaine d'Éclair",
+      "cost": null,
+      "cooldown": "15",
+      "description": "Chaque [64ffff]15 sec [-], inflige [ffc800] 570*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+361% ATQ [-] DEG M à [64ffff]4 ennemi[-], inflige [fa96fa]Electrocute[-] pour [64ffff]20 sec [-], et [fa96fa] étourdit [-] la cible pour [64ffff]0.6 sec [-] sur un Coup critique.\nLes dommages pris sont réduits par [64ff64]15%[-] par [64ffff]1[-] ennemie affligée par [fa96fa]Electrocute[-], empilant jusqu'à [64ffff]3 fois [-].\n\n[fa96fa]Electrocute:[-] Inflige DEG M dans le temps égal à [ffc800]33.4% ATQ [-] tous les [64ffff]1 sec [-] pour [64ffff]20 sec [-].\n\n[ffc800] Coefficient d'éveil ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente Crit de [64ff64]250[-]."
+    },
+    "2": {
+      "II": "Augmente Taux de récupération de [64ff64]10%[-].",
+      "III": "Augmente Taux de récupération de [64ff64]15%[-].",
+      "IV": "Le montant de guérison est augmenté de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Crit est augmenté de [64ff64]25[-] pour la durée de la compétence."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Kaulah/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Augmente la cible est tout DEG reçus de 10% pour 10 sec.",
+          "thumbnail": "heroes/Kaulah/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Vous êtes immunisé contre les maladies d'état pendant l'incantation.",
+          "thumbnail": "heroes/Kaulah/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Le coût de PM est augmenté de de 1000, et chaque guérison restaure également 5% du PV max de la cible.",
+          "thumbnail": "heroes/Kaulah/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Restaurer 1000 PM à tous les alliés.",
+          "thumbnail": "heroes/Kaulah/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Tous les effets deviennent insaisissables.",
+          "thumbnail": "heroes/Kaulah/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Les effets [Décharge] deviennent insaisissables.",
+          "thumbnail": "heroes/Kaulah/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Si le nombre d'ennemis est 3 ou moins, supprime les effets bénéfiques de la cible.",
+          "thumbnail": "heroes/Kaulah/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / ATQ +14%",
+        "thumbnail": "heroes/Kaulah/perks/light.png"
+      },
+      "dark": {
+        "effect": "en subissant un coup → attaquant: vitesse d’attaque −12% (5 s), drain de mana 59 mana par seconde. intervalle minimal entre activations: 5 s.",
+        "thumbnail": "heroes/Kaulah/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Coventina, le Vent bleu",
+    "description": "À Attaque automatique, a une 30% possibilité de infliger DEG M égale à {0}% de l'ATQ à 2 ennemis aléatoires et de réduire leur attaque de {1}% pour 10 sec. S'ils sont choqués, ils sont stupéfaits 0.7 sec.",
+    "thumbnail": "heroes/Kaulah/uw.png",
+    "story": "Un bâton ressemblant à un oiseau-tonnerre à quatre ailes. Il fut effectivement créé à partir d'une plume d'oiseau-tonnerre, une créature sacrée chez les Orques Vent du Ciel. Le bâton donne le pouvoir de communiquer avec les cieux, de déchiffrer le temps et de contrôler les airs. Pour un chaman Vent du Ciel maîtrisant la foudre, ce bâton est l'outil idéal.",
+    "value": {
+      "0": {
+        "0": "140",
+        "1": "168",
+        "2": "196",
+        "3": "224",
+        "4": "252",
+        "5": "280"
+      },
+      "1": {
+        "0": "11",
+        "1": "13",
+        "2": "15",
+        "3": "18",
+        "4": "20",
+        "5": "22"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Bracelet de pierre de foudre",
+      "description": "[Foudre] Pour 5 sec, réduit la cible est Taux de récupération par 40% et réduit la cible est PM par {0}.",
+      "thumbnail": "heroes/Kaulah/ut/1.png",
+      "story": "Un bracelet fabriqué en pierre de foudre sacrée.\nÉgalement appelée « larmes du dieu de la foudre », la pierre dont il est fait décuple la puissance de Foudre. Il se transmet de génération en génération parmi les chamans orcs.",
+      "value": {
+        "0": {
+          "0": "125",
+          "1": "150",
+          "2": "175",
+          "3": "200",
+          "4": "225",
+          "5": "250"
+        }
+      }
+    },
+    "2": {
+      "name": "Masque oiseau-tonnerre",
+      "description": "[Pluie de Soin] Absorbe DEG de {0}% ATQ et crée un bouclier que accorde Immunité aux contrôles pour 1 sec lorsqu'il est utilisé sur les alliés avec PV complet.",
+      "thumbnail": "heroes/Kaulah/ut/2.png",
+      "story": "Masque de l’oiseau-tonnerre annonciateur de pluie. \nUne fois tombées les Gouttelettes de Soin du chaman Vent du Ciel, l’âme de l’oiseau-tonnerre reste auprès de ceux qui ont été touchés par Pluie de Soin et soigne leur enveloppe charnelle.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    },
+    "3": {
+      "name": "Décoration à plumes de Vent du Ciel",
+      "description": "[Vent Rapide] Réduit PM Coût par 1000 et ajoute un effet que augmente DEG Crit par {0}%.",
+      "thumbnail": "heroes/Kaulah/ut/3.png",
+      "story": "Plume d’un Oiseau-tonnerre, gardien de la pluie et du tonnerre. Les plus grands chamanes de la tribu Vent du ciel entrent en communion grâce aux plumes de l’Oiseau-tonnerre. Les chamanes utilisent cet accessoire en plume lorsqu’ils utilisent Vent Rapide\npour ne faire plus qu’un avec l’Oiseau-tonnerre, augmentant l’ATQ et la Vitesse d'ATQ de tous les alliés.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Pierre Vent du ciel",
+      "description": "[Chaine d'Éclair] Réduit la cible Vitesse d'ATQ de 20% et augmente tous DEG reçus par la cible de {0}% pour 7 sec.",
+      "thumbnail": "heroes/Kaulah/ut/4.png",
+      "story": "Une pierre mystérieuse qui invoque l'oiseau-tonnerre.\nRenfermant l'élémentaire de tonnerre, cette relique légendaire peut déchaîner la puissance infinie de l'oiseau-tonnerre.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]20[-] sec.",
+    "description": "Invoque l'âme du vent bleu, Coventina, se rétablissant [ffc800]2000[-] PM pour tous les alliés, réduisant Taux de récupération de tous les ennemis de [ff6464]30%[-] pour [64ffff]10sec[-], et chaque [64ffff]3sec[-], frappe un ennemi aléatoire avec la foudre, infligeant [ffc800]50% de l'ATQ[-] DEG M. Après [64ffff]10sec[-], inflige [ffc800]100% de l'ATQ[-] DEG M à tous les ennemis et dissipe effets positifs.",
+    "cooldown": "20",
+    "uses": "7",
+    "thumbnail": "heroes/Kaulah/sw.png",
+    "advancement": {
+      "1": "Modification de la réduction Taux de récupération à 48%.",
+      "2": "Augmente Pénétration DEF de tous les alliés de 159 pour la durée de compétence."
+    },
+    "story": "L'oiseau-tonnerre, gardien de la pluie et du tonnerre, était une créature mythique sacrée, qui était le symbole de la tribu Vent-du-ciel. Néanmoins, il n'avait jamais exercé la moindre influence aux êtres de la terre, parce qu'il croyait que chacun devait gérer son propre destin.\nAlors, lorsqu'il y a 100 ans, les démons les avaient attaqués pour la première fois, il s'était contenté de leur prêter ses pouvoirs, mais n'avait jamais agi directement. Mais son jugement quelque peu oisif finit par provoquer un énorme désastre.\nD'innombrables vies furent ôtées par les mains des démons, et Ogria ne put échapper à la destruction. Bien que la guerre ait pris fin avec la mort d'Angmund, le seigneur des ténèbres, et ce grâce à Kyle, l'oiseau-tonnerre regretta amèrement la tragédie de cette guerre. Plus de 100 ans s'étaient écoulés depuis, et la blessure du passé était en train de se cicatriser peu à peu. Puis les ténèbres s'abattirent de nouveau sur le monde, et Ogria dut encore faire face au danger. Les orcs furent tués par les démons, et le grand chef Sieg lui-même fut terrassé. Et les défunts se transformèrent en morts-vivants et attaquèrent leurs anciens membres de tribu. Bien que Kaulah résistait désespérément en compagnie des survivants, il ne pouvait pas tenir longtemps. Alors l'oiseu-tonnerre, pour ne pas répéter ses fautes du passé, et pour sauver Ogria en péril, décida de passer aux actes. Il descendit sur terre et écouta Kaulah lui faire un résumé de la situation. Et il lui promit de lui accorder de grand cœur sa véritable puissance, pour veiller sur Ogria plongé dans le chaos. En entrant en communion avec l'oiseau-tonnerre sacré, Kaulah put manier les pouvoirs de la créature mythique, et sa force sacrée pourrait purifier toutes les ténèbres malveillantes sur terre."
+  },
+  "splashart": "heroes/Kaulah/sa.png",
+  "costumes": "heroes/Kaulah/cos"
+}

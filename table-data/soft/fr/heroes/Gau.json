@@ -1,0 +1,235 @@
+{
+  "id": "Gau",
+  "profile": {
+    "name": "Gau",
+    "title": "Gau, Barbare des Terres gelées",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "500",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "33",
+    "height": "231",
+    "race": "Barbare",
+    "constellation": "Layan la Justiciére",
+    "birth": {
+      "month": 9,
+      "day": 23,
+      "monthName": "Mois de la Vérité"
+    },
+    "like": "Les enfants et les animaux",
+    "dislike": "Les personnes destructives et violentes",
+    "story": "Gau est un puissant guerrier du royaume barbare. Dès qu'il maniait ses deux haches, un bain de sang s'ensuivait. Sa férocité légendaire avait fait de lui un guerrier redouté. Cependant, il disparut soudainement pendant dix ans et, à son retour, il avait changé du tout au tout. Ses tendances violentes avaient disparu, même lorsque les autres le critiquaient. Au lieu de cela, il répond par des sourires et un rire jovial. C'est particulièrement surprenant de le voir sourire avec bonté aux enfants et aux animaux.",
+    "thumbnail": "heroes/Gau/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Fracasser",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Inflige [ffc800]281*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+177% ATQ[-] DEG P aux ennemis de la gamme [64ffff]2 fois[-]. La première frappe frappe les ennemis [fa96fa]down[-] pour [64ffff]1.5sec[-]. Cette compétence applique la pénétration de la défense [ff6464]800[-] plus haut.\n\n[ffc800]Coefficient d'éveil([-]★1Z ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/1.png"
+    },
+    "2": {
+      "name": "Rugissement de Bataille",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Pour [64ffff]8 sec[-], augmente l'Absolu ATQ de tous les alliés de [64ff64]302*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-], Vitesse d'ATQ de [64ff64]10%[-], et Absolue DEF P de [64ff64]91*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/2.png"
+    },
+    "3": {
+      "name": "Vortex",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Charges à l ' avance inflige [ffc800]115*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+72.9% ATQ[-] DEG P aux ennemis voisins [64ffff]12 fois[-]. Pendant l'incantation, la roulette est à l'abri des effets de statut. Le dernier coup gèle les ennemis pour [64ffff]2sec[-] et augmente DEG P reçus de [64ff64]16%[-] pour [64ffff]10 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/3.png"
+    },
+    "4": {
+      "name": "Accès de Rage",
+      "cost": null,
+      "cooldown": null,
+      "description": "Toutes les [64ffff]1 sec[-], augmente l'ATQ absolue de [64ff64]8*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-], la Résistance aux effets de statut de [64ff64]8[-] et les DEG infligés aux ennemis non-héros de [64ff64]0.8%[-]. Cet effet peut se cumuler jusqu'à [64ffff]30 fois[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Gau/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Les bonus d'attaque et de défense sont augmentés de [64ff64]10%[-].",
+      "III": "Les bonus d'attaque et de défense sont augmentés de [64ff64]15%[-].",
+      "IV": "Les bonus d'attaque et de défense sont augmentés de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Dessine dans les ennemis voisins pendant l'incantation."
+    },
+    "4": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Résistance aux effets de statut augmente de 8 pour chaque pile."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Gau/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Chaque utilisation augmente endommage de 15%. Cet effet empile jusqu'à 10 fois.",
+          "thumbnail": "heroes/Gau/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Tous les effets deviennent insaisissables.",
+          "thumbnail": "heroes/Gau/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "ATQ augmentation du montant augmente de 50%.",
+          "thumbnail": "heroes/Gau/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Temps de recharge est réduit de 3 sec.",
+          "thumbnail": "heroes/Gau/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Pendant l’incantation: lanceur · tous les dégâts subis −76%.",
+          "thumbnail": "heroes/Gau/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Tous les effets deviennent insaisissables.",
+          "thumbnail": "heroes/Gau/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "La défense est réduite de 3% par charge, mais DEG infligés vers des ennemis non-héros est changé en 2.1%.",
+          "thumbnail": "heroes/Gau/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / ATQ +14%",
+        "thumbnail": "heroes/Gau/perks/light.png"
+      },
+      "dark": {
+        "effect": "Toutes les 1 secondes, le lanceur récupère des PV à hauteur de 1.1% de son attaque. Plus le lanceur a perdu de PV, plus sa statistique de réduction des dégâts augmente, jusqu’à 68.",
+        "thumbnail": "heroes/Gau/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Numinu, l'Oiseau sacré",
+    "description": "PV max augmente de {0}% et Attaques automatiques avoir une 15% possibilité de infliger supplémentaires DEG P égale à {1}% de l'ATQ et geler la cible pour 1 sec.",
+    "thumbnail": "heroes/Gau/uw.png",
+    "story": "On dit qu'une bête sacrée protège les barbares de la Montagne Enneigée Terre-Venteuse. Cette bête, capable de dissiper la puissance des ténèbres, est un phénix bleu composé de glace. Numinu a été créé sous la forme de cette bête. Son nom signifie « sacré ». Il a été conçu dans une glace qui ne fond jamais. Les barbares considèrent cette arme comme une relique sacrée et la donnent à leur meilleur guerrier. Celui qui la manie doit être leur plus fort de tous les barbares, au point d'être considéré comme leur roi.",
+    "value": {
+      "0": {
+        "0": "17",
+        "1": "20",
+        "2": "24",
+        "3": "27",
+        "4": "31",
+        "5": "34"
+      },
+      "1": {
+        "0": "311",
+        "1": "352",
+        "2": "404",
+        "3": "466",
+        "4": "539",
+        "5": "622"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Casque du roi de givre",
+      "description": "[Fracasser] Augmente DEG par {0}% et réduit Temps de recharge par 3 sec.",
+      "thumbnail": "heroes/Gau/ut/1.png",
+      "story": "Un casque usé ayant appartenu au roi des géants de givre.\nIl fut porté par le roi des géants de givre, en proie aux ténèbres. Gau conserve ce casque brisé en mémoire de ce héros déchu, dans l'espoir que la tragédie de la Montagne Enneigée Terre-Venteuse ne se reproduise pas.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Corne de combattant",
+      "description": "[Rugissement de Bataille] Nettoie tous les alliés et augmente Tous alliés Vol de vie par {0}% pour la durée.",
+      "thumbnail": "heroes/Gau/ut/2.png",
+      "story": "Trompette fabriquée à partir d’une corne d’Orox, la bête gardienne de la montagne enneigée de Terre-Venteuse.\nOrox de la montagne enneigée accorde aux nobles guerriers une grande puissance ainsi que la capacité de discerner la vérité. \nUne fois qu’un guerrier a reçu la bénédiction d’Orox, il lui suffit de souffler dans cette trompette pour enflammer le moral de ses camarades et doter leur esprit d’une grande clarté.",
+      "value": {
+        "0": {
+          "0": "3",
+          "1": "3.6",
+          "2": "4.2",
+          "3": "4.8",
+          "4": "5.4",
+          "5": "6"
+        }
+      }
+    },
+    "3": {
+      "name": "Coupe barbare",
+      "description": "[Vortex] Pendant l’incantation, le lanceur est immunisé contre les effets de contrôle. Les coups successifs infligent 50% de dégâts supplémentaires. Le dernier coup augmente de {0}% supplémentaires les dégâts physiques subis par la cible.",
+      "thumbnail": "heroes/Gau/ut/3.png",
+      "story": "La coupe du roi barbare qui s’installa en premier dans les montagnes neigeuses. Lorsque le premier roi barbare s’installa à Terre-Venteuse, il jura de devenir le gardien des montagnes enneigées et partagea sa coupe avec les êtres sacrés des montagnes. La Coupe barbare est imprégnée de la magie protectrice du loup de givre, ce qui augmente l’ATQ de Vortex et l’effet de Gel.",
+      "value": {
+        "0": {
+          "0": "8",
+          "1": "10",
+          "2": "11",
+          "3": "13",
+          "4": "14",
+          "5": "16"
+        }
+      }
+    },
+    "4": {
+      "name": "Bracelet de perleneige",
+      "description": "[Accès de Rage] Change le nombre max de piles en 40 et après avoir gagné des piles 30, augmente possède Pénétration DEF de {0}.",
+      "thumbnail": "heroes/Gau/ut/4.png",
+      "story": "Un bracelet fait à partir d'une perleneige.\nLes enfants de l'orphelinat l'ont offert à Gau pour son anniversaire, pour tenter de le consoler de la perte de ses frères et sœurs barbares.\nLa perleneige est une fleur qui symbolise l'espoir et le réconfort.",
+      "value": {
+        "0": {
+          "0": "240",
+          "1": "288",
+          "2": "336",
+          "3": "384",
+          "4": "432",
+          "5": "480"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]4[-] fois.",
+    "description": "invocation de l’âme: Numinu, l'Oiseau sacré → [Tempête de Numnenu]. intervalle 0.5 s → ennemis dans la zone: dégâts physiques (27.3% × attaque), vitesse d’attaque −1% (5 s). vitesse d’attaque ↓ · max. 10 cumuls. au maximum de cumuls → dégâts physiques subis +16% (5 s), gel (1.2 s).",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Gau/sw.png",
+    "advancement": {
+      "1": "Augmente la durée de la tempête de Numininu et l'âme de 4 sec.",
+      "2": "Change l'augmentation de DEG P les ennemis prennent à 26%, et chaque frappe dissipe effets positifs de l'ennemi."
+    },
+    "story": "Bien que Gau possédât Numinu, que seul le plus puissant des guerriers Barbares pouvait manier,\nil n'osa pas l'employer pour de bon.\nNuminu, un trésor sacré des Barbares, était effectivement un équipement béni, capable de repousser les ténèbres.\nPuisque Gau avait quitté le royaume Barbare, abandonnant les siens, il ne pouvait sans honte utiliser Numinu devant son peuple.\nIl se contentait donc d'apporter en silence son aide à la reconstruction du royaume, afin d'expier ses actes passés.\nCependant, son dévouement finit par porter ses fruits.\nLes Barbares furent émus par la droiture de Gau et se mit à le considérer comme leur chef.\nNuminu, qui avait tout observé depuis le début, s'envola avant de se révéler devant son propriétaire.\nCe fut à cet instant que Gau connut une nouvelle naissance en tant que le véritable roi des Barbares."
+  },
+  "splashart": "heroes/Gau/sa.png",
+  "costumes": "heroes/Gau/cos"
+}

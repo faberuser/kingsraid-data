@@ -1,0 +1,235 @@
+{
+  "id": "Priscilla",
+  "profile": {
+    "name": "Priscilla",
+    "title": "Zofe aus Stahl Priscilla",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "4400",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "27",
+    "height": "168",
+    "race": "Menschen",
+    "constellation": "Mertis, die Wächterin",
+    "birth": {
+      "month": 1,
+      "day": 15,
+      "monthName": "Monat des Schutzes"
+    },
+    "like": "Waffenbrüder; ihre Dame; hübsche Kleidung für ihre Dame",
+    "dislike": "Unordentlichkeit; Ungerechtigkeit",
+    "story": "Eine frühere Offizierin der Streitkräfte von Orvelia. Nach einem fehlgeschlagenen Versuch, Korruption unter den militärischen Führern aufzudecken, wurde sie entlassen. Um ihre korrupten Machenschaften geheim halten zu können, schickten die Militärs immer wieder Auftragsmörder, um sie zu beseitigen. Ihr langer und einsamer Kampf forderte langsam psychischen und physischen Tribut. Eines Tages bot ihr die aristokratische Daphnel-Familie ihren Schutz im Gegenzug für ihre Dienste. Sie willigte ein und arbeitet seitdem als Aishas Magd im Turm der Weisen. Bis heute versieht sie hingebungsvoll ihren Dienst als Leibwächterin. Ihre gesamten Einkünfte schickt sie allerdings an einen unbekannten Empfänger.",
+    "thumbnail": "heroes/Priscilla/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Präziser Stoß",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]504*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 319% des ANG[-] Körp. Schaden Feinde in einem frontalen Bereich und betäubt sie für [64ffff]1[-]Sek Dieser Angriff ist garantiert für Crit.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/1.png"
+    },
+    "2": {
+      "name": "Zangenangriff",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Entfernt Debuffs von [64ffff]self[-] und [64ffff]3 Verbündeten[-] mit dem höchsten ANG und gewährt [fa96fa][Assault][-] für [64ffff]10[-] Sek.\n\n[fa96fa][Assault][-]: Erhöht Absolute ANG by [64ff64]10%[-] von Priscilla ANG + [64ff64] 55*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) [-].\n\n[ffc800] Erweckungskoeffizient ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/2.png"
+    },
+    "3": {
+      "name": "Wirbelnder Tanz",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]1981*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 1256% des ANG[-] Körp. Schaden zu Feinden in einem kreisförmigen Bereich und zieht sie zu sich selbst. Wenn unter [fa96fa][Ansturm][-], erhöht erlittener Körp. Schaden um [ff6464]40[-]% für [64ffff]10[-]Sek.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/3.png"
+    },
+    "4": {
+      "name": "Waffenbeherrschung",
+      "cost": null,
+      "cooldown": null,
+      "description": "Erhöht Absolut ANG um [64ff64]192*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] und VERT-Durchdringung um [64ff64]160[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "ANG Boost wird erhöht um [64ff64]10[-] %.",
+      "III": "ANG Boost wird erhöht um [64ff64]15[-] %.",
+      "IV": "ANG Boost wird erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "ANG Boost wird erhöht um [64ff64]10[-] %.",
+      "III": "ANG Boost wird erhöht um [64ff64]15[-] %.",
+      "IV": "Krit. Schaden erhöht um [64ff64]16[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Ändert Betäubung Dauer in 1.8 Sek.",
+          "thumbnail": "heroes/Priscilla/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Der garantierte Kritischer Treffer-Effekt wird entfernt, aber Krit. Schaden wird erhöht um 150%.",
+          "thumbnail": "heroes/Priscilla/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Erhöht Mana Kosten um 1000, aber erhöht Dauer um 5 Sek.",
+          "thumbnail": "heroes/Priscilla/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Während in [fa96fa][Ansturm][-], auf Normaler Angriff, erhöht das Ziel Körp. Schaden genommen um 25% für 5 Sek.",
+          "thumbnail": "heroes/Priscilla/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Auf a Kritischer Treffer, Abklingzeit reduziert wird um 10%.",
+          "thumbnail": "heroes/Priscilla/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Wenn es nur 1 Gegner gibt, beschädige erhöht um 80%.",
+          "thumbnail": "heroes/Priscilla/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Angriff erhöhen Menge erhöht um 40%.",
+          "thumbnail": "heroes/Priscilla/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Krit. Chance erhöht um 250.",
+          "thumbnail": "heroes/Priscilla/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG +14%",
+        "thumbnail": "heroes/Priscilla/perks/light.png"
+      },
+      "dark": {
+        "effect": "alle Verbündeten: Angriff +(5% × Priscilla Angriff), physische Verteidigung +(5% × Priscilla physische Verteidigung).",
+        "thumbnail": "heroes/Priscilla/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Wirbeltanz, Excilius",
+    "description": "Fähigkeit 1 oder Fähigkeit 3 · bei Treffer → pro getroffenem Ziel × 1: verbleibende Abklingzeit −{0} Sek., Anwender: Angriffsgeschwindigkeit +{1}% (5 Sek.). Angriffsgeschwindigkeit Bonus: max. 10 Stapel.",
+    "thumbnail": "heroes/Priscilla/uw.png",
+    "story": "Während ihrer militärischen Karriere erschlug Priscilla zahllose Feinde mit ihrer Hellebarde. Obwohl die Hellebarde nach ihrem Ruhestandsantritt in einen reparaturbedürftigen Zustand verfiel, wurde sie später als Excilius wiedererweckt. Dieses Upgrade war Teil des Auftrags an Annette, die für Aisha Mahitra herstellen sollte. Diese rasiermesserscharfe und unglaublich robuste neue Waffe verfügt über die magische Kraft, ihre Feinde anzuziehen. Diejenigen, die Priscilla beim Kampf gegen ihre dämonischen Feinde gesehen hatten, sprachen darüber als handelte es sich dabei um einen unaufhaltsamen Sturm.",
+    "value": {
+      "0": {
+        "0": "1",
+        "1": "1.2",
+        "2": "1.4",
+        "3": "1.6",
+        "4": "1.8",
+        "5": "2"
+      },
+      "1": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Gewicht des wütenden Angriffs",
+      "description": "[Präziser Stoß] Erhöht Schaden um 50% und für 10 Sek, verringert das Ziel Körp. Blockchance um {0}.",
+      "thumbnail": "heroes/Priscilla/ut/1.png",
+      "story": "Ein Gewicht, das an der Unterseite von Excilius’ Griff angebracht ist.\nEs hilft Priscilla dabei, eine bessere Balance zu finden, um verlässlichere und präzisere Angriffe ausführen zu können. Als Annette ihre Hellebarde zu Excilius verstärkt hatte, ersetzte sie auch das Gewicht. Durch technomagische Verstärkung konnte der Härtegrade des Gewichts deutlich erhöht werden, sodass sie jetzt mit noch größerer Präzision zuschlagen kann.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "2": {
+      "name": "Schickes Teeservice",
+      "description": "[Zangenangriff] Erhöht den ANG-Bonus um {0}% und verringert alle verbleibenden Abklingzeiten des Anwenders und des anvisierten Verbündeten um 15%.",
+      "thumbnail": "heroes/Priscilla/ut/2.png",
+      "story": "Aishas Lieblings-Keramikteetassen, die Priscilla jederzeit bereithält. \nLuxuriöse Teetassen, die aus dem besten Ton des östlichen Kontinents jenseits des Meeres hergestellt wurden. Sie werden größtenteils zum Teetrinken mit Aisha benutzt, aber auch für den „Zangenangriff“ mit Priscilla.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Magischer Stein der Schwerkraft",
+      "description": "[Wirbelnder Tanz] Erhöht Schaden um {0}% und betäubt das Ziel für 1.8 Sek.",
+      "thumbnail": "heroes/Priscilla/ut/3.png",
+      "story": "Das erste magische Werkzeug, das von einem lila Zauberer hergestellt wurde. Das erste Geschenk, das Aisha verlieh. Aisha schuf dieses magische Werkzeug, weil sie ein schlechtes Gewissen hatte, dass Priscilla bei ihrem „Wirbelnden Tanz“ so viel Kraft verbraucht. Der Manastein der Schwerkraft befreit den Körper beim Wirbelnden Tanz von der Schwerkraft und verstärkt dessen Effekt.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Unruhebringer",
+      "description": "[Waffenbeherrschung] Erhöht ANG Boost um 50% und erhöht besitzen Körp. VERT um {0}%.",
+      "thumbnail": "heroes/Priscilla/ut/4.png",
+      "story": "Eine Hellebarde, die Priscilla zum Üben benutzte.\nDer Sturm des Krieges wurde mit diesem schäbigen, alten Speer entfesselt.\nPriscilla hat ihn hin und wieder herausgeholt, um sich ihre Ausbildung wieder ins Gedächtnis zu rufen.\nSo konnte sie ihrem Lebensstil immer treu bleiben und ihre Herrin vor allen Gefahren beschützen.",
+      "value": {
+        "0": {
+          "0": "12",
+          "1": "14",
+          "2": "17",
+          "3": "19",
+          "4": "22",
+          "5": "24"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]19[-] Sek.",
+    "description": "Seelenbeschwörung: Wirbeltanz, Excilius (12 Sek.). Anwender: Angriff +43%, kritischer Schaden +54%. Verbündete (höchster magischer Angriff) × 3: Angriff +21%, kritischer Schaden +43%, immun gegen Kontrolleffekte (0.8 Sek.).",
+    "cooldown": "18",
+    "uses": "6",
+    "thumbnail": "heroes/Priscilla/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Während der Wirkung verursachen die 3 Verbündeten mit dem höchsten magischen Angriff 17% mehr Schaden an Gegnern."
+    },
+    "story": "Excilius erinnert sich.\nEr erinnert sich an den Krieger mit einer starken Seele, der den eisernen Willen zeigt.\nDie Zeit, als sie sagte, dass er gute Arbeit geleistet hatte.\n\nExcilius fühlt es.\nIhre Hand, die gezittert hat, als sie wieder eine Kriegerin traf.\nDieser eiserne Wille, den er in den Fingerspitzen fühlte, ist in ihm aufgesogen worden.\n\nSie wird mich wecken, und ich werde sie, die alle beschützen will, wie einen eisernen Sturm beschützen."
+  },
+  "splashart": "heroes/Priscilla/sa.png",
+  "costumes": "heroes/Priscilla/cos"
+}

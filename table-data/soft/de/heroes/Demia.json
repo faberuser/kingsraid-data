@@ -1,0 +1,251 @@
+{
+  "id": "Demia",
+  "profile": {
+    "name": "Demia",
+    "title": "Stählerne Festung Demia",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2000",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "25",
+    "height": "184",
+    "race": "Menschen",
+    "constellation": "Mertis, die Wächterin",
+    "birth": {
+      "month": 1,
+      "day": 30,
+      "monthName": "Monat des Schutzes"
+    },
+    "like": "Einem gerechten Monarchen zu dienen",
+    "dislike": "Kleingeistige Leute, die andere betrügen",
+    "story": "Demia Si Ziltrion. Die Kommandantin der Ritterwache von Orvel. Sie ist eine mächtige und ehrwürdige Ritterin, die eine Lanze und einen riesigen Schild führt. Es heißt, es wäre nahezu unmöglich, ihren Schild zu durchbrechen. Als Ritterkommandantin hat sie ein großes Herz für ihre Untergebenen und ist bereit, jede nötige Pflicht im Dienste ihres Landes zu erfüllen. Da sie die jüngste Veränderung der Stimmung innerhalb des königlichen Palasts bermerkt hat, hofft sie, Clause so bald wie möglich als neuen Kommandanten ernennen zu können, um Scarlet vor dem Zorn der Adeligen beschützen zu können.",
+    "thumbnail": "heroes/Demia/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Durdringung",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Sticht mit dem Speer auf einen entfernten Gegner ein, verursacht [ffc800]426*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 269% des ANG[-] physischen Schaden und [fa96fa]zieht[-] das Ziel vor sich. Fügt anschließend Gegnern vor sich [ffc800]1338*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 848% des ANG[-] physischen Schaden zu und [fa96fa]betäubt[-] alle vom zweiten Angriff getroffenen Gegner für [64ffff]2 Sek.[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/1.png"
+    },
+    "2": {
+      "name": "Siegeswille",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "für [64ffff]20 Sek[-], erhöht Eigene Gesamte Blockchance um [64ff64]600[-] und alle Blocks Schadensverringerung um [64ff64]80[-].\n Während dieser Effekt aktiv ist, greifen auf Block Gegner in Reichweite um sich herum an, verursacht dabei [ffc800]20*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+12.5% des ANG[-] Körp. Schaden und verringert dabei von ANG um [ff6464]25%[-].\n\n Wenn die Blockchance jedes Attributs überschreitet [64ffff]100%[-], alle [64ffff]2.5%[-] Überschüssige Blockchance wird umgewandelt in [64ff64]1%[-] Block Schadensverringerung des entsprechenden Attributs.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/2.png"
+    },
+    "3": {
+      "name": "Stählerne Festung",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "für [64ffff]7 Sek[-]erlaubt allen Verbündeten, alle zu blockieren Schaden Unabhängig von Block Chance während der Vorbereitung auf den Sprung.\n Während der Vorbereitung auf den Sprung, Gewinne Immunität gegen Massenkontrolle wann Demia Eingehende Blöcke Schaden, erhöht der Sprungangriff Schaden um [64ff64]8%[-] und verursacht [ffc800]47*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+29.4% des ANG[-] Körp. Schaden dem angreifenden Feind. Wenn die Vorbereitung endet, springt zum nächsten Feind, verursacht dabei [ffc800]464*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+293% des ANG[-] Körp. Schaden und zufügen [fa96fa]Betäubung[-] für [64ffff]1 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/3.png"
+    },
+    "4": {
+      "name": "Speerspitze",
+      "cost": null,
+      "cooldown": null,
+      "description": "Erhöht Alle absoluten VERT um [64ff64]143*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-], Gesamte Blockchance um [64ff64]300[-] und All Block Schadensverringerung um [64ff64]90[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht die Dauer von Betäubung um [64ff64]0.5[-] Sek."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht ANG Reduktion um [ff6464]50%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht VERT Boost um [64ff64]10%[-].",
+      "III": "Erhöht VERT Boost um [64ff64]15%[-].",
+      "IV": "Erhöht VERT Boost um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000, aber zieht in 2 Feinde.",
+          "thumbnail": "heroes/Demia/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Verringert alle VERT der getroffenen Gegner um 7% für 14 Sek.",
+          "thumbnail": "heroes/Demia/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Demia/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Alle VERT aller Verbündeten wird zusätzlich erhöht um 6%.",
+          "thumbnail": "heroes/Demia/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Beim Ausführen des Sprungangriffs werden Ladungen gegen den Feind mit dem höchsten Angriff erhoben.",
+          "thumbnail": "heroes/Demia/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "alle Verbündeten: Schadensreduktionswert +110 (12 Sek.).",
+          "thumbnail": "heroes/Demia/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Erhöht der Absolute VERT Bonus um 50%.",
+          "thumbnail": "heroes/Demia/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Gesamte Blockchance aller Verbündeten wird zusätzlich erhöht um 50.",
+          "thumbnail": "heroes/Demia/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ALLE VERT +11%",
+        "thumbnail": "heroes/Demia/perks/light.png"
+      },
+      "dark": {
+        "effect": "Zu Beginn jeder Schlacht, verringert alle Gegner ANG um 11% für 10 Sek. Dieser Effekt kann nicht entfernt werden.",
+        "thumbnail": "heroes/Demia/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Blaues Licht, Arpheus",
+    "description": "Erhöht Alle VERT aller Verbündeten um {0}%.\nUpon Block, hat eine {1}% Chance, {2} Mana wiederherzustellen und die Abklingzeit aller Fähigkeiten um {3} Sek zu reduzieren.",
+    "thumbnail": "heroes/Demia/uw.png",
+    "story": "Eines Tages wurde im Territorium von Ziltrion eine Ader mächtigen Manas entdeckt. Als Demia diese untersuchte, fand sie ein blaues Erz, das sie noch nie zuvor gesehen hatte. Zahlreiche Zauberer und Alchemisten studierten dieses geheimnisvolle Erz, das zugleich Edelstein und Metall war, doch niemand vermochte, ihre Zusammensetzung zu ergründen. Jin, der Schmied, hatte allerdings eine andere Idee. Als er das Erz erblickte, bot er Demia mit einem breiten Grinsen an, daraus mächtige Ausrüstung zu schmieden. Tatsächlich schmiedete er daraus eine Lanze und einen Schild, beide mit dem blauen Schimmern des Manas und härter als ein Diamant.",
+    "value": {
+      "0": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      },
+      "1": {
+        "0": "12.5",
+        "1": "15",
+        "2": "17.5",
+        "3": "20",
+        "4": "22.5",
+        "5": "25"
+      },
+      "2": {
+        "0": "150",
+        "1": "180",
+        "2": "210",
+        "3": "240",
+        "4": "270",
+        "5": "300"
+      },
+      "3": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Kiste von Ziltrion",
+      "description": "[Durdringung] Während des Einsatzes steigen die Genauigkeit um 600 und die Kontrollgenauigkeit um {0}.",
+      "thumbnail": "heroes/Demia/ut/1.png",
+      "story": "Eine alte Kiste, die von einer Generation der Familie Ziltrion an die nächste weitergegeben wird.\nEin Fotoalbum mit allen Familienmitgliedern von der ersten Generation bis zur jetzigen wird von einem mächtigen Zauber im Inneren der Kiste beschützt. Demias Mutter macht sich sorgen um ihre Tochter, die sich dazu entschlossen hat, das Schild von Orvelia zu sein. Wann immer Demia in die Schlacht marschiert, betet sie zu der Truhe und bittet um die sichere Rückkehr ihrer Tochter.",
+      "value": {
+        "0": {
+          "0": "300",
+          "1": "360",
+          "2": "420",
+          "3": "480",
+          "4": "540",
+          "5": "600"
+        }
+      }
+    },
+    "2": {
+      "name": "Schild der Entschlossenheit",
+      "description": "[Siegeswille] Erhöht besitzen alle VERT um {0}% und verringert alle VERT der Gegner, die vom Gegenangriff um 14% für 10 Sek getroffen wurden.",
+      "thumbnail": "heroes/Demia/ut/2.png",
+      "story": "Ein hölzerner Schild, mit dem Demia als Kind übte. Er wurde schon über tausend Mal benutzt und ist sehr abgewetzt. \nDemia setzt ihn ein, um ihre Beherrschung wiederzuerlangen, wenn sie spürt, dass sie an ihre Grenzen stößt.\nIhr Stolz als Ritterin von Orvelia kommt wieder hoch, wenn sie diesen alten, abgenutzten Schild sieht.",
+      "value": {
+        "0": {
+          "0": "12",
+          "1": "14",
+          "2": "17",
+          "3": "19",
+          "4": "22",
+          "5": "24"
+        }
+      }
+    },
+    "3": {
+      "name": "Energie des Schutzes",
+      "description": "[Stählerne Festung] All Block Schadensverringerung aller Verbündeten wird erhöht um 27% und Betäubung Dauer des Sprungangriffs wird erhöht um {0} Sek.",
+      "thumbnail": "heroes/Demia/ut/3.png",
+      "story": "Ein Stein, der die Seele davor bewahrt, vom Bösen übernommen zu werden. Er leuchtet nur für kurze Zeit im Morgengrauen, ist also schwer zu finden. Eines Tages, als Demia müde vom Kampf war, legte ihr ein Gefährte dies in die Hände. Auch wenn es ein Gefährte ist, den sie nie wieder sehen kann, ... nimmt Demia diesen Stein immer mit, wenn sie in die Schlacht zieht. Sie tut ihr Bestes, um ihren Schwur aufrechtzuerhalten, die Opfer ihrer Gefährten nicht umsonst werden zu lassen.",
+      "value": {
+        "0": {
+          "0": "1.6",
+          "1": "1.9",
+          "2": "2.2",
+          "3": "2.6",
+          "4": "2.9",
+          "5": "3.2"
+        }
+      }
+    },
+    "4": {
+      "name": "Ring von Ziltrion",
+      "description": "[Speerspitze] Jeder 1 Sek, auf Block, gewinnt TP gleich 32% von Alle VERT und erhöht die Absolute VERT Erhöhung Betrag um {0}% für 6 Sek. Die VERT erhöhen Effekt-Stacks auf 5 Mal.",
+      "thumbnail": "heroes/Demia/ut/4.png",
+      "story": "Ein Ring, der den Oberhäuptern der Ziltrion-Familie überreicht wird.\nEr ist mit einem blauen Juwel verziert, der den Ziltrions von der königlichen Familie von Orvel geschenkt wurde.\nDer Ring ist für die Anführer das Symbol der ewigen Loyalität der Familie und diese Anführer gehörten zu den ersten Bestrafern der Verräter.",
+      "value": {
+        "0": {
+          "0": "5.6",
+          "1": "6.7",
+          "2": "7.8",
+          "3": "9",
+          "4": "10",
+          "5": "11.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]4[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Blaues Licht, Arpheus ([64ffff]18[-] Sek.). alle Verbündeten: Blockchance +[64ff64]160[-], Schadensreduktion beim Blocken +[64ff64]80[-]. Intervall [64ffff]1[-] Sek. → nahe Gegner: physischer Schaden [ffc800]12.7% × ANG[-]. bei Ablauf → physischer Schaden [ffc800]227% × ANG[-], [fa96fa]Stille[-] ([64ffff]0.7[-] Sek.).",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Demia/sw.png",
+    "advancement": {
+      "1": "Intervall [64ffff]1[-] Sek. → nahe Verbündete: Mana +[64ff64]100[-].",
+      "2": "Wenn die Dauer endet, entfernt negative Effekte von Verbündeten in der Nähe."
+    },
+    "story": "Das verdächtige Rubinenerz, der zur Lanze und zum Schild von Demia wurde, war nichts anderes als ein Stück des Gedenkstein des alten legendären Ritters Arpheus.\nVor langer Zeit fanden die ersten Vorfahren der Ziltrion-Familie in ihrem tief gelegenen Erzgang Spuren von Ritualen, die die Geister besänftigen sollten. So seltsam es auch war, sie betrachteten es als heilig und zollten höchsten Respekt. Am Ende versiegelten sie den Eingang zu diesem heiligen Ort, um zu verhindern, dass Außenstehende den Ort betreten.\nDer rituale Gedenkstein schlummerte lange Zeit im tiefsten Teil des Erzganges und schaffte es irgendwie, unzählige geografische Verschiebungen zu überstehen. Bis an dem Tag, an dem Demia, der Nachfahre der Ziltrion-Familie, es entdeckte.\n\nWeder ein menschlicher Zauberer noch ein Alchemist konnten die Bestandteile dieses bizarren Steinstücks herausfinden. Nur der Schmied Jin, der ein Drache ist, erkannte die rätselhafte Seele im Stein.\n\n- Das Steinstück hat sie als seinen Meister ausgewählt.\n\nJin, der genau wusste, was er zu tun hat, fertigte eine spezielle Lanze und einen Schild an.\nEine Waffe nur für sie.\n\nSeitdem hat Demia Orvelia mit dieser Lanze und dem Schild verteidigt, um der Nation willen.\nIn dem Moment, als Demia für die Prinzessin ihr Leben riskierte, zeigte der legendäre Ritter Arpheus, der von ihrer Tapferkeit gesegnet wurde, seine wahre Gestalt und strahlte ein blaues Licht aus.\n\n- Ich, Arpheus, schwöre heute, dass ich mit diesem starken Ziltrion-Ritter zusammen kämpfen werde."
+  },
+  "splashart": "heroes/Demia/sa.png",
+  "costumes": "heroes/Demia/cos"
+}

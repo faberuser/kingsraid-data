@@ -1,0 +1,235 @@
+{
+  "id": "Jane",
+  "profile": {
+    "name": "Jane",
+    "title": "Jane, Corps d'Albâtre",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2500",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "118",
+    "height": "150",
+    "race": "Mort-vivant",
+    "constellation": "Armil le Vénéré",
+    "birth": {
+      "month": 4,
+      "day": 17,
+      "monthName": "Mois de la Vie"
+    },
+    "like": "Je ne me souviens pas trop mais... Ma...",
+    "dislike": "Les gros os...",
+    "story": "Elle était autrefois la princesse de l'ancien Grand-Duché de Gray, rayé de la carte par les envahisseurs démoniaques durant la guerre des démons et qui détenait d'innombrables secrets, notamment les ruines et technologies d'une ancienne civilisation. Jane périt, et ces secrets disparurent avec elle. Plus tard, elle fut ramenée à la vie sous forme de mort-vivant par Malduk, un officier de haut rang et stratège de l'Armée des ténèbres. Elle reçut une nouvelle conscience grâce à une ancienne magie maléfique. Elle cherche désormais à partir à la recherche de son passé et ses souvenirs perdus.",
+    "thumbnail": "heroes/Jane/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Rites Funéraires",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "ennemis dans la zone: dégâts magiques [ffc800]313*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+198% × ATQ[-], repoussement ([64ffff]1.1[-] s). puis → [fa96fa]Étourdissement[-] ([64ffff]1.1[-] s).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/1.png"
+    },
+    "2": {
+      "name": "Marque de la Mort",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Gravures [fa96fa][Marque de la Mort][-] sur les ennemis voisins pour [64ffff]15 sec[-], infligeant [ffc800]16*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+9.6% de l'ATQ[-] DEG M chaque [64ffff]1 sec[-] et augmentant Tous DEG reçus de [ff6464]4%[-]. En cas de refonte [64ffff]15 sec[-]Tous DEG reçus est en outre augmenté de [64ff64]0.8%[-]. Cet effet ne peut pas être dissipé et empile jusqu'à [64ffff]5 fois[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/2.png"
+    },
+    "3": {
+      "name": "Jour de Ruine",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Inflige [ffc800]138*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+87% de l'ATQ[-] DEG M aux ennemis voisins chaque [64ffff]1 sec[-] pour [64ffff]22 sec[-], et récupère PV égale à [ffc800]60%[-] des DEG infligés. Inflige supplémentaires DEG M égale à [ffc800]87% de l'ATQ[-] aux ennemis [fa96fa][Marque de la Mort][-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/3.png"
+    },
+    "4": {
+      "name": "Repose en Paix",
+      "cost": null,
+      "cooldown": "75",
+      "description": "Augmente l’ATQ fixe de [64ff64]233*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-] et les PV max de [64ff64]20%[-]. En cas de dégâts mortels, le lanceur entre dans le [fa96fa][Cercueil][-] et devient insensible à tous les dégâts pendant [64ffff]5 s[-].\n\nDans le [fa96fa][Cercueil][-], la vitesse d’attaque est fixe. Restaure des PV 6 fois, à raison de [ffc800]71.8% × ATQ[-] plus [ffc800]1% × PV max du lanceur[-] à chaque fois.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "Récupère [64ff64]100[-] PM tous les 1 sec."
+    },
+    "4": {
+      "II": "Le taux de guérison est augmenté de [64ff64]10[-] %.",
+      "III": "Le taux de guérison est augmenté de [64ff64]15[-] %.",
+      "IV": "Le taux de guérison est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Récupère PV égal à 100% de DEG infligés.",
+          "thumbnail": "heroes/Jane/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "PM coûte augmente de 1000, mais tire la cible vers vous.",
+          "thumbnail": "heroes/Jane/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "La durée des débuffs est réduite à 10 sec, mais tous les DEG reçus sont en outre augmentés de 4%.",
+          "thumbnail": "heroes/Jane/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "[Marque de la Mort] ne peut pas être supprimé par nettoyage des effets nocifs.",
+          "thumbnail": "heroes/Jane/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Dommages augmente de 50%.",
+          "thumbnail": "heroes/Jane/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "tous les alliés: statistique de réduction des dégâts +53 (25 s).",
+          "thumbnail": "heroes/Jane/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Lorsque l'effet déclenche, élimine tous les effets nocifs de tous les alliés.",
+          "thumbnail": "heroes/Jane/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Lorsque l'effet déclenche, étourdit tous les ennemis pour 1 sec.",
+          "thumbnail": "heroes/Jane/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / ATQ +14%",
+        "thumbnail": "heroes/Jane/perks/light.png"
+      },
+      "dark": {
+        "effect": "à chaque coup au but → lanceur: attaque +1%, soins reçus +0.7% (20 s). max. 100 cumuls.",
+        "thumbnail": "heroes/Jane/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Erekura, l'Esprit inchangé",
+    "description": "Inflige DEG M égale à {0}% de l'ATQ aux ennemis voisins chaque 1 sec, réduit leurs ATQ de {1}%, et récupère PV égale à 100% des DEG infligés par cette attaque.",
+    "thumbnail": "heroes/Jane/uw.png",
+    "story": "Lorsque la magie de Malduk ranima Jane sous la forme d'une morte-vivante, elle n'aurait rien dû ressentir. Cependant, elle se sentit à l'aise dans l'énergie mystérieuse entourant sa dépouille. Lorsque Malduk l'appela, elle tenta instinctivement de toucher cette douce présence. Plus tard, quand la magie mystérieuse lui fit reprendre conscience, elle commença par inspecter son cercueil, illuminé d'amour tragique. Elle y trouva le message suivant soigneusement gravé : « Mon amour pour toi reste inchangé. »",
+    "value": {
+      "0": {
+        "0": "37",
+        "1": "44.5",
+        "2": "51.9",
+        "3": "59",
+        "4": "66.8",
+        "5": "74"
+      },
+      "1": {
+        "0": "6.5",
+        "1": "8",
+        "2": "9",
+        "3": "10",
+        "4": "12",
+        "5": "13"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Poupée funéraire",
+      "description": "[Rites Funéraires] Réduit la cible Résistance aux contrôles de 170 pour 4.5 sec et augmente la durée Étourdissement de {0} sec.",
+      "thumbnail": "heroes/Jane/ut/1.png",
+      "story": "Ce genre de poupée sert aux cérémonies funéraires du Grand-Duché de Gray.\nFabriquée à l'effigie du défunt, elle est placée devant sa pierre tombale. Après la chute du grand-duché et la mort de Jane, cette poupée fut déposée aux côtés de sa dépouille.",
+      "value": {
+        "0": {
+          "0": "0.55",
+          "1": "0.66",
+          "2": "0.77",
+          "3": "0.88",
+          "4": "0.99",
+          "5": "1.1"
+        }
+      }
+    },
+    "2": {
+      "name": "Coussin imprégné de mort",
+      "description": "[Marque de la Mort] · cible: dégâts subis de toutes sources +2% (supplémentaire). à la mort d’un ennemi marqué → lanceur: attaque +{0}%. max. 10 cumuls · impossible à dissiper.",
+      "thumbnail": "heroes/Jane/ut/2.png",
+      "story": "Jane enlace ce coussin pour dormir dans le cercueil. Il renferme les esprits endormis avec elle. \nCe sont eux qui confèrent en permanence à Jane la vacuité de la mort.",
+      "value": {
+        "0": {
+          "0": "2.5",
+          "1": "3",
+          "2": "3.5",
+          "3": "4",
+          "4": "4.5",
+          "5": "5"
+        }
+      }
+    },
+    "3": {
+      "name": "Fleur du Grand-Duché oublié",
+      "description": "[Jour de Ruine] Augmente DEG de 50% et possède Taux de récupération de {0}% pour la durée.",
+      "thumbnail": "heroes/Jane/ut/3.png",
+      "story": "Une fleur du grand-duché qui est désormais introuvable. On la connaît sous le nom de Fleur des Frontières connectant la vie et la mort et se nourrissant de destruction. C’est une fleur douloureusement belle. Si vous l’offrez à quelqu’un, vous pourrez partager les derniers instants de cette personne dans un rêve.",
+      "value": {
+        "0": {
+          "0": "28.5",
+          "1": "34.2",
+          "2": "39.9",
+          "3": "45.6",
+          "4": "51.3",
+          "5": "57"
+        }
+      }
+    },
+    "4": {
+      "name": "Poupée de première amitié",
+      "description": "[Repose en Paix] Définit le Temps de recharge à 50 sec, et après activation, augmente Tous Réduction des DEG de {0} pour 15 sec.",
+      "thumbnail": "heroes/Jane/ut/4.png",
+      "story": "Une poupée qui ressemble à s'y méprendre à Rephy, le premier ami de Jane.\nJane s'arrêta net devant une boutique de poisons.\nEn voyant les yeux de Jane rivés sur la poupée de Rephy en édition limitée en vitrine, Epis décida de la lui acheter.\nElle ne pouvait être achetée qu'en coupons, et cela fendait le cœur d'Epis d'avoir à dépenser toutes ses économies. Cependant, le sourire de Jane lorsqu'elle reçut cette poupée qui serait sa toute première amie en valait très certainement la peine.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge chaque sec et chaque fois inflige DEG. Cette compétence peut être lancée lors de l'obtention de frais [64ff64]80[-].",
+    "description": "invocation de l’âme: Erekura, l'Esprit inchangé ([64ffff]10[-] s). tous les alliés: soins reçus +[64ff64]8%[-]. intervalle [64ffff]0.5[-] s → tous les ennemis: toutes les défenses −[ff6464]1%[-] ([64ffff]2[-] s). toutes les défenses ↓ · max. [64ffff]5[-] cumuls. à la fin de l’effet → cible: consomme tous les cumuls, dégâts magiques [ffc800]75% × ATQ[-] par cumul.",
+    "cooldown": "20",
+    "uses": "6",
+    "thumbnail": "heroes/Jane/sw.png",
+    "advancement": {
+      "1": "tous les alliés: PV max. +[64ff64]23%[-].",
+      "2": "cible: toutes les défenses −[ff6464]6%[-] par cumul."
+    },
+    "story": "Le cœur immuable de l'être qui chérit Jane de toute son âme et le sentiment irrépressible de cette dernière qui veut retrouver l'être qui lui manque devinrent une graine ensemencée dans Erekura. Chaque fois que Jane retrouvait une partie de ses sentiments perdus, elle se développa en lierre épineux qui s'entrelaça avec son propriétaire, afin de la protéger de tout danger.\nL'âme d'Erekura, qui germa et s'embellit de plus belle, produisit des fleurs en bourgeons, résonnant avec les émotions de Jane qui se faisaient de plus en plus profondes.\nEndormis en attendant son heure, ces bourgeons finirent par éclore pleinement, en harmonie avec le cœur de Jane, qui se réjouissait des retrouvailles avec l'être qui lui avait manqué. Les pollens qu'ils produisirent firent éclore d'autres fleurs du grand-duché à présent disparu, et couvrirent entièrement une colline, la transformant en colline vermeille."
+  },
+  "splashart": "heroes/Jane/sa.png",
+  "costumes": "heroes/Jane/cos"
+}

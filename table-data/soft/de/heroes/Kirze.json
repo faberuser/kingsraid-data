@@ -1,0 +1,227 @@
+{
+  "id": "Kirze",
+  "profile": {
+    "name": "Kirze",
+    "title": "Kristallpurpure Katzenfrau Kirze",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "7100",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "16",
+    "height": "162",
+    "race": "Tierkreuzungen (Katze)",
+    "constellation": "Armil, der Ehrwürdige",
+    "birth": {
+      "month": 4,
+      "day": 29,
+      "monthName": "Monat des Lebens"
+    },
+    "like": "Stoffpuppen, kühle Flusskante, kleine Tiere, das Lachen eines unschuldigen Kindes.",
+    "dislike": "Dämonen, eklige Insekten, Personen, die Menschen schlecht behandeln.",
+    "story": "Besonderer Dank an unserem Gewinner des Globalen Konzept Design Wettbewerbs [87CEFA]Mochi00 (JPN)[-]\nVor einige Jahren wurden Dörfer des Orbis-Kontinents von Malduks Untertanen angegriffen. Dabei haben sie Kinder, die als Albinos mit starkem Willen geboren sind, entführt.\nDiese Kinder sind einem Experiment unterstellt worden, bei dem ihnen rote Kristalle injiziert worden sind. Dadurch sollten die Kinder in lebendige Minen, die genau diese rote Kristalle produzieren, verwandelt werden.\n\nDie Kinder waren jedoch mit den Kristallen nicht kompatibel, sodass viele von ihnen ihr Leben dabei verloren. Sie wurden während dieses Prozesses in Stein verwandelt und schließlich zerbrachen sie und wurden zum Pulver.\nDie übrigen Kinder mussten dies mitansehen und hatten keine andere Wahl als auf ihr eigenes Ende zu warten.\n\nEin Kind hat es jedoch lebendig geschafft.\nKirze schaffte es das Experiment zu überleben, wobei sie alle Kristalle in ihrer Umgebung absorbierte und sich ihr Körper mit den roten Kristallen verschmelzte. Dadurch erhielt sie die mächtige Kraft mit den Kristallen so umzugehen, wie sie wollte.\nDaraufhin hat Kirze Malduks Männer besiegt und die übrigen Kinder gerettet.\nSeitdem hat sie es sich zur Aufgabe gemacht alle Untertanen Malduks zu finden und zu töten und dafür zu sorgen, dass keiner jemals die gleichen Schmerzen erlebt wie sie ...",
+    "thumbnail": "heroes/Kirze/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Scharfe Urteilsklingen!",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]60*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 37.7% des ANG[-] Mag. Schaden [64ffff]7Mal[-] an nahegelegene Gegner innerhalb eines kreisförmigen Bereichs, dann verursacht [ffc800]417*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 263% des ANG[-] Mag. Schaden an Feinde in einem Frontalbereich und fügt [fa96fa]Down[-] für [64ffff]1.5Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kirze/skills/1.png"
+    },
+    "2": {
+      "name": "Zerstreuter Kristallnebel!",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Verursacht [ffc800]224*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 141% des ANG[-] Mag. Schaden allen Feinden und verursacht [fa96fa]Betäubung[-] für [64ffff]0.5Sek[-]. Beim Wirken, tritt ein [fa96fa][Kristall-Erweckung][-] für [64ffff]10Sek[-], erhöht dabei ANG-GESCHW. um [64ff64]35%[-]. Während sie aktiv ist, gibt sie jede Schockwelle frei [64ffff]1.3Sek[-], verursacht dabei [ffc800]43*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 26.9% des ANG[-] Mag. Schaden nahegelegenen Feinden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kirze/skills/2.png"
+    },
+    "3": {
+      "name": "Volles Erblühen!",
+      "cost": "4",
+      "cooldown": "16",
+      "description": "Beschwören Sie einen arkanischen Kristall, verursacht dabei [ffc800]733*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 464% des ANG[-] Mag. Schaden zu Feinden in einer frontalen Linie, dann verursacht eine Explosion, die verursacht [ffc800]1172*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 742% des ANG[-] zusätzliche Mag. Schaden Feinde getroffen werden mit [fa96fa][Fluch der Kristalle][-] für [64ffff]5Sek[-], und wann Kirze Angriffe Feinde unter [fa96fa][Fluch der Kristalle][-], verwendet Stapel von [fa96fa][Kristall-Energie][-].\n\n[fa96fa][Fluch der Kristalle][-]: Verringert ANG-GESCHW. um [ff6464]10%[-], und danach [64ffff]5Sek[-], verursacht [ffc800]662*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 419% des ANG[-] Mag. Schaden + [ffc800]43% des ANG[-] Mag. Schaden pro Stapel von [fa96fa][Kristall-Energie][-], setzt dann alle Stapel zurück.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kirze/skills/3.png"
+    },
+    "4": {
+      "name": "Schluss mit den Verbrechen!",
+      "cost": null,
+      "cooldown": null,
+      "description": "Ändert die Basis Mana-Regeneration pro Sekunde in [64ff64]150[-], erhöht Krit. Chance um [64ff64]250[-] und erhöht die Dauer von CCs, die alle Verbündeten den Bossen um [64ff64]15%[-] zufügen.",
+      "thumbnail": "heroes/Kirze/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Krit. Chance um [64ff64]50[-].",
+      "III": "Erhöht Krit. Chance um [64ff64]75[-].",
+      "IV": "Erhöht Krit. Chance um [64ff64]125[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Verringert Abklingzeit um 3% für jeden feindlichen Treffer.",
+          "thumbnail": "heroes/Kirze/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Jede Verwendung erhöht Schaden um 15%. Dieser Effekt kann bis zu 10 Mal gestapelt werden.",
+          "thumbnail": "heroes/Kirze/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Manakosten +1000. [Kristall-Erweckung]: Dauer +5 Sek..",
+          "thumbnail": "heroes/Kirze/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Erhöht ANG-GESCHW. durch ein zusätzliches 35%.",
+          "thumbnail": "heroes/Kirze/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "[Fluch der Kristalle] zusätzlich verringert ANG-GESCHW. um 10%.",
+          "thumbnail": "heroes/Kirze/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Infiziert 2 Stapel von [Kristall-Energie] zu einem Zeitpunkt.",
+          "thumbnail": "heroes/Kirze/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Zu Beginn des Gefechts hat erhöht Schaden an Nicht-Heldengegner um 65% für 10 Sek verteilt.",
+          "thumbnail": "heroes/Kirze/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Verursacht 20% erhöhte Schaden auf Bosse.",
+          "thumbnail": "heroes/Kirze/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG-GESCHW. +9%",
+        "thumbnail": "heroes/Kirze/perks/light.png"
+      },
+      "dark": {
+        "effect": "Erhöht Krit. Schaden um 29% und VERT-Durchdringung um 145. Dieser Effekt erhöht um 2 Mal, nachdem Kirze den Feind 100 Mal angreift.",
+        "thumbnail": "heroes/Kirze/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Klinge der Verurteilung, Elicipira",
+    "description": "Sehr erhöht der Wirkungsbereich von [Volles Erblühen!]. Normal- und Skill-Angriffe haben eine 8% Chance auf verursachen zusätzlichen Mag. Schaden gleich {0}% des ANG. Schaden erhöht um 2 Mal gegen Bosse.",
+    "thumbnail": "heroes/Kirze/uw.png",
+    "story": "Eine riesige Schere aus roten Zaubersteinen, die Kirzes Körper ausmachen.\nEs ist entsprechend der antiken Schere, die ihre Mutter zuvor verwendet hat, gebaut worden.\nEs ist eine praktische Waffe, die wie ein langes Schwert benutzt werden kann.\nAußerdem kann man eine Klinge trennen und als Zweischwerter verwenden.\nIn dieser Schere steckt der Wunsch eines Mädchens, das sich wünscht, dass es keine Opfer wie sie mehr geben würde.\nEs kann auf ihren Verstand reagieren und noch mächtiger werden.",
+    "value": {
+      "0": {
+        "0": "425",
+        "1": "482",
+        "2": "550",
+        "3": "629",
+        "4": "709",
+        "5": "850"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Rotkristall Lotus",
+      "description": "[Scharfe Urteilsklingen!] Erhöht Schaden um {0}% und verringert Mana Kosten um 1000.",
+      "thumbnail": "heroes/Kirze/ut/1.png",
+      "story": "Manchmal entstehen in Kirzes Körper Kristallstücke, die sich von selbst ablösen.\nSie kann diese Stücke nirgendwo liegen lassen, weshalb sie diese einsammelt.\nEs war jedoch schwierig für sie, mit so vielen Stücken umzugehen.\nEines Tages sah sie einen Glasschmuck in Mays Gemischtwarenladen in Orvel.\n\nSie fand es schön und dachte sich, dass ihre Kristallstücke genauso gut verwendet werden könnten. Daraufhin gab sie May all ihre rote magische Kristallstücke.\n\nAls Wiedergutmachung fertigte May ein Schmuck mit Rotkristallen, das sog. Rotkristall Lotus, an und gab es Kirze.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Hobby Spuren",
+      "description": "[Zerstreuter Kristallnebel!] Erhöht ANG-GESCHW. aller Verbündeten um 10% und erhöht VERT-Durchdringung aller Verbündeten um {0}.",
+      "thumbnail": "heroes/Kirze/ut/2.png",
+      "story": "Seit ihrer Kindheit hat Kirze Puppen sehr gerne gemocht.\nIhre Familie konnte sich diese jedoch nicht leisten, weshalb sie normalerweise mit Stoffpuppen spielte, die von ihrer Mutter gemacht wurden.\nDa sie mit ihrer Mutter zusammen lebte, konnte sie den Herstellungsprozess von Puppen schnell erlernen.\n\nHeutzutage mag sie zwar immer noch Puppen, jedoch näht sie diese nicht für sie, sondern für andere Kinder.\nBesonders für kleine Kinder, die unter dem Verlust ihrer Eltern durch Dämonenangriffe leiden ...",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "3": {
+      "name": "Flucht Erinnerungsstück",
+      "description": "[Volles Erblühen!] Erhöht Schaden um {0}%, und erhält 1 zusätzlichen Stapel, wenn [Kristall-Energie] gestapelt wird.",
+      "thumbnail": "heroes/Kirze/ut/3.png",
+      "story": "Die erste Waffe, die Kirze damals, als sie von Dämonen entführt wurde und durch Experimente ihren Körper in rote magische Steine verwandelte, dringend zur Flucht herstellte.\nZwei Dolche aus schlechter Qualität, die nicht vollendet sind.\n\nAllein diese Dolche reichten aus, um damals die Kinder im Labor zu retten.\nDie Waffe ist für sie ein wichtiges Erinnerungsstück und kann seitdem nicht weggeschmießen werden.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Zeit der Ruhe",
+      "description": "[Schluss mit den Verbrechen!] Erhöht Krit. Schaden um 32%, und ändert den Massenkontrolle Dauererhöhungseffekt in {0}%.",
+      "thumbnail": "heroes/Kirze/ut/4.png",
+      "story": "Nähzeug, das für Kirzes Hobby verwendet wird.\nEs ist ein Muss für Kirze, weil ihr Hobby Puppenmachen ist.\nKürzlich ergatterte sie eine besondere Garn- und Baumwollsorte, mit der sie nun noch bessere Puppen machen kann.\n\nDie Schere ist übrigens eine kleine Ausgabe ihrer eigentlichen Waffe.",
+      "value": {
+        "0": {
+          "0": "22.5",
+          "1": "24",
+          "2": "25.5",
+          "3": "27",
+          "4": "28.5",
+          "5": "30"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf verursacht dabei Schaden [64ff64]60[-] Mal.",
+    "description": "Beschwört die Seele des Klinge der Verurteilung, Elicipira für [64ffff]10Sek[-]Ändern der Aktivierungswahrscheinlichkeit von Klinge der Verurteilung, Elicipira’ zusätzliche Mag. Schaden bis [64ff64]21%[-] und verringert dabei erlittener Mag. Schaden um [64ff64]78%[-].",
+    "cooldown": "25",
+    "uses": "7",
+    "thumbnail": "heroes/Kirze/sw.png",
+    "advancement": {
+      "1": "Für die Dauer von Skill, erhöht ANG um 117%.",
+      "2": "Ändert die Aktivierungswahrscheinlichkeit von Elicipiras zusätzlichem Mag. Schaden zu [64ff64]27%[-]."
+    },
+    "story": "Der Ort, an dem der rote Zauberstein aufgetaucht ist, ist die Grenze zwischen Dämonenwelt und materieller Welt.\nDieser Stein, von dem niemand weiß, warum er hergestellt wurde, besteht aus der Kraft der materiellen Welt und der Dämonenwelt.\nEs gibt einen Gerücht, dass es einen großen roten Zauberstein gibt und dieser soll der erste Zauberstein überhaupt sein.\nViele Dunkelmagier haben versucht, diese enorme Kraft des ersten Zaubersteins zu erlangen, aber niemand hatte Erfolg ...\n\nKirze, die die Seelenkraft erweckte, hat die Kraft des roten Zaubersteins, die Wurzel seiner Kraft, befreit und in die Waffe gesteckt.\nDie Kraft, die Elicipira im ersten Zauberstein einsetzt, ist stärker als jede andere Kraft, die sie einsetzt.\nAber mit dieser mächtigen Kraft kam große Angst zu ihr.\n\nSie hatte das Gefühl, dass sie jedes Mal, wenn sie die Kraft einsetzt, ihre Menschlichkeit verliert,\nals würde sich ihr Geist in roten Kristallen verwandeln ..."
+  },
+  "splashart": "heroes/Kirze/sa.png",
+  "costumes": "heroes/Kirze/cos"
+}

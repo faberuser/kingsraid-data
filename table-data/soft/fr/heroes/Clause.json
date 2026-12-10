@@ -1,0 +1,235 @@
+{
+  "id": "Clause",
+  "profile": {
+    "name": "Clause",
+    "title": "Clause, Chevalier Protecteur Mur-de-Fer",
+    "class": "Knight",
+    "position": "Front-700",
+    "attack_range": "1500",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "20",
+    "height": "195",
+    "race": "Humain",
+    "constellation": "Asiphia l'Impératrice",
+    "birth": {
+      "month": 10,
+      "day": 22,
+      "monthName": "Mois de l'Amitié"
+    },
+    "like": "Sa nouvelle famille",
+    "dislike": "Faire du mal à ses chers amis",
+    "story": "Cet homme sage et vertueux protège Orvel en tant que chevalier. Beaucoup de gens le considèrent comme un fidèle défenseur d'Orvel, mais du fait de son manque d'intérêt pour la fortune et le succès, il n'a jamais accédé à un rang élevé au sein de l'ordre. Il a grandi auprès de Kasel et Frey dans le même orphelinat, et il aime les terres qui abritent ceux qui lui sont proches. Il s'est récemment porté volontaire pour l'expédition d'enquête dans les Plaines du Roi.",
+    "thumbnail": "heroes/Clause/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Sol déchiré",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Feuilles et feuilles inflige [ffc800]428*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+271% de l'ATQ[-] DEG P aux ennemis dans la portée, et inflige [fa96fa]Étourdissement[-] pour [64ffff]3 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/1.png"
+    },
+    "2": {
+      "name": "Coup de Bouclier",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Inflige [ffc800]263*(0.3*Niveau de compétence*Coefficient d'éveil)+100% de la DEF P[-] DEG P aux ennemis dans la portée [64ffff]2 fois[-], [fa96fa]les frapper en retour[-]et réduit leurs ATQ de [ff6464]29%[-] et Vitesse d'ATQ de [ff6464]15%[-] pour [64ffff]6 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/2.png"
+    },
+    "3": {
+      "name": "Bouclier du Gardien",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Pour [64ffff]20 sec[-], augmente la DEF P absolue des alliés [64ffff]4[-] les plus bas DEF P de [64ff64]133*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+25% de la DEF P[-] et Chance de Blocage P de [64ff64]200[-] et réduit DEG P reçus de [64ff64]17%[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/3.png"
+    },
+    "4": {
+      "name": "Serment des Chevaliers",
+      "cost": null,
+      "cooldown": "4",
+      "description": "compétence · à l’utilisation → lanceur: blocage physique garanti ([64ffff]5.2[-] s). pendant l’effet · lors d’un blocage (intervalle minimal entre activations 4 s) → ennemis devant soi: dégâts physiques [ffc800]88*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+55% × ATQ[-], attaque −[ff6464]5%[-] ([64ffff]8[-] s). attaque ↓: max. [64ffff]4[-] cumuls.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente DEF Boost de [64ff64]10%[-].",
+      "III": "Augmente DEF Boost de [64ff64]15%[-].",
+      "IV": "Augmente DEF Boost de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Temps de recharge est réduit de 2 sec.",
+          "thumbnail": "heroes/Clause/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "PM coûte augmente de 2000, mais tire les ennemis voisins vers la cible.",
+          "thumbnail": "heroes/Clause/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Sur bloc, temps de recharge est réduit de 0.5 sec.",
+          "thumbnail": "heroes/Clause/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Après le retour, étourdit la cible pour 1 sec.",
+          "thumbnail": "heroes/Clause/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Augmente DEF P Boost de 50%.",
+          "thumbnail": "heroes/Clause/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Bloc physique Chance supplémentaire augmente de 300.",
+          "thumbnail": "heroes/Clause/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Sur bloc, augmente Tous DEF de 5%. Cet effet empile jusqu'à 4 fois.",
+          "thumbnail": "heroes/Clause/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "temps de recharge est réduit à 3 sec.",
+          "thumbnail": "heroes/Clause/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Blocage P +270",
+        "thumbnail": "heroes/Clause/perks/light.png"
+      },
+      "dark": {
+        "effect": "Au début de chaque bataille, augmente tous alliés PV max de 11%. Cet effet empile jusqu'à 5 fois et ne peut pas être dissipé.",
+        "thumbnail": "heroes/Clause/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Exian, le Gardien",
+    "description": "Chaque 3 Utilisation des compétences, augmente DEF P des 4alliés avec le plus bas DEF P de {0}% et ATQ de {1}% pour 15 sec.",
+    "thumbnail": "heroes/Clause/uw.png",
+    "story": "Une épée et un bouclier gravés de diverses runes et imprégnés d'ancienne magie. Ces objets légendaires ont été créés il y a une éternité par un ancien Dragon nommé Exian, à l'aide de ses propres écailles. L'épée est un des trésors royaux d'Orvel, accordée uniquement au chevalier le plus honorable. Son porteur doit servir en tant que défenseur du royaume et de son peuple, protecteur de la vie.",
+    "value": {
+      "0": {
+        "0": "28",
+        "1": "34",
+        "2": "39",
+        "3": "45",
+        "4": "50",
+        "5": "56"
+      },
+      "1": {
+        "0": "9",
+        "1": "11",
+        "2": "13",
+        "3": "14",
+        "4": "16",
+        "5": "18"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Cape de justice",
+      "description": "[Sol déchiré] réduit Temps de recharge de {0}% par ennemi touché et augmente Étourdissement durée de 1 sec.",
+      "thumbnail": "heroes/Clause/ut/1.png",
+      "story": "Cette cape de cérémonie est portée à Orvelia dans les grandes occasions.\nDepuis qu'elle a été remise à Clause le jour de son adoubement, elle lui rappelle ses vœux de chevalier. À chaque fois qu'il envisage de tout arrêter, épuisé par les batailles, Clause sort sa cape et la contemple. Dans sa jeunesse, Kasel avait pour habitude d'observer Clause procéder à ce rituel en rêvant d'être chevalier un jour.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "2": {
+      "name": "Détermination inébranlable",
+      "description": "[Coup de Bouclier] réduit Tous les DEF des ennemis touchés de {0}% et leurs Résistance Crit de 70 pour 6 sec.",
+      "thumbnail": "heroes/Clause/ut/2.png",
+      "story": "Vieux bouclier en bois appartenant au chevalier du Mur de Fer. \nIl est néanmoins précieux, car il s’agit du premier bouclier que Clause a manié au début de son entraînement. Il y a gravé le nom de ses camarades tombés au combat pour renforcer sa détermination de Chevalier Gardien. \nÀ chaque fois qu’il repousse un ennemi avec ce bouclier, sa détermination inébranlable l’aide à dépasser ses limites.",
+      "value": {
+        "0": {
+          "0": "7.5",
+          "1": "9",
+          "2": "10.5",
+          "3": "12",
+          "4": "13.5",
+          "5": "15"
+        }
+      }
+    },
+    "3": {
+      "name": "Rune des chevaliers",
+      "description": "[Bouclier du Gardien] Supprime effets négatifs depuis augmente DEF boost de {0}%.",
+      "thumbnail": "heroes/Clause/ut/3.png",
+      "story": "Rune des Chevaliers Gardiens d’Orvel. Une rune de Lion d’or donnée aux chevaliers lorsqu’ils rejoignent les Chevaliers Gardiens, lorsqu’ils font le vœu de donner leur vie pour protéger le royaume. \nLa rune des Chevaliers Gardiens améliore la volonté d’acier du chevalier et augmente l’efficacité de Bouclier du Gardien.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Moufles",
+      "description": "[Serment des Chevaliers] Récupération PV égale à {0}% des PV max et modifie ATQ effet de réduction de 10%.",
+      "thumbnail": "heroes/Clause/ut/4.png",
+      "story": "Une paire de gants à laquelle Clause tient par-dessus tout.\nLes jeunes Kasel et Frey les lui ont donnés lorsque Clause fut adoubé chevalier au cours d'un hiver particulièrement rigoureux.\nLes deux compères lui ont cousu un gant chacun en y inscrivant leurs initiales.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Exian, le Gardien ([64ffff]18[-] s). tous les alliés: défense physique +[64ff64]30%[-]. pendant l’effet · attaque normale (chance 20%) → cible: [fa96fa]Étourdissement[-] ([64ffff]0.2[-] s), toutes les défenses −[ff6464]3%[-] ([64ffff]5[-] s). toutes les défenses ↓ · max. [64ffff]3[-] cumuls.",
+    "cooldown": "22",
+    "uses": "5",
+    "thumbnail": "heroes/Clause/sw.png",
+    "advancement": {
+      "1": "alliés ayant la défense physique la plus basse × 4: dégâts physiques subis −[64ff64]23%[-].",
+      "2": "attaque normale → toutes les défenses −[ff6464]5%[-] par cumul."
+    },
+    "story": "Exian a toujours observé Clause : le moment où ce dernier a décidé de veiller sur tous, les jours où il n'a jamais abandonné malgré les pertes subies, le désespoir noyé sous les pleurs après la disparition de sa famille. Exian, qui éprouvait une grande considération pour la conviction et le courage de Clause, s'attrista avec lui et entra en colère avec lui, avant d'entrer en résonance avec son âme et de libérer la pleine puissance de l'équipement.\n'-Chevalier protecteur, désormais, c'est moi qui te protégerai, afin que ta conviction ne soit jamais brisée... !'\nLa puissance d'Exian éveillée par la magie antique et la volonté de fer, se tiendra toujours auprès du chevalier inflexible. Quand bien même sa voie serait tortueuse..."
+  },
+  "splashart": "heroes/Clause/sa.png",
+  "costumes": "heroes/Clause/cos"
+}

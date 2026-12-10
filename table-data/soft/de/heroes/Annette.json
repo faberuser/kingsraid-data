@@ -1,0 +1,251 @@
+{
+  "id": "Annette",
+  "profile": {
+    "name": "Annette",
+    "title": "Königliche Technomagierin Annette",
+    "class": "Mechanic",
+    "position": "Middle-200",
+    "attack_range": "3400",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "17",
+    "height": "158",
+    "race": "Menschen",
+    "constellation": "Armil, der Ehrwürdige",
+    "birth": {
+      "month": 4,
+      "day": 16,
+      "monthName": "Monat des Lebens"
+    },
+    "like": "Technomagie; Forschungsgelder",
+    "dislike": "Leute, die die Technomagie belächeln",
+    "story": "Eine geniale Technomagierin aus dem Königreich von Orvelia. Sie ist stets optimistisch und Fehlschläge scheinen sie nicht zu stören. Sie träumt davon, ein Gerät zu erfinden, das jedem für einen Tag magische Kräfte verleiht. Sie besitzt einen magischen Assistenten, den sie nach Jahren der Forschung zum Leben erweckte. Nachdem die Dämonen auf die Erde gekommen waren, konzentrierte sie ihre Forschung auf die Entwicklung von Waffen, die jedem den Kampf gegen die Eindringlinge ermöglichen sollten.",
+    "thumbnail": "heroes/Annette/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Zerstörungsstrahl",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Gegner vor dem Anwender · Gegner auf einer geraden Linie: magischer Schaden [ffc800]674*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+427% × ANG[-], Angriff −[ff6464]10%[-] ([64ffff]5[-] Sek.), erlittener magischer Schaden +[ff6464]25%[-].\n\n[fa96fa][Überladung]:[-]: zusätzlich magischer Schaden [ffc800]225*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+142% × ANG[-], Angriff ↓ (zusätzlich [ff6464]10%[-]), erlittener magischer Schaden ↑ (zusätzlich [ff6464]25%[-]).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/1.png"
+    },
+    "2": {
+      "name": "Notbehandlung",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Entfernt alle negative Effekte von allen Verbündeten, wiederherstellt [ffc800]74*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 46.8% des ANG[-] TP [64ffff]10[-] Mal, und erhöht Statuswiderstand um [64ff64]300[-].\n\n[fa96fa][Überladung][-]: Zusätzlich erhöht Alle Verbündeten Krit. Chance um [64ff64]250[-], verursachter Schaden bis Gegner, die keine Helden sind um [64ff64]12%[-], und Statuswiderstand um [64ff64]300[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/2.png"
+    },
+    "3": {
+      "name": "Elimierungsprozess",
+      "cost": "4",
+      "cooldown": "24",
+      "description": "Lässt 9 Energiekugeln nacheinander explodieren. Jede Explosion fügt einem zufälligen Gegner und den Gegnern um ihn herum [ffc800]248*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 156% des ANG[-] magischen Schaden zu.\n\n[fa96fa][Überladung][-]: Jeder von einer Kugel getroffene Gegner erleidet [64ffff]6[-] Mal alle 0,5 Sek. [ffc800]58.9% des ANG[-] magischen Schaden. Dieser Schaden über Zeit ist nicht stapelbar. Die erste Kugel erhöht außerdem den erlittenen magischen Schaden getroffener Gegner für [64ffff]10[-] Sek. um [ff6464]10%[-] und [fa96fa]betäubt[-] sie für [64ffff]3[-] Sek.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/3.png"
+    },
+    "4": {
+      "name": "Aufladen",
+      "cost": null,
+      "cooldown": null,
+      "description": "Gewinne [64ff64]1[-] [fa96fa][Aufladen][-] alle [64ffff]0.5 Sek[-]und Gewinne [64ff64]10[-] [fa96fa][Aufladen][-] wann immer [64ffff]1000[-] Mana verbraucht wird.\n Wann [fa96fa][Aufladen][-] Reichweite [64ffff]100[-] Stapel, Eingänge [fa96fa][Überladung][-] für [64ffff]15 Sek[-]Empowerment Skills.\n\n[fa96fa][Überladung]:[-] Erhöht Absolut ANG um [64ff64]210*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+10% von Annettes ANG[-], und am Normaler Angriff, verringert das Abklingzeit aller Fähigkeiten um [64ff64]5%[-] Dieser Effekt kann nicht entfernt werden, und [fa96fa][Aufladen][-] kann nicht gewonnen werden, während [fa96fa][Überladung][-] ist aktiv.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Bei Gebrauch wird die Menge der gewonnenen Ladung um 30% erhöht."
+    },
+    "2": {
+      "II": "Erhöht Heilungsrate um [64ff64]10%[-].",
+      "III": "Erhöht Heilungsrate um [64ff64]15%[-].",
+      "IV": "Bei Gebrauch wird die Menge der gewonnenen Ladung um 30% erhöht."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Bei Gebrauch wird die Menge der gewonnenen Ladung um 30% erhöht."
+    },
+    "4": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "während der Wirkung [fa96fa][Überladung][-]: Angriffsgeschwindigkeit +[64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, beschädige erhöht um 80%.",
+          "thumbnail": "heroes/Annette/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Bei der Verwendung wird die Menge an [fa96fa][Aufladen][-] gewonnen erhöht um 40%.",
+          "thumbnail": "heroes/Annette/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Die heilende Wirkung wird nicht entfernbar.",
+          "thumbnail": "heroes/Annette/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Bei der Verwendung wird die Menge an [fa96fa][Aufladen][-] gewonnen erhöht um 40%.",
+          "thumbnail": "heroes/Annette/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Schaden erhöht um 50%.",
+          "thumbnail": "heroes/Annette/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Bei der Verwendung wird die Menge an [fa96fa][Aufladen][-] gewonnen erhöht um 40%.",
+          "thumbnail": "heroes/Annette/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Überladung] Angriff erhöhen Menge erhöht um 100%.",
+          "thumbnail": "heroes/Annette/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Die [Überladung]-Dauer wird um 5Sek erhöht, und auf Normaler Angriff wird der Abklingzeit-Reduktionseffekt aller Fähigkeiten in 12% geändert.",
+          "thumbnail": "heroes/Annette/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG-GESCHW. +9%",
+        "thumbnail": "heroes/Annette/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Überladung] Während der Überladung, alle Verbündeten ANG-GESCHW. erhöht um 15% und Angriff erhöht um 4% von Annette Angriff.",
+        "thumbnail": "heroes/Annette/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Kristallisierter Technomagier, Rascal",
+    "description": "Intervall {0} Sek. → [Aufladen] (Stapel +1), Wiederherstellung 1% × max. Mana. während [Überladung] → Zusatzeffekt.\n\n[Überladung]: alle Verbündeten · Schaden gegen Bosse +{1}%, von Bossen erlittener Schaden −{2}%. Verbündete mit dem höchsten physischen ANG (2): zusätzlicher Effekt · Schaden gegen Bosse +{3}%, von Bossen erlittener Schaden −{3}%.",
+    "thumbnail": "heroes/Annette/uw.png",
+    "story": "Der Inbegriff der Technomagie, erschaffen auf der Basis von Annettes Theorien. Fünf der höchstrangigen Hofzauberer von Orvel ließen ihre Energie in die Schöpfung dieses magischen Lebewesens fließen. Es hat seinen eigenen Willen und kann unabhängige Entscheidungen treffen sowie entsprechend handeln. Es teilt sein Mana mit Annette und kann außerdem jedes in der Nähe verfügbare Mana nutzen. Seine Schaffung ist der erste Meilenstein in Annettes Bemühungen, Magie für jedermann zugänglich zu machen.",
+    "value": {
+      "0": {
+        "0": "2",
+        "1": "1.8",
+        "2": "1.6",
+        "3": "1.4",
+        "4": "1.2",
+        "5": "1"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "3": {
+        "0": "3.5",
+        "1": "4.2",
+        "2": "4.9",
+        "3": "5.6",
+        "4": "6.3",
+        "5": "7"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Dreifache Kondensorlinse",
+      "description": "[Zerstörungsstrahl] Für 10 Sek, verringert das Ziel Krit. Chance um 150 und Mana um {0}.",
+      "thumbnail": "heroes/Annette/ut/1.png",
+      "story": "Eine dreifache Kondensorlinse, die Annette erfunden hat, um Rascal den Einsatz von Zerstörungsstrahl zu ermöglichen.\nDiese Speziallinse kann gedreht werden, um die Kondensationsrate und den Reflexionswinkel einzustellen. Dadurch kann die Form der abgefeuerten Photonen einfach verändert werden.\nWenn alle Schichten ausgerichtet sind, wird der Laser geradlinig abgefeuert. Sind die Schichten jedoch quervernetzt, wird die Reflexion aus Photonenenergie zerstreut, um einen Eliminierungsprozess auszuführen.",
+      "value": {
+        "0": {
+          "0": "500",
+          "1": "600",
+          "2": "700",
+          "3": "800",
+          "4": "900",
+          "5": "1000"
+        }
+      }
+    },
+    "2": {
+      "name": "Manuskript der Heilung",
+      "description": "[Notbehandlung] Verringert Mana Kosten um 1000 und erhöht Heilungsrate um {0}%.",
+      "thumbnail": "heroes/Annette/ut/2.png",
+      "story": "Ein Heilmanuskript für Notfälle.\nEs wurde von Babel, der Geheimgesellschaft des magischen Ingenieurwesens angefertigt in deren monatlichem Workshop „Kämpfe sind Selbstzweck! Siegversprechende Skripte in mechanischen Skriptkämpfen.“ \nEs wurde von Annette angefertigt und ist eine Fähigkeit, die Verbündete nur mithilfe von Ingenieurwesen heilt, ohne jede Art von heilender Magie.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Zerstörungskodex",
+      "description": "[Elimierungsprozess] Erhöht Schaden um {0}% und erhält beim Angriff 2 zusätzliche Ladungsstapel. Diese Stapel können auch beim Überladen gewonnen werden.",
+      "thumbnail": "heroes/Annette/ut/3.png",
+      "story": "Der streng geheime Code von Babel, der Geheimgesellschaft des magischen Ingenieurwesens. Magie für normale Menschen! Babel, die Geheimgesellschaft der Technomagi ist eine anonyme Gesellschaft, die davon, träumt, Magie für jeden nutzbar zu machen. Jeder von ihnen besitzt eine technomagische Technik als geheimen Code und sie gestatten es nur denjenigen, ihn zu benutzen, die ihn entziffern können. Annette konnte einen streng geheimen Code in 4 Minuten knacken und benutzt ihn zur Zerstörung.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Hochleistungsbatterie",
+      "description": "[Aufladen] Gewährt zu Beginn jedes Kampfes {0} Ladungen. Bei Überladung verringern normale Angriffe die verbleibenden Abklingzeiten der Fertigkeiten 1 und 3 um weitere 5% und die der Fertigkeit 2 um weitere 10%.",
+      "thumbnail": "heroes/Annette/ut/4.png",
+      "story": "Eine Batterie, die Annette mit ihrem technomagischen Wissen aus einem seltsamen Material aus einem Fossil einer antiken Zivilisation entwickelt hat.\nDie Batterie sollte ursprünglich dazu dienen, Rascal in Notfällen mit Strom zu versorgen, sie war jedoch zu stark und hat Rascal zu häufig überladen.\nDaher entschied sich Annette, sie im Kampf einzusetzen und so anzupassen, dass Rascal ihre Kraft nutzen kann.",
+      "value": {
+        "0": {
+          "0": "40",
+          "1": "48",
+          "2": "56",
+          "3": "64",
+          "4": "72",
+          "5": "80"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]20[-] Sek.",
+    "description": "Seelenbeschwörung: Kristallisierter Technomagier, Rascal (15 Sek.). Anwender: [Überladung]. Intervall 1 Sek. → alle Verbündeten: Mana +21, alle Gegner: erlittener magischer Schaden +9%. gegen Bosse: erlittener magischer Schaden +26%.",
+    "cooldown": "25",
+    "uses": "6",
+    "thumbnail": "heroes/Annette/sw.png",
+    "advancement": {
+      "1": "Für die Dauer erhöht ANG aller Verbündeten um 25%.",
+      "2": "während der Wirkung · Intervall 1 Sek. → alle Verbündeten: alle verbleibenden Abklingzeiten −0.06 Sek."
+    },
+    "story": "Rascal ist das unabhängige technomagische Wesen mit seinem eigenen Willen und eines der Geheimnisse in Orvel. \nDoch als es Annette gelingt, eine technomagische Kreatur zu erschaffen, \nhaben die Wissenschaftler angefangen über Rascal zu diskutieren.\nAus der Diskussion wurde ein Debatte und aus der Debatte ein Streit und schließlich eskalierte es in einem Konflikt.\n\nEinige Leute sagten, Rascal sei Verrat an Gott, und wir müssen ihn loswerden.\nAber die anderen meinten, dass Rascal ein Wunder und die große Entdeckung sei, die die Zukunft der Menschen retten wird.\n\nAnnette mochte diesen Streit nicht. Sie wollte die Erfindung schützen, die den Menschen helfen und sie glücklich machen wird.\nAber sie wollte Rascal überhaupt nicht loswerden. Rascal ist die Assistentin, Partnerin und Freundin von ihr.\nRascals Fortschritt zu sehen, ist ihre Freude und ihr Lebensglück.\nSie kann sich niemals von Rascal trennen.\n\nUnd Rascal upgradet sich, als er beobachtet wie Annette ihn beschützt und sich um ihn Sorgen macht ..."
+  },
+  "splashart": "heroes/Annette/sa.png",
+  "costumes": "heroes/Annette/cos"
+}

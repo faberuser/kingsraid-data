@@ -1,0 +1,251 @@
+{
+  "id": "Annette",
+  "profile": {
+    "name": "Annette",
+    "title": "Annette, Technomage royale",
+    "class": "Mechanic",
+    "position": "Middle-200",
+    "attack_range": "3400",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "17",
+    "height": "158",
+    "race": "Humain",
+    "constellation": "Armil le Vénéré",
+    "birth": {
+      "month": 4,
+      "day": 16,
+      "monthName": "Mois de la Vie"
+    },
+    "like": "La technomagie, les fonds de recherche",
+    "dislike": "Les personnes qui méprisent la technomagie",
+    "story": "Une technomage de génie du royaume d'Orvelia. Elle est très optimiste et se moque des échecs. Elle rêve d'inventer un appareil permettant à tout le monde de manier la magie. Elle dispose d'un assistant mécanique et magique à qui elle a donné la vie après des années de recherches. Depuis l'arrivée des démons, elle poursuit des recherches pour développer des armes permettant à tout le monde de lutter contre l'envahisseur.",
+    "thumbnail": "heroes/Annette/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Rayon Explosif",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "ennemis devant soi · ennemis en ligne droite: dégâts magiques [ffc800]674*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+427% × ATQ[-], attaque −[ff6464]10%[-] ([64ffff]5[-] s), dégâts magiques subis +[ff6464]25%[-].\n\n[fa96fa][Surcharge]:[-]: supplémentaire dégâts magiques [ffc800]225*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+142% × ATQ[-], attaque ↓ (supplémentaire [ff6464]10%[-]), dégâts magiques subis ↑ (supplémentaire [ff6464]25%[-]).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/1.png"
+    },
+    "2": {
+      "name": "Traitement d'Urgence",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Enlève tout effets négatifs de tous les alliés, restaure [ffc800]74*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 46.8% de l'ATQ[-] PV [64ffff]10[-] fois et augmente Résistance aux effets de statut de [64ff64]300[-].\n\n[fa96fa][Surcharge][-]: En outre augmente Tous alliés Crit de [64ff64]250[-], DEG infligés à ennemis non-héros de [64ff64]12%[-] et Résistance aux effets de statut de [64ff64]300[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/2.png"
+    },
+    "3": {
+      "name": "Processus d'Élimination",
+      "cost": "4",
+      "cooldown": "24",
+      "description": "Fait exploser des orbes d’énergie 9 fois. Chaque explosion inflige [ffc800]248*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 156% de l'ATQ[-] de DEG M à un ennemi aléatoire et aux ennemis proches de lui.\n\n[fa96fa][Surcharge][-] : Chaque ennemi touché par un orbe subit [ffc800]58.9% de l'ATQ[-] de DEG M toutes les 0,5 s, [64ffff]6[-] fois au total. Ces dégâts sur la durée ne se cumulent pas. Le premier orbe augmente aussi de [ff6464]10%[-] les DEG M subis pendant [64ffff]10[-] s et [fa96fa]étourdit[-] les ennemis touchés pendant [64ffff]3[-] s.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/3.png"
+    },
+    "4": {
+      "name": "Charge",
+      "cost": null,
+      "cooldown": null,
+      "description": "Obtient [64ff64]1[-] [fa96fa][Charge][-] chaque [64ffff]0.5 sec[-]et obtient [64ff64]10[-] [fa96fa][Charge][-] chaque fois que [64ffff]1000[-] PM est consommé.\n Quand [fa96fa][Charge][-] atteint [64ffff]100[-] piles, entrées [fa96fa][Surcharge][-] pour [64ffff]15 sec[-], l'autonomisation des compétences.\n\n[fa96fa][Surcharge]:[-] Augmente Absolu ATQ de [64ff64]210*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+10% de l'ATQ de Annette[-] et le Attaque automatique, réduit des Temps de recharge de toutes les compétences de [64ff64]5%[-]. Cet effet ne peut pas être dissipé et [fa96fa][Charge][-] ne peut être gagné pendant [fa96fa][Surcharge][-] est actif.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Annette/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Lors de l'utilisation, le montant de la charge gagnée est augmenté de 30%."
+    },
+    "2": {
+      "II": "Augmente Taux de récupération de [64ff64]10%[-].",
+      "III": "Augmente Taux de récupération de [64ff64]15%[-].",
+      "IV": "Lors de l'utilisation, le montant de la charge gagnée est augmenté de 30%."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Lors de l'utilisation, le montant de la charge gagnée est augmenté de 30%."
+    },
+    "4": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "pendant l’effet [fa96fa][Surcharge][-]: vitesse d’attaque +[64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Lorsqu'il n'y a que l'ennemi 1, endommagez augmente de 80%.",
+          "thumbnail": "heroes/Annette/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Lors de l'utilisation, la quantité de [fa96fa][Charge][-] gagnée est augmentée de 40%.",
+          "thumbnail": "heroes/Annette/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "L'effet de guérison devient impossible à dissiper.",
+          "thumbnail": "heroes/Annette/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Lors de l'utilisation, la quantité de [fa96fa][Charge][-] gagnée est augmentée de 40%.",
+          "thumbnail": "heroes/Annette/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "DEG est augmenté de 50%.",
+          "thumbnail": "heroes/Annette/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Lors de l'utilisation, la quantité de [fa96fa][Charge][-] gagnée est augmentée de 40%.",
+          "thumbnail": "heroes/Annette/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Surcharge] Augmentation de la quantité d'attaque est augmenté de 100%.",
+          "thumbnail": "heroes/Annette/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "La durée de [Surcharge] est augmentée de 5sec, et sur Attaque automatique, l'effet de réduction de temps de recharge de toutes les compétences est changé en 12%.",
+          "thumbnail": "heroes/Annette/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Vitesse d'ATQ +9%",
+        "thumbnail": "heroes/Annette/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Surcharge] Pendant la surcharge, tous les alliés de Vitesse d'ATQ augmente de 15%, et attaque augmente de 4% de Annette.",
+        "thumbnail": "heroes/Annette/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Rascal, la Technomagie cristallisée",
+    "description": "intervalle {0} s → [Charge] (cumuls +1), récupération 1% × mana max. pendant [Surcharge] → effet supplémentaire.\n\n[Surcharge]: tous les alliés · dégâts infligés aux boss +{1}%, dégâts subis des boss −{2}%. alliés à l’ATQ physique la plus élevée (2): effet supplémentaire · dégâts infligés aux boss +{3}%, dégâts subis des boss −{3}%.",
+    "thumbnail": "heroes/Annette/uw.png",
+    "story": "L'essence de la technomagie, créée à partir de la théorie d'Annette. Cinq des meilleurs mages de la cour d'Orvel ont concentré leur énergie pour fabriquer cet être magique. Doté d'une volonté propre, il est doué de libre arbitre et capable d'agir en fonction de ses décisions. Bien qu'il partage son mana avec Annette, il peut également puiser dans le mana environnant. Pour cette raison, il représente la première étape d'une démocratisation de la magie, conformément aux souhaits d'Annette.",
+    "value": {
+      "0": {
+        "0": "2",
+        "1": "1.8",
+        "2": "1.6",
+        "3": "1.4",
+        "4": "1.2",
+        "5": "1"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "3": {
+        "0": "3.5",
+        "1": "4.2",
+        "2": "4.9",
+        "3": "5.6",
+        "4": "6.3",
+        "5": "7"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Lentille convergente à triple foyer",
+      "description": "[Rayon Explosif] Pour 10 sec, réduit la cible est Crit de 150 et PM de {0}.",
+      "thumbnail": "heroes/Annette/ut/1.png",
+      "story": "La lentille convergente à triple foyer fut inventée par Annette pour permettre à Rascal d'utiliser Rayon explosif.\nCette lentille spéciale peut tourner pour ajuster sa convergence et son angle de réflexion, afin de manipuler aisément la forme des photons qu'elle émet.\nLorsque toutes ses couches sont alignées, Rascal tire un laser photonique linéaire. Lorsqu'elles sont entrecroisées, la dispersion de l'énergie photonique déclenche Processus d'élimination.",
+      "value": {
+        "0": {
+          "0": "500",
+          "1": "600",
+          "2": "700",
+          "3": "800",
+          "4": "900",
+          "5": "1000"
+        }
+      }
+    },
+    "2": {
+      "name": "Script de soin",
+      "description": "[Traitement d'Urgence] Réduit PM Coût de 1000 et augmente Taux de récupération de {0}%.",
+      "thumbnail": "heroes/Annette/ut/2.png",
+      "story": "Script de soin en cas d’urgence.\nCe produit doit son origine à la société secrète de l’ingénierie magique, l’atelier de Babel du mois intitulé « La solution des batailles est en vous ! Scripts vainqueurs pour les batailles à scripts mécaniques ». \nÉlaborée par Annette, cette compétence peut soigner les alliés grâce à l’ingénierie, et ce sans le moindre pouvoir magique.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Code d'annihilation",
+      "description": "[Processus d'Élimination] Augmente DEG de {0}%, et en attaque, obtient 2 piles de charge supplémentaires. Ces piles peuvent également être gagnées pendant la surcharge.",
+      "thumbnail": "heroes/Annette/ut/3.png",
+      "story": "Le code top secret de Babel, la société secrète d’ingénierie magique. De la magie pour les gens normaux ! La société secrète de technomagie, Babel, est une société anonyme rêvant de rendre la magie accessible à tous. Ils possèdent tous une technique technomagique de code secret et seuls peuvent l’utiliser ceux qui réussissent à le déchiffrer. Annette déchiffra le code secret en 4 minutes et l’utilise dans le processus d’annihilation.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Batterie haute performance",
+      "description": "[Charge] Accorde {0} charges au début de chaque combat. En surcharge, les attaques normales réduisent en plus le temps de recharge restant de 5% pour les compétences 1 et 3 et de 10% pour la compétence 2.",
+      "thumbnail": "heroes/Annette/ut/4.png",
+      "story": "Une batterie mise au point par Annette grâce à ses connaissances technomagiques, à l'aide d'un étrange matériau provenant d'un vestige d'une civilisation antique.\nElle fut initialement créée pour alimenter le générateur de secours de Rascal en cas d'urgence, mais elle était trop puissante et Rascal se retrouvait trop souvent en surcharge.\nAprès réflexion, Annette décida de l'utiliser pour le combat et modifia les composants de Rascal pour exploiter sa puissance.",
+      "value": {
+        "0": {
+          "0": "40",
+          "1": "48",
+          "2": "56",
+          "3": "64",
+          "4": "72",
+          "5": "80"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]20[-] sec.",
+    "description": "invocation de l’âme: Rascal, la Technomagie cristallisée (15 s). lanceur: [Surcharge]. intervalle 1 s → tous les alliés: mana +21, tous les ennemis: dégâts magiques subis +9%. contre les boss: dégâts magiques subis +26%.",
+    "cooldown": "25",
+    "uses": "6",
+    "thumbnail": "heroes/Annette/sw.png",
+    "advancement": {
+      "1": "Pour la durée, augmente ATQ de tous les alliés de 25%.",
+      "2": "pendant l’effet · intervalle 1 s → tous les alliés: tous les temps de recharge restants −0.06 s."
+    },
+    "story": "Rascal était un golem technomagique, qui possédait une volonté propre. C'était également l'une des merveilles d'Orvel. \nNéanmoins, lorsqu'Annette réussit à créer un golem technomagique,\nles savants se lancèrent dans une discussion enflammée sur l'existence de Rascal.\nDiscussion se transforma en débat, débat en discorde, et discorde en conflit.\n\nCertains prétendirent que Rascal était une trahison envers les dieux, et qu'il fallait le faire disparaître immédiatement.\nD'autres affirmèrent que Rascal était une créature de miracle, et que c'était une invention qui sauverait l'avenir des hommes.\n\nAnnette n'était pas ravie de ces dissensions. Tout ce qu'elle souhaitait avec ses inventions, c'était d'aider, de protéger et de rendre heureux les hommes.\nMais elle n'avait pas non plus l'intention de faire disparaître Rascal. Ce dernier était son ami, son partenaire, et un extraordinaire adjoint.\nDe voir Rascal évoluer chaque jour était l'un des plaisirs de sa vie,\nalors il était hors de question qu'elle se sépare de lui ne serait-ce qu'un instant.\n\nEt Rascal observait également Annette, qui espérait tant de lui,\net persévérait pour devenir de plus en plus performant..."
+  },
+  "splashart": "heroes/Annette/sa.png",
+  "costumes": "heroes/Annette/cos"
+}

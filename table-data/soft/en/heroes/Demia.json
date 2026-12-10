@@ -1,0 +1,251 @@
+{
+  "id": "Demia",
+  "profile": {
+    "name": "Demia",
+    "title": "Fortress of Steel Demia",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2000",
+    "damage_type": "Physical",
+    "gender": "Female",
+    "age": "25",
+    "height": "184",
+    "race": "Human",
+    "constellation": "Guardian Mertis",
+    "birth": {
+      "month": 1,
+      "day": 30,
+      "monthName": "Month of Protection"
+    },
+    "like": "A righteous monarch to serve",
+    "dislike": "Weak-minded people who betray others",
+    "story": "Demia Si Ziltrion. The commander of the Guardian Knights of Orvelia. She is a mighty and dignified knight who wields a lance and a giant shield. It is said that penetrating her shield is next to impossible. As a knight commander, she cherishes her subordinates, and is prepared to perform any task in service of her land. Having felt the recent change of the atmosphere within the royal palace, she hopes to quickly appoint Clause as the next commander so that she may protect Scarlet from the aggression of the nobles.",
+    "thumbnail": "heroes/Demia/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Penetration",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Pierces a distant enemy with a spear, dealing [ffc800]426*(0.7+(0.3*Skill Level*Awakening Coefficient))+269% of ATK[-] P.DMG and [fa96fa]pulling[-] the target in front of the caster. Then deals [ffc800]1338*(0.7+(0.3*Skill Level*Awakening Coefficient))+848% of ATK[-] P.DMG to enemies in front and [fa96fa]stuns[-] enemies hit by this second attack for [64ffff]2 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/1.png"
+    },
+    "2": {
+      "name": "Will to Win",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "For [64ffff]20 sec[-], increases own All Block Chance by [64ff64]600[-] and All Block DMG Reduction by [64ff64]80[-].\nWhile this effect is active, upon Block, counterattacks enemies within range around self, dealing [ffc800]20*(0.7+(0.3*Skill Level*Awakening Coefficient))+12.5% of ATK[-] P.DMG and reducing their ATK by [ff6464]25%[-].\n\nIf the Block Chance of each attribute exceeds [64ffff]100%[-], every [64ffff]2.5%[-] of excess Block Chance is converted into [64ff64]1%[-] Block DMG Reduction of the corresponding attribute.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/2.png"
+    },
+    "3": {
+      "name": "Steel Fortress",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "For [64ffff]7 sec[-], allows all allies to block all DMG regardless of Block Chance while preparing to leap.\nWhile preparing to leap, gains immunity to CC. When Demia blocks incoming DMG, increases the leap attack's DMG by [64ff64]8%[-] and deals [ffc800]47*(0.7+(0.3*Skill Level*Awakening Coefficient))+29.4% of ATK[-] Physical DMG to the attacking enemy. When preparation ends, leaps to the nearest enemy, dealing [ffc800]464*(0.7+(0.3*Skill Level*Awakening Coefficient))+293% of ATK[-] Physical DMG and inflicting [fa96fa]Stun[-] for [64ffff]1 sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/3.png"
+    },
+    "4": {
+      "name": "Spearhead",
+      "cost": null,
+      "cooldown": null,
+      "description": "Increases All Absolute DEF by [64ff64]143*(0.7+(0.3*Skill Level*Awakening Coefficient))[-], All Block Chance by [64ff64]300[-], and All Block DMG Reduction by [64ff64]90[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Demia/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases the duration of stun by [64ff64]0.5[-] sec."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases ATK Reduction by [ff6464]50%[-]."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases DEF Boost by [64ff64]10%[-].",
+      "III": "Increases DEF Boost by [64ff64]15%[-].",
+      "IV": "Increases DEF Boost by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana cost is increased by 1000, but pulls in 2 enemies.",
+          "thumbnail": "heroes/Demia/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Reduces all DEF of hit enemies by 7% for 14 sec.",
+          "thumbnail": "heroes/Demia/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost is reduced by 1000.",
+          "thumbnail": "heroes/Demia/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "All DEF of all allies is additionally increased by 6%.",
+          "thumbnail": "heroes/Demia/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "When performing the leap attack, charges toward the enemy with the highest Attack.",
+          "thumbnail": "heroes/Demia/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "For 12 seconds, increases the damage reduction stat of all allies by 110.",
+          "thumbnail": "heroes/Demia/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Increases the Absolute DEF bonus by 50%.",
+          "thumbnail": "heroes/Demia/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "All Block Chance of all allies is additionally increased by 50.",
+          "thumbnail": "heroes/Demia/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / ALL DEF +11%",
+        "thumbnail": "heroes/Demia/perks/light.png"
+      },
+      "dark": {
+        "effect": "At the start of each battle, reduces all enemies' ATK by 11% for 10 sec. This effect cannot be dispelled.",
+        "thumbnail": "heroes/Demia/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "The Blue Light, Arpheus",
+    "description": "Increases All DEF of all allies by {0}%.\nUpon Block, has a {1}% chance to recover {2} Mana and reduce the Cooldown of all Skills by {3} sec.",
+    "thumbnail": "heroes/Demia/uw.png",
+    "story": "One day, a vein exuding powerful mana was discovered in the territory of Ziltrion. While investigating, Demia found a blue ore, the likes of which she had never seen before. Numerous wizards and alchemists studied this mysterious ore with the characteristics of both gem and metal, but no one could figure out its identity. Jin the blacksmith, however, had a different idea. As soon as he saw the ore, he offered Demia to craft powerful gears out of it, with a big smile on his face. With it, he forged a lance and a shield, glowing blue with mana and tougher than diamond.",
+    "value": {
+      "0": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      },
+      "1": {
+        "0": "12.5",
+        "1": "15",
+        "2": "17.5",
+        "3": "20",
+        "4": "22.5",
+        "5": "25"
+      },
+      "2": {
+        "0": "150",
+        "1": "180",
+        "2": "210",
+        "3": "240",
+        "4": "270",
+        "5": "300"
+      },
+      "3": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Chest of Ziltrion",
+      "description": "[Penetration] During use, accuracy increases by 600 and crowd control accuracy by {0}.",
+      "thumbnail": "heroes/Demia/ut/1.png",
+      "story": "An old Chest passed down among the Ziltrion family as an heirloom.\nA photo album of all the family members, from the first to the current generation, is safeguarded by a strong spell inside this chest to protect the family's bloodline. Demia's mother is worried about her daughter, who decided to be the shield of Orvelia. Whenever Demia marches to the battlefield, she prays to this chest for her daughter's safe return.",
+      "value": {
+        "0": {
+          "0": "300",
+          "1": "360",
+          "2": "420",
+          "3": "480",
+          "4": "540",
+          "5": "600"
+        }
+      }
+    },
+    "2": {
+      "name": "Shield of Resolution",
+      "description": "[Will to Win] Increases own All DEF by {0}% and reduces All DEF of enemies hit by the counterattack by 14% for 10 sec.",
+      "thumbnail": "heroes/Demia/ut/2.png",
+      "story": "A wooden shield that Demia used as a child for practice. It's been used over a thousand times and is very worn out. \nDemia uses it to regain her composure when she feels like she has hit a limit.\nHer pride as a knight of Orvelia resurfaces when she sees this old, worn-out shield.",
+      "value": {
+        "0": {
+          "0": "12",
+          "1": "14",
+          "2": "17",
+          "3": "19",
+          "4": "22",
+          "5": "24"
+        }
+      }
+    },
+    "3": {
+      "name": "Aura of Protection",
+      "description": "[Steel Fortress] All Block DMG Reduction of all allies is increased by 27%, and Stun duration of the leap attack is increased by {0} sec.",
+      "thumbnail": "heroes/Demia/ut/3.png",
+      "story": "A stone known to protect one's soul from being absorbed by evil. It only shines for a while at dawn, so it's hard to find. One day, when Demia was tired from battle, a comrade put this in her hands. Even though it's a comrade that she can't ever see again... Demia always takes this stone when going out to the battlefield. She does her best to uphold her vow to never let the sacrifices of her comrades be in vain.",
+      "value": {
+        "0": {
+          "0": "1.6",
+          "1": "1.9",
+          "2": "2.2",
+          "3": "2.6",
+          "4": "2.9",
+          "5": "3.2"
+        }
+      }
+    },
+    "4": {
+      "name": "Ring of Ziltrion",
+      "description": "[Spearhead] Every 1 sec, upon Block, recovers HP equal to 32% of All DEF and increases the Absolute DEF increase amount by {0}% for 6 sec. The DEF increase effect stacks up to 5 times.",
+      "thumbnail": "heroes/Demia/ut/4.png",
+      "story": "A ring handed down to the leaders of the Ziltrion Family.\nIt is decorated with a big blue jewel which was bestowed to the Ziltrions by the royal family of Orvel.\nIt was passed down to the leaders as the symbol of the family's eternal loyalty, and these leaders became the vanguards of punishing traitors.",
+      "value": {
+        "0": {
+          "0": "5.6",
+          "1": "6.7",
+          "2": "7.8",
+          "3": "9",
+          "4": "10",
+          "5": "11.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]4[-] times.",
+    "description": "Summons the soul of The Blue Light, Arpheus, for [64ffff]18[-] seconds. All allies gain [64ff64]160[-] block chance and [64ff64]80[-] damage reduction on block against both damage types. Every [64ffff]1[-] seconds, deals physical damage equal to [ffc800]12.7% × ATK[-] to nearby enemies. When the effect ends, deals physical damage equal to [ffc800]227% × ATK[-] and inflicts [fa96fa]Silence[-] for [64ffff]0.7[-] seconds.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Demia/sw.png",
+    "advancement": {
+      "1": "Every [64ffff]1[-] seconds, restores [64ff64]100[-] Mana to nearby allies.",
+      "2": "When the duration ends, removes negative effects from nearby allies."
+    },
+    "story": "The identity of the mysterious material that later became Demia’s lance and shield is none other than a fragment from the headstone of Arpheus, the Ancient Legendary Knight.\nLong ago, the first ancestors of the Ziltrion Family found traces of rituals intended to appease spirits, deep within their mine. Believing the place was a mysterious sacred place, they paid their utmost respect and sealed the entrance to the mine to prevent outsiders from entering the site.\nAfter countless geographical shifts, the Ritual Headstone fell into slumber deep within the mine for a long time, until Demia, the descendant of the Ziltrion Family, unearthed it.\n\nNone of the human wizards or alchemists could identify the property of this strange ore fragment, but Jin, the Dragon Blacksmith could sense the faint aura.\nOnly he could recognize the enigmatic soul contained within the stone.\n\n- So it chose her as its master.\n\nJin crafted a special lance and shield out of the ore as if he was destined to do so. \nThe weapon made only for Demia.\n\nShe took up her lance and shield and protected the kingdom of Orvelia ever since. It was when she fearlessly charged toward her enemy for her kingdom and her princess.\nThe Legendary Knight Arpheus appeared before Demia, emitting blue light.\n\n- I, Arpheus, shall stand and fight side-by-side with this great knight of the Ziltrion Family."
+  },
+  "splashart": "heroes/Demia/sa.png",
+  "costumes": "heroes/Demia/cos"
+}

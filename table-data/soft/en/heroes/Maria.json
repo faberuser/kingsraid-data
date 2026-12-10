@@ -1,0 +1,235 @@
+{
+  "id": "Maria",
+  "profile": {
+    "name": "Maria",
+    "title": "Fallen Witch Maria",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "1100",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "125 (Physically always 25)",
+    "height": "168",
+    "race": "Human",
+    "constellation": "Notmun the Tuner",
+    "birth": {
+      "month": 7,
+      "day": 19,
+      "monthName": "Month of Harmony"
+    },
+    "like": "Corrupting the believers of Lua",
+    "dislike": "Lua and her church",
+    "story": "Although she was a Holy Maiden of Lua in the past, she eventually fell into corruption. Now, this cynical, crow-commanding witch curses her former Goddess from the darkness. There was a time when she was a friend of Kyle and a heroine of the people. However, when Kyle disappeared, she hid herself from the world as well. She eventually came back as a fallen witch, threatening mankind as the spearhead of the Demon Army. These days, however, she appears to be plotting some scheme, not as a Demon commander, but completely on her own.",
+    "thumbnail": "heroes/Maria/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Raven Storm",
+      "cost": "3",
+      "cooldown": "8",
+      "description": "Hits enemies in front [64ffff]3[-] times for magic damage equal to [ffc800]284*(0.7+(0.3*Skill Level*Awakening Coefficient))+179% × ATK[-], pushes them back and reduces their attack speed by [ff6464]15%[-] for [64ffff]4[-] seconds. Against enemies other than heroes, each hit deals magic damage equal to [ffc800]569*(0.7+(0.3*Skill Level*Awakening Coefficient))+359% × ATK[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/1.png"
+    },
+    "2": {
+      "name": "Claw of Restriction",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Deals [ffc800]616*(0.7+(0.3*Skill Level*Awakening Coefficient))+390% ATK[-] Magic DMG to [64ffff]2[-] enemy and inflicts [fa96fa]Bind[-] for [64ffff]2sec[-]. The damaged enemy takes [ffc800]20.8% ATK[-] Magic DoT every [64ffff]0.5sec[-] for [64ffff]6sec[-], and Magic DMG taken is increased by [ff6464]20%[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/2.png"
+    },
+    "3": {
+      "name": "Area of Darkness",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Applies [fa96fa]Pull[-] toward the center and deals magic damage equal to [ffc800]233*(0.7+(0.3*Skill Level*Awakening Coefficient))+147% × ATK[-] to enemies [64ffff]5[-] times. Against enemies other than heroes, each hit deals magic damage equal to [ffc800]462*(0.7+(0.3*Skill Level*Awakening Coefficient))+291% × ATK[-]. The final hit inflicts [fa96fa]Stun[-] on the target for [64ffff]1[-] seconds.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/3.png"
+    },
+    "4": {
+      "name": "Black Wind",
+      "cost": null,
+      "cooldown": null,
+      "description": "Increases Critical Hit Chance by [64ff64]159[-]. Each time damage is dealt, applies [fa96fa][Lea's Curse][-] to the target for [64ffff]10sec[-].\n[fa96fa][Lea's Curse]:[-] Critical Hit Chance is reduced by [ff6464]106[-], and ATK is reduced by [ff6464]11%[-].",
+      "thumbnail": "heroes/Maria/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases Crit Chance Boost by [64ff64]50[-].",
+      "III": "Increases Crit Chance Boost by [64ff64]75[-].",
+      "IV": "Increases Crit Chance Boost by [64ff64]125[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana cost increases by 1000, but damage increases by 100%.",
+          "thumbnail": "heroes/Maria/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Roots the target for 1 sec.",
+          "thumbnail": "heroes/Maria/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost increases by 2000, but the target is changed to all enemies.",
+          "thumbnail": "heroes/Maria/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Root duration increases by 2 sec.",
+          "thumbnail": "heroes/Maria/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Increases the target’s Magic DMG taken by 15% for 10 sec.",
+          "thumbnail": "heroes/Maria/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Mana cost is increased by 1000, but damage dealt is increased by 100%.",
+          "thumbnail": "heroes/Maria/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Increases ATK by 10% for every 1 targets affected by [Lea's Curse]. This effect stacks up to 5 times and cannot be dispelled.",
+          "thumbnail": "heroes/Maria/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Reduces the target’s Magic Critical Resistance by 20% for 10 sec.",
+          "thumbnail": "heroes/Maria/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit Chance +110",
+        "thumbnail": "heroes/Maria/perks/light.png"
+      },
+      "dark": {
+        "effect": "On critical hit, reduces the target’s Status Resistance by 76 for 10 sec, and reduces the cooldown of all skills except the skill in use by 1%.",
+        "thumbnail": "heroes/Maria/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Lea's Messenger, Cocytus",
+    "description": "On a critical hit, reduces the target’s recovery rate by {0}% and increases the caster’s Crit DMG by {1}% for 10 sec. The Crit DMG bonus stacks up to 20 times.",
+    "thumbnail": "heroes/Maria/uw.png",
+    "story": "A mysterious raven that can travel across dimensions. Its intelligence and shrewdness are certainly not those of a mere bird. In truth, it is a monster filled with dark energy, much like Demons. Indeed, it is said that this beast is as powerful as a high-ranking Demon. Some claim that it occasionally flies over fields of battle, speaking in human languages. Much of this creature's identity is still shrouded in mystery.",
+    "value": {
+      "0": {
+        "0": "9.5",
+        "1": "11.4",
+        "2": "13.3",
+        "3": "15.2",
+        "4": "17.1",
+        "5": "19"
+      },
+      "1": {
+        "0": "2",
+        "1": "2.4",
+        "2": "2.8",
+        "3": "3.2",
+        "4": "3.6",
+        "5": "4"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Turbulent Dance",
+      "description": "[Raven Storm] Grants immunity to CC while in use and increases DMG by {0}%.",
+      "thumbnail": "heroes/Maria/ut/1.png",
+      "story": "A magic mirror that summons Tempest Elemental Aerial.\nThis magical mirror is made with an obsidian stone from Pandemonium, and Tempest Elemental Aerial sleeps inside it. Whenever Raven Storm is used, Aerial awakes and amplifies its effect with its violent dance.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Spirit's Sabaton",
+      "description": "[Claw of Restriction] Reduces the target's Mana by 250 and increases M.DMG taken by enemies hit by {0}% for 10 sec.",
+      "thumbnail": "heroes/Maria/ut/2.png",
+      "story": "A claw armor that Maria gifted to Lea's messenger. \nThe claw armor that is made with fancy gold contains a binding curse that never lets go of any enemy that it grabs. Enemies bound by the messenger's Sabaton will become defenseless against magic attacks and will receive great damage.",
+      "value": {
+        "0": {
+          "0": "13",
+          "1": "15",
+          "2": "17",
+          "3": "19",
+          "4": "23",
+          "5": "26"
+        }
+      }
+    },
+    "3": {
+      "name": "Pendant of Darkness",
+      "description": "[Area of Darkness] Increases DMG by {0}% and increases the final attack's DMG by 400%.",
+      "thumbnail": "heroes/Maria/ut/3.png",
+      "story": "Ashes of a grey messenger that announces the end. These are the ashes of the raven that flew into the Church of Lua right before the Dukedom of Gray collapsed a hundred years ago. Everyone ignored the ominous messenger, and only Priestess Maria cared for it until its last day. Even after its death, it has helped Maria expand her area of darkness by pouring its dark energy on her.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Abyssal Letter",
+      "description": "[Black Wind] Every 10 sec, attacks enemies afflicted with Curse of Lea, dealing M.DMG equal to 266% of ATK. For every 1 enemy hit, increases own ATK by {0}% for 20 sec. This effect stacks up to 10 times.",
+      "thumbnail": "heroes/Maria/ut/4.png",
+      "story": "A letter of notice issued from Lea's Messenger.\nThis letter created by the Essence of Darkness contains a warning and the terms of the contract that Maria made with the darkness.",
+      "value": {
+        "0": {
+          "0": "2.7",
+          "1": "3.2",
+          "2": "3.8",
+          "3": "4.3",
+          "4": "4.9",
+          "5": "5.4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]4[-] times.",
+    "description": "Summons the soul of Lea's Messenger, Cocytus. Deals magic damage equal to 291% of attack to enemies in a straight line in front, knocks them far back for 1.4 seconds and applies [Raven Catastrophe] for 10 seconds.\n\n[Raven Catastrophe] Reduces attack by 18%.",
+    "cooldown": "15",
+    "uses": "8",
+    "thumbnail": "heroes/Maria/sw.png",
+    "advancement": {
+      "1": "Reduces Heal Rate of enemies affected by Raven Catastrophe by 27%.",
+      "2": "-"
+    },
+    "story": "Over a long time, the crow stayed with Maria and watched over her. It knew what it had to do. At the same time, the crow also knew that the allotted time to complete all the tasks was not nearly enough. After embracing the deep darkness, the crow once again gazed at Maria. As it was looking at her, it reminded itself of what it had to do. The crow opened its black, large, grim wings and flew up towards the sky."
+  },
+  "splashart": "heroes/Maria/sa.png",
+  "costumes": "heroes/Maria/cos"
+}

@@ -1,0 +1,235 @@
+{
+  "id": "Roi",
+  "profile": {
+    "name": "Roi",
+    "title": "Roi, Dague-Meurtrière véloce",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "400",
+    "damage_type": "Physical",
+    "gender": "Homme",
+    "age": "20",
+    "height": "179",
+    "race": "Humain",
+    "constellation": "Armil le Vénéré",
+    "birth": {
+      "month": 4,
+      "day": 1,
+      "monthName": "Mois de la Vie"
+    },
+    "like": "Sa propre personne",
+    "dislike": "Son passé",
+    "story": "Dominiks lui a demandé de servir d'escorte à Cleo et de la protéger. Cet ancien membre d'un groupe d'assassins a risqué sa vie avant de vivre en solitaire pour des raisons inconnues. Du fait de son passé d'assassin, il manque souvent de respect envers les autres, mais les épreuves qu'il a traversées ont fait de lui un homme expérimenté et futé, qui traite honnêtement ceux qui lui viennent en aide.",
+    "thumbnail": "heroes/Roi/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Impitoyable",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Inflige [ffc800]134*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+84% de l'ATQ[-] DEG P [64ffff]3 fois[-] à l’ennemi le plus proche, s'applique [64ffff]1[-] [fa96fa][Blessure mortelle][-] pile, et augmente DEG P reçus de [ff6464]22%[-] pour [64ffff]6 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Roi/skills/1.png"
+    },
+    "2": {
+      "name": "Rideau de l'Ombre",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Pour [64ffff]15 sec[-], augmente Absolu ATQ de [64ff64]102*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] et Chance d'Esquive P de [64ff64]100[-] pour la [64ffff]4[-] alliés avec les plus hauts DEG infligés et accorde soi-même [fa96fa][Souffle du Spectre][-] pour [64ffff]2.1 sec[-].\n\n[fa96fa][Souffle du Spectre][-]: Dégoute toutes les attaques physiques.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Roi/skills/2.png"
+    },
+    "3": {
+      "name": "GriffeLame",
+      "cost": "3",
+      "cooldown": "5",
+      "description": "Déplace derrière l'ennemi et inflige [ffc800]740*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+468% de l'ATQ[-] DEG P, puis consomme tout [fa96fa][Blessure mortelle][-] piles sur la cible à infliger supplémentaires DEG P égale à [ffc800]123% de l'ATQ[-] par [64ffff]1[-] Des piles.\n Si elle atterrit comme un Coup critique, s'applique [64ffff]2[-] [fa96fa][Saignement][-] empile et réinitialise Temps de recharge des [fa96fa][Piratage][-].\n\n[fa96fa][Saignement][-]: Inflige continu DEG P égale à [ffc800]18.4% de l'ATQ[-] chaque [64ffff]1 sec[-] pour [64ffff]20 sec[-] et empile jusqu'à [64ffff]20 fois[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Roi/skills/3.png"
+    },
+    "4": {
+      "name": "Piratage",
+      "cost": null,
+      "cooldown": "10",
+      "description": "attaque normale · sur coup critique → cible: dégâts physiques [ffc800]590*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+373% × ATQ[-] × [64ffff]6[-], à chaque coup au but: [fa96fa][Blessure mortelle][-] (cumuls +[64ffff]1[-]).\n\n[fa96fa][Blessure mortelle][-] · durée [64ffff]10[-] s: dégâts physiques [ffc800]61% × ATQ[-] (intervalle [64ffff]1[-] s), max. [64ffff]5[-] cumuls.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Roi/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente ATQ Boost de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "La cible est changée en ennemi avec le ATQ le plus élevé.",
+          "thumbnail": "heroes/Roi/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Temps de recharge est augmenté de 1 sec, mais le nombre de visites est changé en 5.",
+          "thumbnail": "heroes/Roi/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Lors de l'utilisation, dissipe effets négatifs de self.",
+          "thumbnail": "heroes/Roi/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "ATQ augmentation du montant est augmenté de 50%.",
+          "thumbnail": "heroes/Roi/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "S'il n'y a que l'ennemi 1, DEG est augmenté de 80%.",
+          "thumbnail": "heroes/Roi/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "La cible est changée en ennemi avec le ATQ le plus élevé.",
+          "thumbnail": "heroes/Roi/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "DEG est augmenté de 50%.",
+          "thumbnail": "heroes/Roi/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Roi Crit est augmenté de 200.",
+          "thumbnail": "heroes/Roi/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Roi/perks/light.png"
+      },
+      "dark": {
+        "effect": "Sur Coup critique, augmente Vitesse d'ATQ de 3% et DEG Crit de 7% pour 5 sec.",
+        "thumbnail": "heroes/Roi/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Redeal, le Souffle du Spectre",
+    "description": "Lorsque vous utilisez Attaques automatiques ou [Piratage], a une {0}% possibilité de postuler 1 piles supplémentaires [Blessure mortelle] et infliger supplémentaires DEG P égale à {1}% de l'ATQ par [Blessure mortelle] pile.",
+    "thumbnail": "heroes/Roi/uw.png",
+    "story": "Le groupe d'assassins connu sous le nom de Masque Rieur a longtemps régné sur le monde de la pègre d'Orvel. Seul le meilleur assassin du Masque Rieur a le droit de manier cette terrible paire de dagues. On dit que les blessures infligées ne guérissent jamais et que ses victimes saignent à mort. D'après la légende, ces dagues furent forgées à partir de la faux de la Faucheuse.",
+    "value": {
+      "0": {
+        "0": "25",
+        "1": "30",
+        "2": "35",
+        "3": "40",
+        "4": "45",
+        "5": "50"
+      },
+      "1": {
+        "0": "39",
+        "1": "47",
+        "2": "55",
+        "3": "62.9",
+        "4": "70",
+        "5": "78"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Lame de l'Ombre",
+      "description": "[Impitoyable] DEG P reçus par la cible est en outre augmenté de {0}%, et sur Coup critique, récupère 150 PM.",
+      "thumbnail": "heroes/Roi/ut/1.png",
+      "story": "Un bagh nakha en forme de griffes bestiales.\nCette arme dissimulée, utilisée par les assassins orientaux, comporte une lame damasquinée. Forgée dans la fièvre et le sang, la lame de l'ombre a la réputation d'une arme maudite et assoiffée. À l'exception des assassins, le commun des mortels s'en tient le plus à l'écart possible.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Capuche de soma",
+      "description": "[Rideau de l'Ombre] ATQ augmentation quantité est augmenté de {0}%, et les alliés 4 avec le plus haut DEG infligés ont leur DEG infligés à Bosses augmentation de 5%.",
+      "thumbnail": "heroes/Roi/ut/2.png",
+      "story": "Capuche menaçante confectionnée selon la méthode secrète du Masque Rieur. \nElle a été élaborée à partir du soma légendaire, supposé conférer une vitalité infinie, et du secret du Masque Rieur. \nLa capuche de soma améliore le moral d’un assassin à l’intérieur d’un rideau noir, ce qui augmente son ATQ et sa dextérité, permettant ainsi d’améliorer son Esquive P.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Masque fêlé",
+      "description": "[GriffeLame] Réduit Temps de recharge de 1 sec et augmente DEG de {0}%.",
+      "thumbnail": "heroes/Roi/ut/3.png",
+      "story": "Le masque que Roi détruisit lorsqu’il quitta les assassins du Masque Rieur. Les assassins visent les points vitaux de leurs ennemis et ils portent des masques pour cacher leurs émotions lorsqu’ils éliminent leurs cibles. Roi fait face au masque brisé et se glisse derrière ses ennemis pour les tuer avec sa GriffeLame afin de protéger ses amis.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Anneau de spectre",
+      "description": "[Piratage] DEG est augmenté de {0}%, et chaque Coup critique applique des piles 2 [Saignement] à la cible.",
+      "thumbnail": "heroes/Roi/ut/4.png",
+      "story": "Un anneau fabriqué en souvenir du jour où Roi réussit à perfectionner sa nouvelle compétence.\nRoi était si fier de lui qu'il créa sa propre palette de compétences, qu'il appela Piratage, sans compter sur les techniques des Masques rieurs.\nUne représentation du spectre Redeal est gravée sur l'anneau, pour prouver que Roi a réussi à surmonter son passé, mais aussi pour lui rappeler ses erreurs passées.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]6[-] fois.",
+    "description": "invocation de l’âme: Redeal, le Souffle du Spectre (12 s). alliés ayant infligé le plus de dégâts × 2: dégâts critiques +115%. à l’utilisation [GriffeLame] → Redeal, le Souffle du Spectre: dégâts physiques (207% × attaque), [Blessure mortelle] (cumuls +1).",
+    "cooldown": "18",
+    "uses": "7",
+    "thumbnail": "heroes/Roi/sw.png",
+    "advancement": {
+      "1": "Pendant la durée, [GriffeLame] ne supprime pas [Blessure Mortelle], et son DEG est augmenté de 25%.",
+      "2": "pendant l’effet · [GriffeLame] → cible: dégâts physiques subis +30% (7 s)."
+    },
+    "story": "Sur ses lames, planait toujours un effluve de sang nauséabond, odeur annonciatrice de la mort. De temps à autre, les hurlements des personnes tuées par ces lames se faisaient entendre. C'était le symbole des Masques-Rieurs, et la preuve de l'auteur de carnage. Ne pouvant ni les abandonner, ni les ignorer, Roi jura de ne laisser personne s'en emparer.\n'-Je ne renie pas mes péchés. Je les accepterai et suivrai la voie de l'ombre.'\nCe fut à cet instant. L'ange de la mort émergea des ténèbres environnantes. Il exhalait une intention meurtrière à l'encontre de Roi, mais son regard exprimait une curiosité insolite. Alors, Roi comprit. Jusqu'à ce qu'au jour où il mourrait, cet ange de la mort observerait la voie qu'il suivrait..."
+  },
+  "splashart": "heroes/Roi/sa.png",
+  "costumes": "heroes/Roi/cos"
+}

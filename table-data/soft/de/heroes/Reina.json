@@ -1,0 +1,235 @@
+{
+  "id": "Reina",
+  "profile": {
+    "name": "Reina",
+    "title": "Reina, der Blitz",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "1800",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "17",
+    "height": "160",
+    "race": "Menschen",
+    "constellation": "Gisla, die Scharfschützin",
+    "birth": {
+      "month": 11,
+      "day": 30,
+      "monthName": "Monat des Glücks"
+    },
+    "like": "Attraktive Männer",
+    "dislike": "Uninteressante Männer",
+    "story": "Reina von Stein wurde als Tochter einer adeligen Familie des Kaiserreichs geboren. Ihr freier Geist und ihre energetische Persönlichkeit scheinen sogar ihr Umfeld aufzuheitern. Sie bevorzugt ein freies Leben als Söldnerin im Gegensatz zum erdrückenden Dasein einer Aristokratin. Während ihrer langen Tätigkeit als Söldnerin gingen die Spuren ihrer adeligen Erziehung nach und nach verloren. Schon als Kind war sie ein wahres Naturtalent im Umgang mit Schwertern. Im Lauf der Jahre entwickelte sie ihre Fähigkeiten mit dem Degen und einen Stil, der ihrem geschmeidigen Körperbau entspricht. Vor Kurzem lehnte sie einen seltsamen Vertrag ab. Seitdem hat sie das Gefühl, dass ihr jemand folgt und sie beobachtet.",
+    "thumbnail": "heroes/Reina/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Fliege wie ein Schmetterling",
+      "cost": "1",
+      "cooldown": "3",
+      "description": "schneller Stich → Gegner: physischer Schaden [ffc800]411*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+260% × ANG[-]. bei kritischem Treffer → [fa96fa][Wunde][-] (Stapel +[64ffff]1[-]), Abklingzeit zurücksetzen. [fa96fa][Wunde][-] (Stapel × 1) → Fähigkeit: Schaden +[64ff64]20%[-] je Gruppe.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/1.png"
+    },
+    "2": {
+      "name": "Klingenspitze",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Entfernen Sie schädliche Auswirkungen von sich selbst und erhöht Absolut ANG um [64ff64]214*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] und Krit. Chance um [64ff64]522[-] für [64ffff]15 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/2.png"
+    },
+    "3": {
+      "name": "Sternschnuppe",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Ziel: Treffer [64ffff]9[-], physischer Schaden [ffc800]264*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+167% × ANG[-] pro Treffer. anschließend → schwerer Schlag: physischer Schaden [ffc800]1583*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+1003% × ANG[-], [fa96fa]Rückstoß[-]. [fa96fa][Wunde][-] (Stapel × 1) → Fähigkeit: Schaden +[64ff64]20%[-] je Gruppe. letzter Treffer → [fa96fa][Wunde][-]: alle Stapel verbrauchen.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/3.png"
+    },
+    "4": {
+      "name": "Glückskind",
+      "cost": null,
+      "cooldown": null,
+      "description": "Auf einem Kritischer Treffer, erhöht Absolute ANG um [64ff64]103*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] für [64ffff]10 Sek[-]. Dieser Effekt stapelt sich bis zu [64ffff]8[-] Mal.\n\n[ffc800]Erweckungskoeffizient([-]Z★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Reina/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Erhöht Krit. Chance Boost um [64ff64]50%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Erhöht VERT-Durchdringung um [64ff64]250[-] für die Dauer von Skill."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000, aber die maximale Anzahl von [Wunden-Stapel] wird zu 10 erhöht.",
+          "thumbnail": "heroes/Reina/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Immune to status Beschwerden während des Wirkens.",
+          "thumbnail": "heroes/Reina/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Reina/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 1000, aber die Kritischer Treffer Chance erhöhen Effekt wird durch einen Effekt ersetzt, dass erhöht Critical Damage um 65% und verursachter Schaden zu Chefs erhöht um 30%.",
+          "thumbnail": "heroes/Reina/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Jedes Mal, wenn ein kritischer Treffer auftritt, wird der Schaden des letzten Treffers erhöht um 10%.",
+          "thumbnail": "heroes/Reina/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Immun gegen alle Schäden während des Wirkens.",
+          "thumbnail": "heroes/Reina/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Der Schaden, der Nicht-Helden-Feinden zugefügt wird, ist erhöht um 4% pro Stapel.",
+          "thumbnail": "heroes/Reina/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Erhalten Sie 45 Physical Dodge pro Stapel.",
+          "thumbnail": "heroes/Reina/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Reina/perks/light.png"
+      },
+      "dark": {
+        "effect": "Fähigkeit · bei Einsatz → Anwender: kritischer Schaden +9% (10 Sek.). max. 10 Stapel.",
+        "thumbnail": "heroes/Reina/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Blitzschwert, Livatis",
+    "description": "In jedem Kritischer Treffer, erhöht Eigene ANG-GESCHW. um {0}% und Krit. Schaden um {1}% für 15 Sek Dieser Effekt stapelt sich bis zu 8 Mal.",
+    "thumbnail": "heroes/Reina/uw.png",
+    "story": "Der große Stammbaum der Stein-Familie datiert zurück zu den frühesten Tagen des Kaiserreichs. Die Ehrwürdigkeit der Familie erklärt sich allerdings durch ihre fähigen Krieger und hängt nicht in erster Linie mit ihrem adeligen Blut zusammen. Aria Stein war eine legendäre Meisterin der Klinge. Als eine der talentiertesten Kriegerinnen in der Geschichte des Kaiserreichs war sie es, die den Grundstein für den Ruhm der Stein-Familie legte. Arias Schwert, Livatas, ist heute im Besitz von Reina. Das Schwert, durch das Reina den Spitznamen „Blitz“ erlangte, ist leicht wie eine Feder und doch stark genug, um jedem Schwertstreich zu widerstehen.",
+    "value": {
+      "0": {
+        "0": "1.3",
+        "1": "1.6",
+        "2": "1.8",
+        "3": "2.1",
+        "4": "2.3",
+        "5": "2.6"
+      },
+      "1": {
+        "0": "2.7",
+        "1": "3.2",
+        "2": "3.8",
+        "3": "4.3",
+        "4": "4.9",
+        "5": "5.4"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Flügel des Blitzes",
+      "description": "[Fliege wie ein Schmetterling] Erhöht Schaden um {0}% und erhöht Panzerdurchdringung um 800 während des Wirkens.",
+      "thumbnail": "heroes/Reina/ut/1.png",
+      "story": "Ein Paar mystische Ohrringe, die Geschwindigkeit des Trägers ins Unermessliche erhöhen.\nNyx schenkte sie Reina, die ihn immer wieder aufforderte, Portale zu öffnen, weil sie nichts für die Anstrengungen des Reisens übrighatte. Reina trägt diesen seltsamen Gegenstand in der Schlacht und sieht dabei wie ein Schmetterling aus, der sich blitzschnell bewegt, sobald sie ihr Schwert erhebt.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Meisterring",
+      "description": "[Klingenspitze] Erhöht der ANG Boost durch {0}% und erhöht ANG-GESCHW. durch 35% für die Dauer.",
+      "thumbnail": "heroes/Reina/ut/2.png",
+      "story": "Der Ring, den Reina erhielt, nachdem sie ihren Meister besiegte. Er ist so groß, dass sie ihn auf ihrem Daumen trägt. \nEr sieht einfach und plump aus, aber der Geiste des Kampfes ist in den eingravierten Runenlettern in dem Ring verborgen.\nImmer wenn sie den Ring ihres Meisters ansieht, fühlt sie sich, als würde sie noch Arbeit vor sich haben.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Geschwindigkeitsmedaille",
+      "description": "[Sternschnuppe] Erhöht Schaden um {0}%, und fügt 1 hinzu Wunde pro Angriff.",
+      "thumbnail": "heroes/Reina/ut/3.png",
+      "story": "Eine ehrenhafte Medaille, die dem schnellsten Söldner verliehen wird. Sie soll ein Andenken von Hersz sein, dem schnellsten Krieger der Welt. Wer diese Medaille trägt, dessen Körper fühlt sich leichter an und er kann die Bewegungen seines Feindes vorhersehen.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Amethystennadel",
+      "description": "[Glückskind] Erhöht die maximale Anzahl von Stapeln von 3 und erhöht Krit. Schaden von {0}% pro Stapel.",
+      "thumbnail": "heroes/Reina/ut/4.png",
+      "story": "Eine Nadel, die Reinas Mutter gehörte, einer bekannten Söldneranführerin im Kaiserreich.\nSie gab diese Nadel ihrer Tochter, als sie sich allein auf den Weg nach Orvel machte. Sie soll das Unglück fernhalten, kann in Notfällen aber auch als Waffe eingesetzt werden.",
+      "value": {
+        "0": {
+          "0": "4",
+          "1": "4.8",
+          "2": "5.6",
+          "3": "6.4",
+          "4": "7.2",
+          "5": "8"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]10[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Blitzschwert, Livatis (12 Sek.). Anwender: Angriff +85%. [Fliege wie ein Schmetterling]: Schaden +47%. [Sternschnuppe]: Schaden +47%.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Reina/sw.png",
+    "advancement": {
+      "1": "Für die Dauer von Skill besitzt erhöht VERT-Durchdringung um 733.",
+      "2": "Seele: Dauer +1.8 Sek.. [Fliege wie ein Schmetterling]: Zusatzschaden = 66%."
+    },
+    "story": "Reina hasst es zu hören, dass ihre Schwertkunst auf ihr Schwert zurückzuführen ist. Ihre Fähigkeiten sind das Ergebnis ständigen Trainings und Talents. Deshalb versuchte sie bewusst, eigenständige Züge zu machen, die sich von denen der Vorfahren unterscheiden. Ihr Meister erkannte diese Beharrlichkeit an, gab ihr jedoch einen Rat.\n'- Vergiss das nicht. Du darfst nicht vergessen, wo du stehst, sonst kannst du nicht hinuntergehen.’\nAm nächsten Tag ist Reina beim Training alles klargeworden. Sie kann keinen Fortschritt machen, wenn sie nur versucht Arias Schatten zu entkommen. Sie muss Arias Verstand und Schwertkunst, das von Livatis gehaucht wurde, verstehen, um ihre Schwertkunst zu vollenden. Als sie das bemerkte, wurde ihr Schwert zu einem vollständigen Blitz. Die Seele des großen Schwertkämpfers in Livatis wurde in Reina neu geboren."
+  },
+  "splashart": "heroes/Reina/sa.png",
+  "costumes": "heroes/Reina/cos"
+}

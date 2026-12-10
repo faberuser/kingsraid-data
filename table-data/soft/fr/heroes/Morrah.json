@@ -1,0 +1,243 @@
+{
+  "id": "Morrah",
+  "profile": {
+    "name": "Morrah",
+    "title": "Morrah, Flamme du Diable",
+    "class": "Knight",
+    "position": "Front-700",
+    "attack_range": "2300",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "???",
+    "height": "178",
+    "race": "Démon (Draconic ténébreux)",
+    "constellation": "Armil le Vénéré",
+    "birth": {
+      "month": 4,
+      "day": 9,
+      "monthName": "Mois de la Vie"
+    },
+    "like": "Les adversaires de taille, les combats intéressants",
+    "dislike": "Les dragons",
+    "story": "Ancien commandant des Chevaliers du Dragon Noir, elle est la plus brave chevalier démon de l'Armée Démon. Actuellement, pour une raison inconnue, elle suit la sorcière Maria et assiste son travail. Beaucoup trouvent étrange que le guerrier qui a dirigé l'avant-garde de l'Armée Démon 100 il y a des années, a abattu d'innombrables membres des forces alliées, et même dévoré les dragons qui ont gardé le monde, travaille maintenant pour une simple sorcière comme son serviteur. Néanmoins, elle continue de servir fidèlement son maître.",
+    "thumbnail": "heroes/Morrah/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Puissance brûlante",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Inflige [ffc800]55*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+34.5% de l'ATQ[-] DEG M [64ffff]3 fois[-] aux ennemis dans la portée, s'applique [fa96fa][Flamme][-] [64ffff]1 piles[-] sur le coup, et [fa96fa]Ça les fait tomber.[-] pour [64ffff]0.5sec[-].\n Après, pour [64ffff]12sec[-], Attaques automatiques infliger [ffc800]22*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+13.8% de l'ATQ[-] DEG M et appliquer [fa96fa][Flamme][-] [64ffff]1 piles[-]. DEG de cette compétence augmente de [64ff64]0.4% de l'ATQ[-] par [fa96fa][Flamme][-] pile.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/1.png"
+    },
+    "2": {
+      "name": "Feu d'Enfer",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Pour [64ffff]25 sec[-], augmente l'Absolu DEF M des [64ffff]4 alliés[-] avec le plus bas DEF M de [64ff64]129*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+25% de la DEF M[-] et Chance de Blocage M de [64ff64]200[-], et s'applique [64ffff]1 piles[-] des [fa96fa][Flamme][-] aux ennemis voisins chaque [64ffff]1 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/2.png"
+    },
+    "3": {
+      "name": "Éruption de Lave",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Inflige [ffc800]45*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+28% de l'ATQ[-] DEG M [64ffff]3 fois[-] pour les ennemis dans la plage et [fa96fa]knock les abaisse [-]. Cette compétence est DEG augmente de [64ff64]0.4% de l'ATQ[-] par [fa96fa][Flamme][-]Z empilement \n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/3.png"
+    },
+    "4": {
+      "name": "Feu fracassant",
+      "cost": null,
+      "cooldown": "1",
+      "description": "lors d’un blocage → ennemis proches: dégâts magiques [ffc800]123*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+77.9% × ATQ[-], [fa96fa][Flamme][-] (cumuls +[64ffff]5[-]).\nen subissant un coup (intervalle minimal entre activations [64ffff]4[-] s) → blocage magique garanti ([64ffff]4.2[-] s).\n\n[fa96fa][Flamme][-] · durée [64ffff]20[-] s: dégâts magiques [ffc800]9.9% × ATQ[-] (intervalle [64ffff]1[-] s), soins reçus −[ff6464]0.7%[-]. max. [64ffff]100[-] cumuls.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Morrah/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DEF M boost est augmenté de [64ff64]10[-] %.",
+      "III": "DEF M boost est augmenté de [64ff64]15[-] %.",
+      "IV": "Chance de Blocage M boost est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Augmente Vitesse d'ATQ de 11% pour 15 sec.",
+          "thumbnail": "heroes/Morrah/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "par cible touchée → temps de recharge restant −3.6%.",
+          "thumbnail": "heroes/Morrah/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Magic Block Chance est changé en 630.",
+          "thumbnail": "heroes/Morrah/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Lors de l'application d'une pile [Flamme], inflige supplémentaire DEG M égal à 35% de la DEF M.",
+          "thumbnail": "heroes/Morrah/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "premier coup: dégâts +50%. à nouveau: dégâts +40%.",
+          "thumbnail": "heroes/Morrah/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Récupère PV égal à 100% de DEG infligés.",
+          "thumbnail": "heroes/Morrah/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "La durée de l'effet DEG M Block est changée en 7 sec.",
+          "thumbnail": "heroes/Morrah/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Les cibles avec 100 ou plus les piles [Flamme] prennent 7% augmenté Tous DEG.",
+          "thumbnail": "heroes/Morrah/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / M. Bloc +270",
+        "thumbnail": "heroes/Morrah/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Flamme] pile DEG est augmenté de 22%, et le nombre maximal de piles est augmenté à 110.",
+        "thumbnail": "heroes/Morrah/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Carprain, la Flamme de Victoire",
+    "description": "À Attaque automatique, a une 20% la possibilité de réduire la cible ATQ de {0}% et tous DEF de {1}%, et augmenter Tous DEG reçus de {2}% pour 5 sec. Si la cible a 100 ou plus [Flamme] les piles, ATQ et DEF les effets de réduction sont doublés.",
+    "thumbnail": "heroes/Morrah/uw.png",
+    "story": "Un forgeron réside au cœur du volcan Dragia. Des centaines d'années auparavant, Téméraire, l'ancien Dragon du Feu, créa un ensemble d'équipements enchantés. En utilisant de la lave imprégnée de puissance volcanique, il forgea un bouclier et une épée capables d'incinérer n'importe quoi. Durant la guerre contre les démons, Téméraire les présenta à un guerrier humain. Hélas, on raconte que ce guerrier fut vaincu par Morrah. Depuis, plus personne n'a vu cet équipement légendaire. Du moins pas avant que Morrah ne réapparaisse.",
+    "value": {
+      "0": {
+        "0": "7",
+        "1": "8",
+        "2": "10",
+        "3": "11",
+        "4": "13",
+        "5": "14"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "3",
+        "1": "3.6",
+        "2": "4.2",
+        "3": "4.8",
+        "4": "5.4",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Œil de l'enfer",
+      "description": "[Puissance brûlante] Augmente DEG de {0}% et rend les piles [Flamme] incapables d'être dissipées.",
+      "thumbnail": "heroes/Morrah/ut/1.png",
+      "story": "Il s'agit du plus petit des yeux de Belzebuna, une créature qui se nourrissait des laves de l'enfer.\nCet œil, le dernier parmi cent, resplendit d'une sombre folie.\nBelzebuna fit fondre une pierre de sceau de Morrah, en perdit le contrôle, sortit de la lave et fonça sur elle. Morrah n'hésita pas à frapper son œil avec Carprain, tandis qu'une chaleur d'une autre nature engloutissait et consumait la créature. Lorsqu'elle vit sa carcasse se ratatiner, Morrah ramassa son dernier œil et l'apposa sur son bouclier en signe de moquerie.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Gants en cuir de dragonnet",
+      "description": "[Feu d'Enfer] Augmente la cible Blocage M Réduction des DEG de {0} et Résistance Crit M de 300 pour la durée.",
+      "thumbnail": "heroes/Morrah/ut/2.png",
+      "story": "Gants confectionnés à partir d’os et de peau de dragonnet. \nMorrah les a fabriqués il y a cent ans en récupérant les dragonnets qu’elle avait tués lors de ses chasses au dragon. \nIls sont capables de résister aux flammes de Morrah et confèrent même une plus grande puissance qui attise ces flammes.\nMorrah apprécie beaucoup ces gants.",
+      "value": {
+        "0": {
+          "0": "85",
+          "1": "102",
+          "2": "119",
+          "3": "136",
+          "4": "153",
+          "5": "170"
+        }
+      }
+    },
+    "3": {
+      "name": "Pierre de l'enfer scellée",
+      "description": "[Éruption de Lave] Augmente DEG de {0}% et réduit la cible est tout DEF de 16% pour 8 sec.",
+      "thumbnail": "heroes/Morrah/ut/3.png",
+      "story": "Un étrange fragment venant de la Faille Dimensionnelle. Dans le fragment se trouve une flamme qui tue tout être vivant. L’énergie de la dimension y est condensée. Il est indispensable pour compléter le plan de Maria.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Joyau infernal",
+      "description": "[Feu fracassant] Réduit la cible Vitesse d'ATQ de {0}% pour 5 sec. Sur bloc, augmente possède tout DEF de 5% pour 6 sec. L'effet DEF augmente jusqu'à 5 fois.",
+      "thumbnail": "heroes/Morrah/ut/4.png",
+      "story": "Un joyau renfermant l'essence du feu de Téméraire.\nLorsque Téméraire fut vaincu, Morrah en extirpa le Joyau infernal afin d'améliorer son Feu fracassant par l'essence du Dragon de Flamme.",
+      "value": {
+        "0": {
+          "0": "6",
+          "1": "7.2",
+          "2": "8.4",
+          "3": "9.6",
+          "4": "10.8",
+          "5": "12"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]18[-] sec.",
+    "description": "ennemis proches: dégâts magiques [ffc800]112% × ATQ[-], [fa96fa]Renversement[-] ([64ffff]0.5[-] s). puis · invocation de l’âme: Carprain, la Flamme de Victoire ([64ffff]10[-] s). lanceur: attaque +[64ff64]20%[-]. tous les alliés: dégâts magiques subis −[64ff64]11%[-]. Cet effet ne peut pas être dissipé.",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Morrah/sw.png",
+    "advancement": {
+      "1": "tous les alliés: dégâts magiques subis −[64ff64]42%[-].",
+      "2": "ennemis proches: dégâts subis de toutes sources +[ff6464]11%[-]. contre les boss: +[ff6464]22%[-]. Cet effet ne peut pas être dissipé."
+    },
+    "story": "À l'origine, Carprain fut dédié à un Héros humain, mais il fut altéré lorsqu'il tomba dans les mains de Morrah, le commandant des draconics ténébreux. \nL'énergie de flammes et de lave conférée par Téméraire fut corrompue par l'instinct destructeur de Morrah. \nL'épée du Héros gorgée de sang d'innombrables dragons fut pervertie de plus en plus, \net l'arme façonnée pour protéger le monde finit par dégénérer en une arme destructrice.\n\nCependant, Morrah aspira Oricana, le Saint dragon, durant la dernière bataille de la guerre des démons, et connut un bouleversement du fond de son âme,\n\nchangeant également Carprain qu'elle tenait en main. \nLa force des ténèbres contenue dans l'épée fut exposée à celle d'Oricana, en ouvrant une nouvelle voie de progression à l'arme.\nMalgré le fait que Carprain soit manié par un draconic, il fut animé non d'une puissance destructrice et mortelle, \nmais d'une puissance protectrice protégeant la vie de ce monde.\n\nL'épée de flamme touchée par la lumière,\nconnut une renaissance en s'imprégnant de l'âme sacrée,\npour se transformer en dieu-gardien de flamme, afin de protéger des êtres chers."
+  },
+  "splashart": "heroes/Morrah/sa.png",
+  "costumes": "heroes/Morrah/cos"
+}

@@ -1,0 +1,235 @@
+{
+  "id": "Mirianne",
+  "profile": {
+    "name": "Mirianne",
+    "title": "Mirianne, Servante d'Azur",
+    "class": "Assassin",
+    "position": "Middle-500",
+    "attack_range": "6500",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "12 ans (Âge physique : 18)",
+    "height": "162",
+    "race": "Demi-elfe",
+    "constellation": "Asiphia l'Impératrice",
+    "birth": {
+      "month": 10,
+      "day": 5,
+      "monthName": "Mois de l'Amitié"
+    },
+    "like": "Sonia et tout le monde à l'orphelinat",
+    "dislike": "Les insectes avec plein de pattes",
+    "story": "C'est la servante de Sonia et sa presque sœur depuis l'orphelinat. Lorsque son village d'Humains et d'Elfes fut attaqué par les démons, elle fut la seule survivante. Ricardo la trouva et l'amena à son orphelinat. Pour une raison inconnue, elle vécut une croissance explosive à l'âge de six ans. Elle a désormais le corps d'une adulte de dix-huit ans, mais garde un esprit enfantin. Elle est pure et dévouée. Ces traits sont peut-être liés à l'amnésie qui a effacé ses souvenirs d'enfants.",
+    "thumbnail": "heroes/Mirianne/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Cible verrouillée",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Frappe [64ffff]3 fois[-] l’ennemi dont la DÉF magique est la plus faible, lui inflige des dégâts magiques à hauteur de [ffc800]209*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+132% de l’ATQ[-] et l’[fa96fa]étourdit[-] pendant [64ffff]0,6 s[-]. Si la cible subit [fa96fa][Cible verrouillée][-], elle reçoit des dégâts magiques supplémentaires à hauteur de [ffc800]126*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+79% de l’ATQ[-]. Le dernier coup lui applique [fa96fa][Cible verrouillée][-] pendant [64ffff]10 s[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/1.png"
+    },
+    "2": {
+      "name": "Restreindre et Protéger",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Cible et ennemis proches: [ffc800]383*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+242% × ATQ[-] dégâts magiques, [fa96fa]étourdissement[-] ([64ffff]1.2[-] s). Se déplace ensuite vers l’autre allié ayant infligé le plus de dégâts. lanceur + cet allié: [fa96fa]bouclier[-] ([ffc800]484*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+306% × ATQ[-], [64ffff]6[-] s), résistance au contrôle +[64ff64]60%[-]. Sans allié, cet effet ne se déclenche pas.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/2.png"
+    },
+    "3": {
+      "name": "Assassinat",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Déplace vers l'ennemi avec le courant le plus bas PV, infligeant [ffc800]1092*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 692% de l'ATQ[-] DEG M, puis revient à l'allié le plus lointain. Si la cible n'est pas un héros, inflige supplémentaires [ffc800]1638*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 1038% de l'ATQ[-] DEG M. Si la cible est tuée par cette compétence ou est un patron, utilise [fa96fa][Restreindre et Protéger][-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/3.png"
+    },
+    "4": {
+      "name": "Cible éliminée",
+      "cost": null,
+      "cooldown": null,
+      "description": "S'il y a un ennemi [fa96fa][Cible verrouillée][-], augmente Absolu ATQ de [64ff64]245*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-], et toutes les compétences priorisent les ennemis sous [fa96fa][Cible verrouillée][-]. Quand un ennemi sous [fa96fa][Cible verrouillée][-] meurt, inflige un autre ennemi avec le plus bas DEF M avec [fa96fa][Cible verrouillée][-] pour [64ffff]10 sec[-].\n\n[fa96fa][Cible verrouillée]:[-] Augmente DEG M reçus de [ff6464]20%[-]. Cet effet ne peut pas être dissipé.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DEG et Shield sont augmentés de [64ff64]10[-] %.",
+      "III": "DEG et Shield sont augmentés de [64ff64]15[-] %.",
+      "IV": "DEG et Shield sont augmentés de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "ATQ boost est augmenté de [64ff64]10[-] %.",
+      "III": "ATQ boost est augmenté de [64ff64]15[-] %.",
+      "IV": "ATQ boost est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Lorsqu'il y a un ennemi 1, DEG est boosté de 80%.",
+          "thumbnail": "heroes/Mirianne/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Étourdissement la durée est augmentée de 1 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "L'immunité Obtient contrôles tout en utilisant cette compétence.",
+          "thumbnail": "heroes/Mirianne/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Étourdissement la durée est augmentée de 2 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Élimine les cibles effets positifs et inflige Étourdissement pour 1 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DEG est augmenté de 50%.",
+          "thumbnail": "heroes/Mirianne/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Lorsqu'il y a un ennemi affecté par 'Target Lock On', Crit est augmenté de 300.",
+          "thumbnail": "heroes/Mirianne/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Lorsqu'il y a un ennemi affecté par 'Target Lock On', DEG reçus est réduit de 12%.",
+          "thumbnail": "heroes/Mirianne/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Mirianne/perks/light.png"
+      },
+      "dark": {
+        "effect": "Après avoir tué un ennemi, réduit le Temps de recharge de toutes les compétences propres de 25% et récupère 416 PM.",
+        "thumbnail": "heroes/Mirianne/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Riventina, l'Accélération infinie",
+    "description": "Lors de l'attaque d'un ennemi affecté par 'Target Lock On', inflige supplémentaires DEG M égale à {0}% de l'ATQ et augmente Vitesse d'ATQ de 1%. Vitesse d'ATQ piles jusqu'à {1} fois, et cet effet ne peut déclencher une fois 1 sec.",
+    "thumbnail": "heroes/Mirianne/uw.png",
+    "story": "Un équipement magique créé par Sonia, l'archimage du Bleu. Elle est enchantée, ce qui lui confère une vitesse incroyable. Sa magie lui permet également de retrouver son propriétaire quand celui-ci la lance. Il s'agit du plus beau cadeau que Sonia pourrait faire à Mirianne, qu'elle considère comme son amie, voire un membre de sa famille. En d'autres termes, cet objet symbolise l'amour que Sonia voue à Mirianne.",
+    "value": {
+      "0": {
+        "0": "302",
+        "1": "363",
+        "2": "423",
+        "3": "484",
+        "4": "544",
+        "5": "605"
+      },
+      "1": {
+        "0": "20",
+        "1": "24",
+        "2": "28",
+        "3": "32",
+        "4": "36",
+        "5": "40"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Preuve d'effort",
+      "description": "[Cible verrouillée] Augmente DEG de {0}% et réduit la cible M.Crit Resist de 160 pour 10 sec.",
+      "thumbnail": "heroes/Mirianne/ut/1.png",
+      "story": "Une dague de jet fabriquée par Ricardo, dont Mirianne sert pour s'entraîner.\nMirianne fut la seule survivante d'un village où cohabitaient humains et elfes. Quand Ricardo l'emmena à l'orphelinat, il craignit qu'elle ne ferme son cœur lorsqu'elle aurait pris conscience qu'elle n'était pas comme les autres citadins. Sonia, en visite à Orvelia, dissipa ses inquiétudes. Ricardo lui demanda de veiller sur la petite fille et lui remit cette dague d'entraînement pour qu'elle se prépare à son long périple.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Anneau Gémeaux de téléportation instantanée",
+      "description": "[Restreindre et Protéger] Réduit PM Coût de 1000, et sur Coup critique, récupère {0} PM.",
+      "thumbnail": "heroes/Mirianne/ut/2.png",
+      "story": "Anneau acheté par Mirianne à la « Boutique de jouets magiques extraordinaires » d’Orvel. Elle a fait graver son nom et celui de Sonia à l’intérieur. Cet anneau a un jumeau qui permet une fois par jour à l’un de se téléporter à l’emplacement de l’autre. Mais Sonia ne s’en sert jamais, car cela l’ennuie...\nCet anneau est peut-être un jouet, mais il rassure Mirianne de savoir qu’il existe une façon de plus de protéger Sonia.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    },
+    "3": {
+      "name": "Poudre magique de la foudre",
+      "description": "[Assassinat] Augmente DEG de 50%, et sur Coup critique, augmente propre ATQ de {0}% pour 14 sec.",
+      "thumbnail": "heroes/Mirianne/ut/3.png",
+      "story": "Superbe amas de matière répartie dans la boule de cristal de Sonia telles des étoiles. Mirianne l’avait collectée pour faire une farce, mais elle est si puissante qu’elle sert finalement à perpétrer des assassinats.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Naissance d'un miracle",
+      "description": "[Cible éliminée] Augmente ATQ Boost de 50%, et tous les 5 sec, étourdissent les ennemis sous 'Target Lock On' pour {0} sec.",
+      "thumbnail": "heroes/Mirianne/ut/4.png",
+      "story": "Un collier de feuilles que confectionna la mère de Mirianne pour célébrer sa naissance.\nSa mère, priant pour que sa fille adorée grandisse dans la ville d'Ella sans qu'il lui arrive malheur, sertit son pendentif en bois d'un joyau de chance elfique.\nCependant, le destin en avait décidé autrement, et Ella fut envahie par des créatures démoniaques. Elle mourut, ne laissant d'elle que le collier de Mirianne.\nIl protégea Mirianne jusqu'à ce que Ricardo la découvre. Le collier tomba en poussière après avoir rempli sa mission.\nRicardo avait de la peine pour Mirianne, unique survivante d'Ella.\nQuelques années plus tard, il demanda à Loman de fabriquer un collier similaire et l'offrit à Mirianne.",
+      "value": {
+        "0": {
+          "0": "0.75",
+          "1": "0.9",
+          "2": "1.05",
+          "3": "1.2",
+          "4": "1.35",
+          "5": "1.5"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "invocation de l’âme: Riventina, l'Accélération infinie → [Formation des épées de foudre] (10 s). ennemis (cibles ayant la défense magique la plus basse): dégâts magiques (392% × attaque), [Cible] (même durée) → dégâts magiques subis +18%.\n\n[Formation des épées de foudre] · intervalle 3 s → ennemis (cibles ayant la défense magique la plus basse): dégâts magiques (392% × attaque), étourdissement (0.2 s).",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Mirianne/sw.png",
+    "advancement": {
+      "1": "pendant l’effet · Mirianne: dégâts critiques +72%, précision +300.",
+      "2": "Pour la durée, augmente [Assassinat] DEG de 50%."
+    },
+    "story": "Riventina, l'équipement magique fabriqué par Sonia pour Mirianne. \nLorsque Sonia injecta la puissance de l'éclair dans Riventina, \nVaïkal, de l'intérieur d'elle, ajouta une partie de lui-même dans l'arme qui était sur le point de naître. \n\nLe temps s'écoula. Mirianne expérimenta, apprit et ressentit de nombreuses choses, \net le morceau de l'éclair à l'intérieur de la dague de Mirianne grandit avec elle.\nIl changea, reflétant les émotions, les expériences et la façon de vivre de sa propriétaire.\n\nMême quand elle voyageait pour retrouver les souvenirs perdus,\nou qu'elle passait des nuits blanches entrecoupées de cauchemars, \nou qu'elle cachait ses larmes en souriant,\nle morceau de l'éclair continua à l'observer, veillant à ses côtés.\nAttendant de devenir un éclair assez puissant pour pouvoir la protéger..."
+  },
+  "splashart": "heroes/Mirianne/sa.png",
+  "costumes": "heroes/Mirianne/cos"
+}

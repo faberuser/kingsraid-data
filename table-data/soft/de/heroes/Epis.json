@@ -1,0 +1,251 @@
+{
+  "id": "Epis",
+  "profile": {
+    "name": "Epis",
+    "title": "Verführerischer Dämon Epis",
+    "class": "Assassin",
+    "position": "Front-500",
+    "attack_range": "900",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "???",
+    "height": "164",
+    "race": "Dämonen",
+    "constellation": "Kandala, der Eroberer",
+    "birth": {
+      "month": 8,
+      "day": 13,
+      "monthName": "Monat der Lebenskraft"
+    },
+    "like": "Alles, was Interesse oder Neugier hervorruft",
+    "dislike": "Langweilige Atmosphäre",
+    "story": "Dieser verspielte und bezaubernde Sukkubus handelt frei nach ihren Launen. Wie man es aufgrund ihrer Dämonenabstammung erwarten kann, ist sie ein Genussmensch und macht allein das, was ihr Spaß und Amüsement bringt. Sogar während des Dämonenkriegs reiste sie allein herum, anstatt sich der Invasion anzuschließen. Den Kampf an der Seite von Kyle fand sie interessant genug, um ihre eigene Rasse zu verraten. Als sie später Kasel kennenlernte, wusste sie, dass sich ihr die Chance auf ein weiteres lustiges Abenteuer bot und so schloss sie sich seiner Gruppe an. Wenn sie auf attraktive Männer trifft, besucht sie sie gelegentlich in ihren Träumen.",
+    "thumbnail": "heroes/Epis/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Lebensraub",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Verursacht [ffc800]861*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+545% des ANG[-] Mag. Schaden zu einem Feind und erholt sich TP gleich [64ff64]25%[-] von verursachter Schaden. Erhöht Eigene ANG um [64ff64]6%[-] für [64ffff]12 Sek[-]. Das ANG Effektstapel erhöhen bis [64ffff]6 Mal[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/1.png"
+    },
+    "2": {
+      "name": "Alptraum",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Bewegt sich zum hintersten Gegner und verursacht [ffc800]350*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+221% des ANG[-] Mag. Schaden am Ziel und Gegnern in seiner Nähe. Erhöht ihren erlittenen Mag. Schaden um [ff6464]18%[-] und verringert ihren Statuswiderstand um [ff6464]150[-] für [64ffff]7 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/2.png"
+    },
+    "3": {
+      "name": "Des Teufels Ball",
+      "cost": "4",
+      "cooldown": "13",
+      "description": "Verursacht [ffc800]398*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+252% des ANG[-] Mag. Schaden zu Gegnern innerhalb des Bereichs [64ffff]3 Mal[-], führt dann einen Finishing-Angriff aus, der verursacht [ffc800]527*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+333% des ANG[-] Mag. Schaden Während des Wirkens wird immun gegen Massenkontrolle und erhöht Alle Schadensverringerung um [64ff64]600[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/3.png"
+    },
+    "4": {
+      "name": "Ernte",
+      "cost": null,
+      "cooldown": null,
+      "description": "nach Besiegen eines Gegners → alle verbleibenden Abklingzeiten −[64ff64]30%[-], Anwender: [fa96fa][Ernte][-] (Stapel +[64ffff]1[-]).\n\n[fa96fa][Ernte]:[-] · fester Angriff +[64ff64]130*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))[-], max. [64ffff]10[-] Stapel.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Epis/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Nach einem Kritischer Treffer heilt [64ff64]25[-] % von Schaden als TP."
+    },
+    "4": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Wenn [fa96fa][Ernte][-] ausgelöst wird, stellt 1000 Ihres Mana wieder her."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, wird der Schaden um 80% erhöht.",
+          "thumbnail": "heroes/Epis/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Abklingzeit ist reduziert um 2 Sek.",
+          "thumbnail": "heroes/Epis/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mag. Schaden genommen wird zusätzlich erhöht um 11%.",
+          "thumbnail": "heroes/Epis/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 2000, aber nach der Verwendung einer Fertigkeit, wenn es in der Nähe Feinde, verwendet [Lebensraub] Dieser Effekt wird nicht beeinflusst durch [Lebensraub] s Abklingzeit.",
+          "thumbnail": "heroes/Epis/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Der Schaden wird reduziert um 30%, aber die Anzahl der Treffer wird verdoppelt.",
+          "thumbnail": "heroes/Epis/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Mana kostet erhöht um 1000, löst aber [Ernte] einmal aus.",
+          "thumbnail": "heroes/Epis/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Erhöht Mana Erholung pro Sekunde um 7% pro Stapel.",
+          "thumbnail": "heroes/Epis/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Wenn es 6 oder mehr Stapel gibt, wird Abklingzeit zusätzlich um 1 Sek jede Sekunde reduziert.",
+          "thumbnail": "heroes/Epis/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Epis/perks/light.png"
+      },
+      "dark": {
+        "effect": "aktive Fähigkeit · bei Treffer → Angriff +5%, Verteidigungsdurchdringung +43. max. 5 Stapel.",
+        "thumbnail": "heroes/Epis/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Verführerin, Guillotine",
+    "description": "Beim Treffer hat eine 25% Chance auf verursachen zusätzlichen Mag. Schaden gleich {0}% des ANG und reduziert das Ziel Mana um {2}. Dann erhöht Epis ANG um {1}% und stellt {3} Mana wieder her. Die ANG erhöhen Effekt-Stacks auf 5 Mal.",
+    "thumbnail": "heroes/Epis/uw.png",
+    "story": "Eine tödliche Sense, die zum Charakter ihres Führers, Epis, passt. Sie rafft die Seelen jener, die an sie herantreten, um ihre Schönheit zu bewundern. Diese Waffe, die aus Epis’ eigenem Körper erschaffen wurde, ist selbst wie ein Sukkubus. Sie verschafft ihren Opfern größte Befriedigung, ehe sie ihnen die Lebensenergie aussaugt. Es scheint so, als hätte Epis mit dieser Waffe versucht, ein wenig Güte zu zeigen.",
+    "value": {
+      "0": {
+        "0": "56",
+        "1": "67",
+        "2": "78",
+        "3": "89",
+        "4": "100",
+        "5": "112"
+      },
+      "1": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "2": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      },
+      "3": {
+        "0": "100",
+        "1": "120",
+        "2": "140",
+        "3": "160",
+        "4": "180",
+        "5": "200"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Grüne Fee",
+      "description": "[Lebensraub] Erhöht Schaden durch {0}% und Rücksetzen von Abklingzeit beim Töten eines Feindes.",
+      "thumbnail": "heroes/Epis/ut/1.png",
+      "story": "Epis’ Lieblingsgetränk.\nDas berüchtigtste alkoholische Getränk in ganz Orvelia wird nur aus dem stärksten Wermut hergestellt und kann Halluzinationen hervorrufen. Künstler konsumieren es heimlich, um ihre Inspiration anzuregen oder ihre Schlaflosigkeit zu heilen. Für Epis ist es allerdings ein leichtes, süffiges Getränk.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Sukkubus-Kiste",
+      "description": "[Alptraum] Verstärkt den Effekt, der den erlittenen magischen Schaden des Ziels erhöht, um {0}% und betäubt getroffene Ziele für 1 Sek.",
+      "thumbnail": "heroes/Epis/ut/2.png",
+      "story": "Kiste, die den Schlafsand der Alptraumkönigin enthält. \nEine Kiste aus der Dämonenwelt, die Magie und Sand enthält, die jeden in Schlaf versetzen. \nWenn der Feind einschläft, wird er angegriffen und ihm wird durch einen Alptraum, der nicht entfernt werden kann, M. Schaden zugefügt.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "3": {
+      "name": "Schuh der Verführung",
+      "description": "[Des Teufels Ball] zieht Feinde in und erhöht Schaden von {0}%.",
+      "thumbnail": "heroes/Epis/ut/3.png",
+      "story": "Epis‘ geschätzter Gegenstand. Als Epis zum ersten Mal in der Menschenwelt ankam, interessierte sie sich sehr für menschliche Kultur und besuchte einen Maskenball. Der Tanz eines Mädchens mit roten Absätzen zog ihren Blick auf sich und sie ging im Austausch gegen diese Schuhe einen Handel mit ihr ein. Epis trägt ihre verführerischen Absätze und kann sich nicht bremsen, wenn sie ihren Feinden mit ihrem Tanz Schmerzen zufügt.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Traumerinnerung",
+      "description": "[Ernte] Erhöht der ANG Boost durch {0}% und erhöht die maximale Anzahl von Erntestapeln durch 5.",
+      "thumbnail": "heroes/Epis/ut/4.png",
+      "story": "Ein magischer Spiegel, der die Träume zeigt, die Epis absorbiert hat.\nDa Epis den Spiegel benutzt hat, um interessante Träume aufzubewahren, enthält er jede Menge Spuren von großen Geheimnissen.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]18[-] Sek.",
+    "description": "Seelenbeschwörung: Verführerin, Guillotine (8 Sek.). Anwender: Angriff +59%. während der Wirkung · Standardangriff oder Fähigkeit · bei Treffer (20% Chance) → Ziel: magischer Schaden (162% × Angriff). magische Verteidigungsdurchdringung +1482. [Lebensraub] · bei Treffer → Zusatzeffekt (Chance 100%).",
+    "cooldown": "18",
+    "uses": "6",
+    "thumbnail": "heroes/Epis/sw.png",
+    "advancement": {
+      "1": "Erhöht Schaden um 103%.",
+      "2": "Ändert die Aktivierungswahrscheinlichkeit in 40%."
+    },
+    "story": "Guillotine, die aus Epis geboren wurde, ist als Kraft von Epis gewachsen und wächst mit ihr mit. Guillotine könnte das Instrument, das die feste Regel ist, mit dem Seelentest brechen. Guillotine nahm viel Seelen und erscheint mit zwei Sicheln, so dass Guillotine ihr Vergnügen bereiten kann.\nWenn man von der faszinierenden Erscheinung der Guillotine verzaubert wird, erwartet einem der freundliche Tod und das ewige Vergnügen."
+  },
+  "splashart": "heroes/Epis/sa.png",
+  "costumes": "heroes/Epis/cos"
+}

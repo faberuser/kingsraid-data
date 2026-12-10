@@ -1,0 +1,243 @@
+{
+  "id": "Sonia",
+  "profile": {
+    "name": "Sonia",
+    "title": "Blauer Orkan Sonia",
+    "class": "Knight",
+    "position": "Front-650",
+    "attack_range": "6300",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "16 (Kein Wachstum seit Erschaffung)",
+    "height": "152",
+    "race": "Homunculus",
+    "constellation": "Satua, die Weise",
+    "birth": {
+      "month": 2,
+      "day": 23,
+      "monthName": "Monat der Weisheit"
+    },
+    "like": "Mirianne und alle anderen im Waisenhaus",
+    "dislike": "Zauberer, Alchemisten",
+    "story": "Ein Kampf-Homunculus, mit dem Herz von Vaikal, der Blitzbestie als Innerstes, erschaffen von einem Zauberer Orvels. Nachdem sie während des Schöpfungsprozesses begann, sich selbst zu erkennen, floh sie aus dem Labor und verbrachte die nächsten Jahre in Ricardos Waisenhaus. Sie kann nach Belieben mächtige Blitzmagie wirken. Als Kampf-Homunculus verfügt sie außerdem über herausragende körperliche Fähigkeiten. Ungeachtet ihres Erscheinungsbilds als junges Mädchen ist sie eine irregeführte Kriegsmaschine, die nach der wahren Bedeutung ihres Daseins sucht. Die Zauberer im Turm der Weisen verliehen ihr den Titel 'Blau', um sie für ihre meisterhafte spruchlose Magie zu ehren. Und doch misstraut sie den Zauberern und hegt keinen Wunsch, mit dem Turm in Verbindung zu stehen.",
+    "thumbnail": "heroes/Sonia/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Stromstoß!",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Detonation von Blitzen vorn, verursacht dabei [ffc800]316*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+200% des ANG[-] Mag. Schaden Feinde in Reichweite und schafft [fa96fa][Elektrisches Feld][-] für [64ffff]4 Sek[-].\n\n[fa96fa][Elektrisches Feld]:[-] Verursacht [ffc800]55*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+34.8% des ANG[-] Mag. Schaden alle [64ffff]0.4 Sek[-]Jeder Treffer hat eine [64ffff]25%[-] Chance auf [fa96fa]Betäubung[-] Feinde für [64ffff]0.6 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Sonia/skills/1.png"
+    },
+    "2": {
+      "name": "Stromkraft!",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "für [64ffff]15 Sek[-], erhöht Alle absoluten VERT um [64ff64]208*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-] und ANG-GESCHW. um [64ff64]25%[-] Während dieser Dauer am Normaler Angriff hat eine [64ffff]25%[-] Chance auf verursachen [ffc800]97*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+61% des ANG[-] zusätzliche Mag. Schaden bis [64ffff]2 zufällige Feinde[-] und [fa96fa]Betäubung[-] sie für [64ffff]0.5 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Sonia/skills/2.png"
+    },
+    "3": {
+      "name": "Elektrische Explosion!",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Greift Gegner in einem Kreis um sich herum an, fügt ihnen [64ffff]3 Mal[-] magischen Schaden in Höhe von [ffc800]246*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+155% des ANG[-] zu und zieht sie heran. Eine anschließende Blitzexplosion bewirkt für [64ffff]2.5 Sek.[-] eine [fa96fa]Betäubung[-] und fügt ihnen [64ffff]3 Mal[-] magischen Schaden in Höhe von [ffc800]349*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+220% des ANG[-] zu.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Sonia/skills/3.png"
+    },
+    "4": {
+      "name": "Stromschock",
+      "cost": null,
+      "cooldown": null,
+      "description": "Beim Angriff, Infuses [64ffff]1 Stapel[-] von [fa96fa][Aufladen][-] für [64ffff]10 Sek[-]Beim Angriff auf ein Ziel mit der maximalen Anzahl von [fa96fa][Aufladen][-] Stacks, verbraucht alle Targets [fa96fa][Aufladen][-] Stapel zu verursachen [ffc800]342*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+216% des ANG[-] Mag. Schaden und verursachen [fa96fa][Stromschock][-] für [64ffff]5 Sek[-].\n\n[fa96fa][Aufladen]:[-] Erhöht sämtlicher erlittener Schaden um [ff6464]0.3%[-]. Stapel bis [64ffff]30 Mal[-].\n[fa96fa][Stromschock]:[-] Erhöht die Dauer des Erhalts [fa96fa]Betäubung[-] Auswirkungen um [64ffff]0.5 Sek[-] und sämtlicher erlittener Schaden um [ff6464]21%[-]. [fa96fa][Aufladen][-] kann nicht angewendet werden, solange dieser Effekt aktiv ist.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Sonia/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Erhöht die Boni auf VER und ANG-Geschwindigkeit um [64ff64]10%[-]. Dies gilt auch für den ANG-Bonus des einzigartigen Schatzes.",
+      "III": "Erhöht die Boni auf VER und ANG-Geschwindigkeit um [64ff64]15%[-]. Dies gilt auch für den ANG-Bonus des einzigartigen Schatzes.",
+      "IV": "Erhöht die Boni auf VER und ANG-Geschwindigkeit um [64ff64]25%[-]. Dies gilt auch für den ANG-Bonus des einzigartigen Schatzes."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana kostet erhöht um 1000, aber Schaden erhöht um 125%.",
+          "thumbnail": "heroes/Sonia/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Betäubung Chance erhöht um 10%.",
+          "thumbnail": "heroes/Sonia/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Erhöht der Absolute VERT Bonus um 50%.",
+          "thumbnail": "heroes/Sonia/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Der zusätzliche Schaden Effekt gilt für 4 Gegner.",
+          "thumbnail": "heroes/Sonia/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana kostet erhöht um 1000, aber Schaden erhöht um 100%.",
+          "thumbnail": "heroes/Sonia/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Betäubung Dauer erhöht um 2 Sek.",
+          "thumbnail": "heroes/Sonia/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Stromschock] Dauer erhöht um 1.5 Sek.",
+          "thumbnail": "heroes/Sonia/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Der Effekt der Betäubung-Dauererhöhung wird in 1 Sek geändert.",
+          "thumbnail": "heroes/Sonia/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG-GESCHW. +9%",
+        "thumbnail": "heroes/Sonia/perks/light.png"
+      },
+      "dark": {
+        "effect": "bei Treffer (Chance 15%) → Ziel: zusätzlich magischer Schaden (11.5% × Sonia max. LP). Ziel (ohne [Stromschock]) → [Elektrische Ladung] (Stapel +1). Mindestabstand zwischen Auslösungen: 0.5 Sek.",
+        "thumbnail": "heroes/Sonia/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Sturmauge, Yanadis",
+    "description": "Die Basisdauer von [Stromschock] wird geändert zu {0} Sek.\n Beim Angriff auf einen Feind im [Stromschock] Staat mit einem Normaler Angriff, verringert die Cooldowns aller verwendeten Skills um {1}% und verursacht zusätzlichen Mag. Schaden gleich {2}% des ANG.",
+    "thumbnail": "heroes/Sonia/uw.png",
+    "story": "Eine elektrische Sphäre, die von Sonia auf der Basis des Bestienkerns erschaffen wurde, der nun ihr eigenes Herz ist. Sie bewies großes Talent bei der Herstellung von Ausrüstung und dies ist die erste Waffe, die sie jemals gefertigt hatte. Ihre Stabilität lässt etwas zu wünschen übrig, was sich durch die schier überwältigende Elektrizität erklärt, die sie enthält. Der mächtige elektrische Sturm, der von dieser Waffe erzeugt wird, ist für jeden Feind gefährlich. Würde jemand anderer außer Sonia diese Waffe berühren, so würde er aufgrund der immensen Spannung umgehend gebraten werden.",
+    "value": {
+      "0": {
+        "0": "7.5",
+        "1": "8",
+        "2": "8.5",
+        "3": "9",
+        "4": "9.5",
+        "5": "10"
+      },
+      "1": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      },
+      "2": {
+        "0": "50",
+        "1": "60",
+        "2": "70",
+        "3": "80",
+        "4": "90",
+        "5": "100"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Juwel der Verstärkung",
+      "description": "[Stromstoß!] · elektrisches Feld: Dauer +2 Sek. Jeder Treffer des elektrischen Felds erhöht alle Verteidigungswerte des Anwenders für 5 Sekunden um {0}%. alle Verteidigungswerte ↑ · max. 10 Stapel.",
+      "thumbnail": "heroes/Sonia/ut/1.png",
+      "story": "Ein Juwel, das der Turm des Weisen Sonia zusammen mit dem Titel „die Blaue“ verliehen hat. Es hat eine besondere Funktion und kann Sonias Blitzenergie komprimieren und verstärken. Die Weisen im Turm haben ihr das Juwel überreicht, in der Hoffnung, dass sie bei ihnen bleiben würde. Dennoch verließ sie den Turm, da sie von der Existenz der Zauberer angewidert war. Sie ließ das Juwel im Turm zurück, doch während ihrer Reise bemerkte sie, dass es irgendwie in ihrer Tasche gelandet war.",
+      "value": {
+        "0": {
+          "0": "1.6",
+          "1": "1.9",
+          "2": "2.2",
+          "3": "2.6",
+          "4": "2.9",
+          "5": "3.2"
+        }
+      }
+    },
+    "2": {
+      "name": "Blitzzelt",
+      "description": "[Stromkraft!]: fester ANG +(gesamter Bonus auf feste Verteidigung / 2). Bei einem Treffer: Anwender · ANG +{0}% (5 Sek.). ANG-Bonus: max. Stapel 10.",
+      "thumbnail": "heroes/Sonia/ut/2.png",
+      "story": "Ein Umhang, den Mirianne für Sonia hergestellt hat, indem sie Gefahren getrotzt hat. Es gab eine Zeit, in der Sonias Kleidung durch die Explosion der Energie verbrannt wurden, die durch ihren Körper strömt. Mirianne sah dies und pflückte die Ereth-Pflanze, von der es heißt, sich wachse, wenn sie vom Blitz getroffen wird. Sie nahm eine Pflanzenfaser und machte einen Umhang daraus. Sonia sah an Miriannes Händen die von der Elektrizität verursachten Blasen und weinte lange Zeit leise vor sich hin. Ein Kleidungsstück, das Sonia allein gehört und nirgends sonst zu finden ist.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    },
+    "3": {
+      "name": "Herz von Vaikal",
+      "description": "[Elektrische Explosion!] gewährt Immunität gegen Massenkontrolle während des Gießens und beim Angriff eine {0}% Chance, 3 Stapel von [Aufladen] anzuwenden. Dieser Effekt stapelt sich auch auf Gegner im [Stromschock]-Zustand.",
+      "thumbnail": "heroes/Sonia/ut/3.png",
+      "story": "Das Herz von Vaikal, der eine „heilige Bestie“ genannt wird. Er frisst die Elemente des Lichts und der Dunkelheit auf der Welt, weshalb sein Herz vom Zusammenstoß der beiden Elemente voller Donner ist. Wenn jemand Ungelerntes es berühren sollte, würde er von dessen Macht absorbiert werden. Aber Sonia, die aus dem Kern des Blitzes geschaffen wurde, absorbierte diese Macht und erhielt Mana jenseits aller Vorstellung.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "4": {
+      "name": "Blitzhandschuhe",
+      "description": "[Stromschock] Änderungen der Schaden Aufstockung für Feinde in [Stromschock] Staat 32% und fügt einen Effekt hinzu, der verringert Ihre alle VERT um {0}%.",
+      "thumbnail": "heroes/Sonia/ut/4.png",
+      "story": "Artefakte, die von Sonia persönlich hergestellt wurden und die gewaltige Blitzenergie enthalten, die ihr Herz generiert.\nAls sich der Kern von Vaikal in ihrem Inneren löste, lief Sonias Blitzenergie über und löste eine Explosion aus.\nSie konnte die Kraft nicht freisetzen, da sie Mirianne damit hätte verletzen können. Aus Sorge schlug ihr Mirianne vor, Artefakte herzustellen, die die Energie kontrollieren können.\nEs kostete Sonia viel Zeit, um Handschuhe herzustellen, die ihrer Blitzenergie widerstehen konnten.\nDas Ergebnis übertraf jedoch ihre kühnsten Vorstellungen.\nDank der Handschuhe konnte sie gewaltige Mengen Energie speichern und einsetzen, ohne sich Gedanken über eine mögliche Erschöpfung machen zu müssen.\nAußerdem schützen die Handschuhe Mirianne vor möglichen Explosionen, was Sonia extrem Stolz machte.",
+      "value": {
+        "0": {
+          "0": "12.5",
+          "1": "15",
+          "2": "17.5",
+          "3": "20",
+          "4": "22.5",
+          "5": "25"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf verursacht dabei Schaden [64ff64]90[-] Mal.",
+    "description": "Seelenbeschwörung: Sturmauge, Yanadis → Gegner vor dem Anwender: magischer Schaden [ffc800]150% × ANG[-], [fa96fa]Betäubung[-] ([64ffff]0.2[-] Sek.). anschließend → [fa96fa][Sturmfeld][-] ([64ffff]10[-] Sek.).\n\n[fa96fa][Sturmfeld][-] · Intervall 1 Sek. → magischer Schaden [ffc800]45% × ANG[-]. Ziel: Dauer der Kontrolleffekte +[ff6464]5%[-], gesamter erlittener Schaden +[ff6464]2%[-]. nicht entfernbar.",
+    "cooldown": "25",
+    "uses": "5",
+    "thumbnail": "heroes/Sonia/sw.png",
+    "advancement": {
+      "1": "Erhöht die Dauer von [Wirbelmagnetfeld] um 3 Sek.",
+      "2": "[Sturmfeld] · Intervall [64ffff]1[-] Sek. → zusätzlich magischer Schaden: [ffc800]0.8%[-] × Sonia (max. LP)."
+    },
+    "story": "Sonia spürte, dass ihre Kraft und die Kraft von Vaikal stärker wurden.\nManchmal fragte sie sich, ob sie sich mit ihrem Willen oder mit dem Willen von Vaikal bewegt.\nSie war besorgt, vom Willen von Vaikal kontrolliert zu werden, also musste sie etwas ändern.\n\nSie dachte daran, wer sie ist. Sonia, der Homunkulus, dessen Kern aus Vaikals Herz besteht.\nIhre Waffe ist das magische Instrument in Form des Kerns, das ihr Herz war.\nDie mächtige Waffe, die den mächtigen Donner auslösen kann und die Leistung ihres Herzens maximiert.\nEs ist das Meisterwerk, das einen gewissen Grad an Vollendung aufweist und das man als zweites Herz von Vaikal bezeichnen kann.\n\nSonia, die direkt magische Kraft zwischen dem Herzen von Vaikal und Yanadis ausübte, schloss die Augen und konzentrierte sich auf ihre Kraft.\nDie Göttliche Bestie, die sich aus dem schönen Donner des blauen Lichts zusammensetzt, fließt ewig.\nDas besondere Wesen, das sich von jedem anderen Wesen auf der Welt unterscheidet, heißt Vaikal.\nDiejenige, die Sonia zur Welt gebracht hat, ihre Beschützerin und eine echte Mutter ...\n\nSonia dachte an ihre Macht und öffnete ihre Augen. Sie schaut Vaikal zu, der sie sanft beobachtet."
+  },
+  "splashart": "heroes/Sonia/sa.png",
+  "costumes": "heroes/Sonia/cos"
+}

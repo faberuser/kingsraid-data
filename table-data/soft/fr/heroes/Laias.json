@@ -1,0 +1,243 @@
+{
+  "id": "Laias",
+  "profile": {
+    "name": "Laias",
+    "title": "Laias, Prêtresse Sacrée de l'Eau",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "3000",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "???",
+    "height": "175",
+    "race": "Dragon",
+    "constellation": "Notmun l'Accordeur",
+    "birth": {
+      "month": 7,
+      "day": 9,
+      "monthName": "Mois de l'Harmonie"
+    },
+    "like": "La natation, se laver les cheveux",
+    "dislike": "Tout ce qui détruit le monde",
+    "story": "Cette prêtresse de l'eau belle et gentille est en réalité un dragon bleu métamorphosé. Dans un lointain passé, elle était vénérée par certaines tribus du désert. Cependant, pour des raisons inconnues, elle dormit pendant une éternité. Capable de manipuler l'eau pour rendre des terres fertiles, elle a toujours utilisé ses pouvoirs pour aider les humains. En retour, ils lui bâtirent un Autel des flots doré sous le lac de l'oasis. Un flux d'énergie maléfique dans le désert l'a réveillée, et elle a recommencé à utiliser ses pouvoirs pour aider ceux qui l'entourent.",
+    "thumbnail": "heroes/Laias/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Gouttelettes de Soin",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Restaurer [ffc800]162*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 102% de l'ATQ[-] PV à tous les alliés, augmente Block magique chance de [64ff64]200[-] pour [64ffff]6sec[-], et restaure en outre [ffc800]64*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 40% de l'ATQ[-] PV chaque [64ffff]1sec[-].\n Si la cible est PV est [64ffff]50%[-] ou inférieur, la guérison est augmentée de [64ff64]50%[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/1.png"
+    },
+    "2": {
+      "name": "Bulle protectrice",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Accorde un bouclier qui absorbe [ffc800]1918*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 1216% de l'ATQ[-] dommages pour [64ffff]20sec[-] à [64ffff]4 allié[-] avec le courant le plus bas PV. La cible blindée prend [64ff64]18%[-] réduire les dommages causés par les ennemis non-héros.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/2.png"
+    },
+    "3": {
+      "name": "Festival de l'Eau",
+      "cost": "4",
+      "cooldown": "25",
+      "description": "Inflige [ffc800]333*(0.7+(0.3*Niveau de compétence*Coefficient d’éveil))+211% de l’ATQ[-] DEG M aux ennemis proches et, pendant [64ffff]0.8 sec[-], leur inflige [fa96fa]Renversement[-].\nPuis, pendant [64ffff]30 sec[-], augmente la récupération de PM par seconde de tous les alliés sauf soi-même de [64ff64]61%[-]. Toutes les [64ffff]7 sec[-], un tourbillon surgit sous un ennemi aléatoire, infligeant [ffc800]333*(0.7+(0.3*Niveau de compétence*Coefficient d’éveil))+211% de l’ATQ[-] DEG M et, pendant [64ffff]0.8 sec[-], [fa96fa]Renversement[-].\n\n[ffc800]Coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/3.png"
+    },
+    "4": {
+      "name": "Bénédiction du Dragon d'Eau",
+      "cost": null,
+      "cooldown": null,
+      "description": "Tous les alliés de la DEF M augmente de [64ff64]94*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 10% de la DEF M de Laias[-], et Magic Résistance Crit augmente de [64ff64]100[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Laias/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Le taux de guérison est augmenté de [64ff64]10[-] %.",
+      "III": "Le taux de guérison est augmenté de [64ff64]15[-] %.",
+      "IV": "Le taux de guérison est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Shield est augmenté de [64ff64]10[-] %.",
+      "III": "Shield est augmenté de [64ff64]15[-] %.",
+      "IV": "La cible est la récupération PM par seconde augmente de [64ff64]19%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Defense Boost est augmenté de [64ff64]10[-] %.",
+      "III": "Defense Boost est augmenté de [64ff64]15[-] %.",
+      "IV": "Defense Boost est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Le taux de guérison est augmenté de 50%.",
+          "thumbnail": "heroes/Laias/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Soigner un allié augmente de 300 sa résistance aux coups critiques magiques pendant 6 secondes.",
+          "thumbnail": "heroes/Laias/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Change la cible vers l'allié avec le DEG infligés le plus élevé.",
+          "thumbnail": "heroes/Laias/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Laias/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "L'effet DEG se produit tous les 5.5 sec.",
+          "thumbnail": "heroes/Laias/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Change la cible du tourbillon vers l'ennemi avec le plus haut ATQ.",
+          "thumbnail": "heroes/Laias/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Taux d'augmentation de la défense magique augmente de 40%, et résistance critique magique augmente de 100.",
+          "thumbnail": "heroes/Laias/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Laias Autres Résistance aux effets de statut augmente de 500.",
+          "thumbnail": "heroes/Laias/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Résistance aux contrôles +180",
+        "thumbnail": "heroes/Laias/perks/light.png"
+      },
+      "dark": {
+        "effect": "Récupère 249 PM de tous les alliés chaque 3 sec.",
+        "thumbnail": "heroes/Laias/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Eltoirre, le Cercle flottant",
+    "description": "Augmente tous alliés de Taux de récupération par {0}% et leur DEF M par {1}% de la DEF M de Laias. De plus, chaque 5 sec guérit l'allié avec le PV le plus bas courant par {2}% de l'ATQ.",
+    "thumbnail": "heroes/Laias/uw.png",
+    "story": "Une ankh taillée en forme de phénix symbolisant le cycle naturel de la vie. Dans les temps anciens, les nomades du désert vénéraient le Dragon Bleu de l'oasis. En retour, elle leur accordait de la pluie et donnait vie à leurs récoltes. Pour prouver leur gratitude, les nomades lui offraient divers trésors, comme la Lazulia, la gemme de l'eau. Même si elle n'avait aucun besoin de fortunes matérielles, elle acceptait leur gratitude et utilisait les trésors pour bâtir un temple au sein de l'oasis. Cet ankh est le symbole sacré du temple et contient la puissance de l'eau.",
+    "value": {
+      "0": {
+        "0": "4",
+        "1": "4.8",
+        "2": "5.6",
+        "3": "6.4",
+        "4": "7.2",
+        "5": "8"
+      },
+      "1": {
+        "0": "1",
+        "1": "1.2",
+        "2": "1.4",
+        "3": "1.6",
+        "4": "1.8",
+        "5": "2"
+      },
+      "2": {
+        "0": "138",
+        "1": "166",
+        "2": "194",
+        "3": "222",
+        "4": "250",
+        "5": "277"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Écaille de dragon d'eau",
+      "description": "[Gouttelettes de Soin] Augmente les soins de 40 % et les soins reçus par la cible de {0} % pendant 6 s.",
+      "thumbnail": "heroes/Laias/ut/1.png",
+      "story": "Cette écaille servait à Laias pour orner sa coiffure. Elle y enferma son pouvoir de soin, au cas l'énergie viendrait à lui manquer. Lorsqu'elle se réveilla dans l'Autel des flots au son des prières assidues de la tribu Trovatia, elle craignit que la jeune Lilia ne parvienne pas à protéger les enfants du désert si elle se rendormait pendant cent ans. Après mûre réflexion, elle enferma son pouvoir dans l'écaille et la remit à Lilia au cas où un malheur arriverait.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "2": {
+      "name": "Cristal d’oasis",
+      "description": "[Bulle protectrice] · temps de recharge −{0} s. à l’utilisation → lanceur: dissipe les effets de contrôle.",
+      "thumbnail": "heroes/Laias/ut/2.png",
+      "story": "Essence aqueuse protégée par les dragons bleus. \nIl s’agit de l’essence d’une oasis apportée dans le désert par les dragons bleus au commencement du monde. Laias, prêtresse sacrée de l’eau, a pour sainte mission de la protéger. Par chance, elle adore ça. Ce cristal d’oasis amène la prêtresse de l’eau maniant la Bulle Protectrice à la personne qui a le plus besoin de son aide.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    },
+    "3": {
+      "name": "Papyrus des flots",
+      "description": "[Festival de l'Eau] Change la récupération PM par seconde d'augmentation à 101% et restaure {0} PM à tous les alliés sauf à soi.",
+      "thumbnail": "heroes/Laias/ut/3.png",
+      "story": "Cet extrait provient du Livre du Chaos, un ancien grimoire disparu. Le Livre du Chaos était un texte sacré, qui fut transmis au Prêtre de l’Eau. Il contenait des archives sur la culture, la magie et autres sujets essentiels. Il fut scellé dans l'Autel des flots doré avec Laias, mais sa plus grande partie disparut pendant son sommeil. Le seul texte préservé, le Papyrus des flots, est un sort d’amélioration du Festival d'influx.",
+      "value": {
+        "0": {
+          "0": "400",
+          "1": "480",
+          "2": "560",
+          "3": "640",
+          "4": "720",
+          "5": "800"
+        }
+      }
+    },
+    "4": {
+      "name": "Larme de dieu-dragon",
+      "description": "[Bénédiction du Dragon d'Eau] Augmente le DEF boost par 50% et, lorsqu'une compétence est utilisée, réduit DEG M reçus par tous les alliés par {0}% pour 15 sec. La réduction DEG M empile jusqu'à 10 fois.",
+      "thumbnail": "heroes/Laias/ut/4.png",
+      "story": "Un bijou d'un bleu transparent trouvé là où le premier dragon d'eau rejoignit l'étreinte du mana.\nOn l'appelle également l'Âme meurtrie du premier dragon d'eau, car on raconte qu'il renferme la peine et la mélancolie du dragon envers sa compagne défunte.\nDes vaguelettes évoquant des larmes se forment autour du bijou lorsqu'on le plonge dans l'eau. C'est de là qu'il tient son nom, la Larme de dieu-dragon.",
+      "value": {
+        "0": {
+          "0": "0.7",
+          "1": "0.8",
+          "2": "1",
+          "3": "1.1",
+          "4": "1.3",
+          "5": "1.4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]5[-] fois.",
+    "description": "Élimine effets négatifs de soi et alliés, et appelle l'âme de Eltoirre, le Cercle flottant pour [64ffff]12sec[-], guérir tous les alliés pour [ffc800]25.8% de l'ATQ[-] et de récupération [64ff64]40[-] PM chaque sec.",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Laias/sw.png",
+    "advancement": {
+      "1": "Augmente l'allié guéri DEF M de 3% et Blocage M de 59. Cet effet empile jusqu'à 5 fois.",
+      "2": "lanceur: immunité à tous les dégâts ([64ffff]2[-] s). intervalle 1 s → tous les temps de recharge restants −0.4 s."
+    },
+    "story": "Après qu'elle fut réveillée d'un sommeil de 100 ans, Laias aperçut les hommes qui enduraient les attaques des démons. C'était une scène qui lui remettait en mémoire les souvenirs d'avant son sommeil. Malgré le fait qu'il y avait des personnes qui souffraient, elle n'avait pas pu les aider, et n'avait pas eu d'autres choix que de s'endormir. Ce choix lui avait été imposé, pour ne pas sombrer dans la folie, mais cela lui était resté dans le cœur de Laias, en tant que culpabilité. Bien entendu, Laias continua à agir afin d'aider le désert, ainsi que ses habitants. Mais cette fois aussi, elle était incapable de sauver tous les hommes des démons. Sans cesse tourmentée, elle finit par penser à Eltoirre, l'ankh qu'elle tenait en main. Le pouvoir détenu par Eltoirre était celui de la circulation de l'eau, celui de la vie. C'était celui de la guérison. Si elle pouvait libérer la pleine puissance d'Eltoirre, ne pourrait-elle pas aider plus de personnes ? Laias se mit à étudier la puissance contenue dans Eltoirre. Et quand elle eut l'impression d'en toucher le fond, un phénix magnifique apparut devant Laias. C'était la libération totale de la puissance d'Eltoirre."
+  },
+  "splashart": "heroes/Laias/sa.png",
+  "costumes": "heroes/Laias/cos"
+}

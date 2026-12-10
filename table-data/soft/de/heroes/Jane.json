@@ -1,0 +1,235 @@
+{
+  "id": "Jane",
+  "profile": {
+    "name": "Jane",
+    "title": "Alabasterhaut Jane",
+    "class": "Knight",
+    "position": "Front-800",
+    "attack_range": "2500",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "118",
+    "height": "150",
+    "race": "Untote",
+    "constellation": "Armil, der Ehrwürdige",
+    "birth": {
+      "month": 4,
+      "day": 17,
+      "monthName": "Monat des Lebens"
+    },
+    "like": "Ich erinnere mich nicht genau ... Mein ...",
+    "dislike": "Große Knochen ...",
+    "story": "Einst war sie die Prinzessin des gefallenen Fürstentums Gray. Das Fürstentum Gray beschützte zahllose Geheimnisse, darunter die Ruinen und Technologien einer antiken Zivilisation, ehe sie während des Dämonenkrieges von den Dämoneninvasoren von der Landkarte entfernt wurde. Auch Jane verlor ihr Leben bei dem Versuch, diese Geheimnisse zu beschützen. Später wurde sie von Malduk, einem hochrangigen Offizier und Strategen der Dunklen Macht als Untote zurück auf die Welt gebracht. Durch eine seltsame, dunkle Magie erhielt sie ein neues Bewusstsein. Nun begibt sie sich auf eine Reise, um ihr früheres Selbst und ihre verlorenen Gedanken wiederzufinden.",
+    "thumbnail": "heroes/Jane/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Begräbnisliturgie",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "Gegner im Wirkungsbereich: magischer Schaden [ffc800]313*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+198% × ANG[-], Rückstoß ([64ffff]1.1[-] Sek.). anschließend → [fa96fa]Betäubung[-] ([64ffff]1.1[-] Sek.).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/1.png"
+    },
+    "2": {
+      "name": "Mal des Todes",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Stiche [fa96fa][Mal des Todes][-] auf nahegelegene Feinde für [64ffff]15 Sek[-], verursacht dabei [ffc800]16*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+9.6% des ANG[-] Mag. Schaden alle [64ffff]1 Sek[-] und erhöht dabei sämtlicher erlittener Schaden um [ff6464]4%[-] Wenn Neufassung innerhalb [64ffff]15 Sek[-], sämtlicher erlittener Schaden wird zusätzlich erhöht um [64ff64]0.8%[-] Dieser Effekt kann nicht entfernt werden und Stapel bis [64ffff]5 Mal[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/2.png"
+    },
+    "3": {
+      "name": "Tag des Ruins",
+      "cost": "3",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]138*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+87% des ANG[-] Mag. Schaden an nahegelegene Gegner jeden [64ffff]1 Sek[-] für [64ffff]22 Sek[-] und stellt TP gleich [ffc800]60%[-] von verursachter Schaden Verursacht zusätzlichen Mag. Schaden gleich [ffc800]87% des ANG[-] zu Gegner zugefügt mit [fa96fa][Mal des Todes][-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/3.png"
+    },
+    "4": {
+      "name": "Ruhe in Frieden",
+      "cost": null,
+      "cooldown": "75",
+      "description": "Erhöht den festen ANG um [64ff64]233*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))[-] und die max. LP um [64ff64]20%[-]. Bei tödlichem Schaden begibt sich die Figur in den [fa96fa][Sarg][-] und wird für [64ffff]5 Sek.[-] immun gegen jeglichen Schaden.\n\nIm [fa96fa][Sarg][-] ist das Angriffstempo fest. Stellt 6-mal LP wieder her, jeweils in Höhe von [ffc800]71.8% × ANG[-] plus [ffc800]1% × max. LP des Anwenders[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Jane/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Wiederherstellt [64ff64]100[-] Mana jedes 1 Sek."
+    },
+    "4": {
+      "II": "Die Heilungsrate ist erhöht um [64ff64]10[-] %.",
+      "III": "Die Heilungsrate ist erhöht um [64ff64]15[-] %.",
+      "IV": "Die Heilungsrate ist erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wiederherstellt TP gleich 100% von verursachter Schaden.",
+          "thumbnail": "heroes/Jane/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana kostet erhöht um 1000, aber zieht das Ziel auf Sie zu.",
+          "thumbnail": "heroes/Jane/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Debuff-Dauer wird auf 10 Sek reduziert, aber alle Schaden genommen wird zusätzlich um 4% erhöht.",
+          "thumbnail": "heroes/Jane/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "[Mal des Todes] kann nicht entfernt werden durch Reinigung schädlicher Wirkungen.",
+          "thumbnail": "heroes/Jane/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Jane/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "alle Verbündeten: Schadensreduktionswert +53 (25 Sek.).",
+          "thumbnail": "heroes/Jane/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Wenn der Effekt auslöst, werden alle schädlichen Auswirkungen von allen Verbündeten entfernt.",
+          "thumbnail": "heroes/Jane/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Wenn der Effekt auslöst, betäubt er alle Gegner für 1 Sek.",
+          "thumbnail": "heroes/Jane/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG +14%",
+        "thumbnail": "heroes/Jane/perks/light.png"
+      },
+      "dark": {
+        "effect": "bei Treffer → Anwender: Angriff +1%, erhaltene Heilung +0.7% (20 Sek.). max. 100 Stapel.",
+        "thumbnail": "heroes/Jane/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Unveränderliche Seele, Erekura",
+    "description": "Verursacht Mag. Schaden gleich {0}% des ANG nahen Feinden jeden 1 Sek, verringert von ANG um {1}%, und rückgewinnt TP gleich 100% von verursachter Schaden durch diesen Angriff.",
+    "thumbnail": "heroes/Jane/uw.png",
+    "story": "Als Malduks Magie Jane als Untote wiederauferstehen ließ, sollte sie eigentlich nichts fühlen können. Doch sie fühlte sich warm und behaglich, denn eine sonderbare Energie umgab ihren toten Körper, die sie eigentlich nicht spüren hätte dürfen. Als Malduk sie mitnahm, gab sie sich instinktiv der warmen Ausstrahlung hin. Später, als sie durch geheimnisvolle Magie wieder das Bewusstsein erlangte, untersuchte sie zuallererst ihren Sarg, der eine tragische und doch warme Liebe ausstrahlte. In ihm fand sie eine sorgsam eingravierte Botschaft: „In beständiger Liebe für dich.“",
+    "value": {
+      "0": {
+        "0": "37",
+        "1": "44.5",
+        "2": "51.9",
+        "3": "59",
+        "4": "66.8",
+        "5": "74"
+      },
+      "1": {
+        "0": "6.5",
+        "1": "8",
+        "2": "9",
+        "3": "10",
+        "4": "12",
+        "5": "13"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Begräbnispuppe",
+      "description": "[Begräbnisliturgie] Verringert das Ziel Massenkontroll-Widerstand um 170 für 4.5 Sek und erhöht die Betäubung Dauer um {0} Sek.",
+      "thumbnail": "heroes/Jane/ut/1.png",
+      "story": "Eine Puppe, die im Fürstentum Gray bei Begräbniszeremonien verwendet wurde.\nÜblicherweise wird die Puppe dem Verstorbenen nachempfunden und vor dem Grabstein platziert. Nach dem Untergang des Fürstentums und Janes Tod legten die Leute diese Puppe neben ihre Leiche.",
+      "value": {
+        "0": {
+          "0": "0.55",
+          "1": "0.66",
+          "2": "0.77",
+          "3": "0.88",
+          "4": "0.99",
+          "5": "1.1"
+        }
+      }
+    },
+    "2": {
+      "name": "Vom Tod durchwirktes Kissen",
+      "description": "[Mal des Todes] · Ziel: gesamter erlittener Schaden +2% (zusätzlich). wenn ein markierter Gegner stirbt → Anwender: Angriff +{0}%. max. 10 Stapel · nicht entfernbar.",
+      "thumbnail": "heroes/Jane/ut/2.png",
+      "story": "Das Kissen, das Jane zum Einschlafen in ihrem Sarg benutzt. Es enthält die Geister, die mit ihr im Sarg einschliefen. \nSie verleihen Jane ständig die Leere des Todes.",
+      "value": {
+        "0": {
+          "0": "2.5",
+          "1": "3",
+          "2": "3.5",
+          "3": "4",
+          "4": "4.5",
+          "5": "5"
+        }
+      }
+    },
+    "3": {
+      "name": "Blume des Vergessenen Fürstentums",
+      "description": "[Tag des Ruins] Erhöht Schaden um 50% und besitzen Heilungsrate um {0}% für die Dauer.",
+      "thumbnail": "heroes/Jane/ut/3.png",
+      "story": "Eine Blume des Fürstentums, die heute nirgends mehr zu finden ist. Sie ist auch als die „Blume der Grenzen“ bekannt, die Leben und Tod miteinander verbindet und sich von Zerstörung nährt. Eine schmerzhaft schöne Blume. Wenn man sie jemandem schenkt, kann man den letzten Moment dieser Person in einem Traum wahrnehmen.",
+      "value": {
+        "0": {
+          "0": "28.5",
+          "1": "34.2",
+          "2": "39.9",
+          "3": "45.6",
+          "4": "51.3",
+          "5": "57"
+        }
+      }
+    },
+    "4": {
+      "name": "Erster-Freund-Puppe",
+      "description": "[Ruhe in Frieden] Setzt die Abklingzeit auf 50 Sek und nach der Aktivierung erhöht Alle Schadensverringerung um {0} für 15 Sek.",
+      "thumbnail": "heroes/Jane/ut/4.png",
+      "story": "Eine Puppe, die wie Rephy, Janes erstem Freund, aussieht.\nJane blieb vor einem Laden, in dem Gift verkauft wurde, regungslos stehen.\nAls Epis bemerkte, wie Jane die limitierte Auflage der Rephy-Puppe in der Auslage des Ladens ansah, beschloss sie, sie ihr zu kaufen.\nDa die Puppe nur gegen Mileage erhältlich war, war Epis den Tränen nahe, weil sie ihr ganzes Taschengeld dafür ausgeben musste. Doch Janes Lächeln war es wahrscheinlich wert.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet jedes Sek und jedes Mal selbst verursacht Schaden auf. Diese Fertigkeit kann beim Erhalt von [64ff64]80[-]-Ladungen übertragen werden.",
+    "description": "Seelenbeschwörung: Unveränderliche Seele, Erekura ([64ffff]10[-] Sek.). alle Verbündeten: erhaltene Heilung +[64ff64]8%[-]. Intervall [64ffff]0.5[-] Sek. → alle Gegner: alle Verteidigungswerte −[ff6464]1%[-] ([64ffff]2[-] Sek.). alle Verteidigungswerte ↓ · max. [64ffff]5[-] Stapel. bei Ablauf → Ziel: alle Stapel verbrauchen, magischer Schaden [ffc800]75% × ANG[-] pro Stapel.",
+    "cooldown": "20",
+    "uses": "6",
+    "thumbnail": "heroes/Jane/sw.png",
+    "advancement": {
+      "1": "alle Verbündeten: max. LP +[64ff64]23%[-].",
+      "2": "Ziel: alle Verteidigungswerte −[ff6464]6%[-] pro Stapel."
+    },
+    "story": "Der immerwährende Sinn für die liebenswerte und kostbare Jane und die Sehnsucht von Jane, eine Person zu treffen, die sie vermisst, war ein Samen, der in Erekura gepflanzt wurde und sich immer mehr verhedderte, als sie den verlorenen Verstand zurückerhielt und zu einem Dornbaum wurde, der sie schützt.\nDie Seele von Erekura hat die Blütenknospe nacheinander aufgeblüht, als Janes Geist tiefer wurde. Die schlafende Blume, die gewartet hat, hat geblüht, als Jane diese Person wieder traf, und der Pollen dieser Blume bildete einen scharlachroten Hügel, der mit Blumen verschwundenen Fürstentums bedeckt ist."
+  },
+  "splashart": "heroes/Jane/sa.png",
+  "costumes": "heroes/Jane/cos"
+}

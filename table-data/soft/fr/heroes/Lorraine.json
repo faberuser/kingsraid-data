@@ -1,0 +1,243 @@
+{
+  "id": "Lorraine",
+  "profile": {
+    "name": "Lorraine",
+    "title": "Lorraine, Grande Savante d'Elidora",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "1300",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "???",
+    "height": "168",
+    "race": "Elfe",
+    "constellation": "Graham le Grand Voleur",
+    "birth": {
+      "month": 5,
+      "day": 25,
+      "monthName": "Mois de l'Espoir"
+    },
+    "like": "La forêt tranquille, les belles chansons",
+    "dislike": "Tout ce qui fait du mal à la nature",
+    "story": "La Grande Sage Elidora est la plus sage de tous les druides. En tant qu'héroïne ayant combattu l'invasion démoniaque cent ans plus tôt, elle est souvent considérée comme la personne la plus sage de tout le Continent Orbis. Elle a formé et entraîné d'innombrables Elfes et possède une intelligence et des pouvoirs à la hauteur de son âge. On raconte que même le roi d'Elidora et ses enfants furent ses étudiants. Comme elle a récemment senti une étrange perturbation dans la Forêt Elidora, elle prépare l'arrivée du porteur de l'Épée Sacrée.",
+    "thumbnail": "heroes/Lorraine/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Forêt de Ronces",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Inflige [ffc800]255*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+161% ATQ[-] DEG M [64ffff]3 fois[-] à un ennemi aléatoire et aux ennemis voisins, et les [fa96fa]étourdit[-] pendant [64ffff]1.8sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lorraine/skills/1.png"
+    },
+    "2": {
+      "name": "Graine de Belladone",
+      "cost": "3",
+      "cooldown": "14",
+      "description": "Crée [fa96fa][Graine de Belladone][-] dans la zone autour de la cible pour [64ffff]7sec[-].\n\n[fa96fa][Graine de Belladone]:[-] Inflige [ffc800]144*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+90% ATQ[-] DEG M à des ennemis voisins tous les [64ffff]1sec[-] et réduit Taux de récupération de [ff6464]25%[-] pour [64ffff]1sec[-]ZZ.\n\n[ffc800]Coefficient d'éveil([-]★1Z ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lorraine/skills/2.png"
+    },
+    "3": {
+      "name": "Fureur de la Forêt",
+      "cost": "3",
+      "cooldown": "18",
+      "description": "Inflige [ffc800]195*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+123% ATQ[-] DEG M [64ffff]6 fois[-] aux ennemis dans une large zone frontale et [fa96fa]les renverse[-] pendant [64ffff]1 sec[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lorraine/skills/3.png"
+    },
+    "4": {
+      "name": "Empoisonnement",
+      "cost": null,
+      "cooldown": null,
+      "description": "compétence · à chaque coup au but → [fa96fa][Empoisonnement][-]: dégâts magiques [ffc800]26% × ATQ[-] (intervalle [64ffff]1[-] s, durée [64ffff]20[-] s), soins reçus −[ff6464]1%[-], dégâts magiques subis +[ff6464]0.7%[-]. max. [64ffff]25[-] cumuls.",
+      "thumbnail": "heroes/Lorraine/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Les dommages infligés augmentent de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Les dommages infligés augmentent de [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Réduit la cible est PM de 250. Si la cible est un boss, réduit il de 500 à la place.",
+          "thumbnail": "heroes/Lorraine/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Le coût PM est augmenté de 1000, mais DEG infligés est augmenté de 100%.",
+          "thumbnail": "heroes/Lorraine/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Augmente DEG de 50%.",
+          "thumbnail": "heroes/Lorraine/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Les ennemis touchés souffrent d'une augmentation de la durée de la maladie d'état de 20% pour 5 sec.",
+          "thumbnail": "heroes/Lorraine/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "PM coûte augmente de 1000, mais endommage augmente de 100%.",
+          "thumbnail": "heroes/Lorraine/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "PM coût est augmenté de 1000, mais supprime les effets bénéfiques des ennemis dans la plage.",
+          "thumbnail": "heroes/Lorraine/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Pour chaque pile [Poison], l'attaque de la cible est réduite de 1%.",
+          "thumbnail": "heroes/Lorraine/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Si la cible est un boss, [Poison] endommage augmente de 80%.",
+          "thumbnail": "heroes/Lorraine/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Crit +110",
+        "thumbnail": "heroes/Lorraine/perks/light.png"
+      },
+      "dark": {
+        "effect": "Au début de la bataille, tous les refroidissements de compétences sont réduits de 30%, et DEG infligés aux ennemis non-héros est augmenté de 5% pour 90 sec. Les dommages augmentent les piles jusqu'à 5 fois et ne peut pas être dissipé.",
+        "thumbnail": "heroes/Lorraine/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Roburu, la Volonté de l'Arbre-Monde",
+    "description": "Chaque 7 sec, inflige DEG M égale à {0}% de l'ATQ aux ennemis empoisonnés, réduit leur défense magique de {1}% pour 10 sec et augmente leurs DEG M reçus de {2}%.",
+    "thumbnail": "heroes/Lorraine/uw.png",
+    "story": "La légende raconte qu'une fois tous les cent ans, l'Arbre-Monde accorde l'une de ses branches à un élu. La branche octroie la vie éternelle à son propriétaire, ainsi que d'immenses pouvoirs et connaissances. En fusionnant la branche avec la Pierre de la Forêt, un trésor elfique, Lorraine créa ce bâton. Elle peut désormais faire appel aux forces de la nature et rester connectée à l'Arbre-Monde partout où elle va.",
+    "value": {
+      "0": {
+        "0": "63.9",
+        "1": "76",
+        "2": "89",
+        "3": "102",
+        "4": "115",
+        "5": "127"
+      },
+      "1": {
+        "0": "3",
+        "1": "3.6",
+        "2": "4.2",
+        "3": "4.8",
+        "4": "5.4",
+        "5": "6"
+      },
+      "2": {
+        "0": "3",
+        "1": "3.6",
+        "2": "4.2",
+        "3": "4.8",
+        "4": "5.4",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Livre de la vie",
+      "description": "[Forêt de Ronces] Augmente DEG de 50% et réduit Temps de recharge de {0} sec.",
+      "thumbnail": "heroes/Lorraine/ut/1.png",
+      "story": "Ce livre magique renferme toute la connaissance sur la vie de la forêt.\nIl est transmis parmi les gardiens de l'Arbre-Monde depuis des temps immémoriaux. Après avoir été longtemps confié aux mains des sages d'Elidora, c'est désormais Lorraine qui en est la gardienne.",
+      "value": {
+        "0": {
+          "0": "1",
+          "1": "1.2",
+          "2": "1.4",
+          "3": "1.6",
+          "4": "1.8",
+          "5": "2"
+        }
+      }
+    },
+    "2": {
+      "name": "Belladone mortelle",
+      "description": "[Graine de Belladone] Les soins reçus par les cibles touchées diminuent de 25% supplémentaires et les cibles perdent {0} points de mana.",
+      "thumbnail": "heroes/Lorraine/ut/2.png",
+      "story": "Belladone, aussi belle que toxique.\nSeul le Grand Sage peut manipuler cette dangereuse plante. Mélangée à des vignes, la belladone empoisonne les ennemis et anéantit leurs défenses contre les attaques magiques.",
+      "value": {
+        "0": {
+          "0": "125",
+          "1": "150",
+          "2": "175",
+          "3": "200",
+          "4": "225",
+          "5": "250"
+        }
+      }
+    },
+    "3": {
+      "name": "Racine de l'Arbre-Monde",
+      "description": "[Fureur de la Forêt] Augmente les dégâts de {0}%. Un coup critique contre un ennemi qui cumule au moins 5 charges de Empoisonnement réduit le temps de recharge restant de 4%.",
+      "thumbnail": "heroes/Lorraine/ut/3.png",
+      "story": "La preuve de l’unité entre les Druides et l’Arbre-Monde. Les grands sages d’Elidora ont toujours maintenu un lien puissant avec l’Arbre-Monde. Ses racines sont la preuve de ce lien puissant avec les druides. Elles attaquent les ennemis avec des DEG surnaturels à chaque fois que les druides font appel à la Fureur de la Forêt pour prouver la furie et la colère de la nature.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Terrarium de circulation",
+      "description": "[Empoisonnement] fait effet Poison impossible à dissiper et augmente DEG infligés à Bosses de {0}%.",
+      "thumbnail": "heroes/Lorraine/ut/4.png",
+      "story": "Un terrarium crée à partir d'une branche cassée de l'Arbre Monde.\nLes branches cassées de l'Arbre Monde sont censées porter malheur. C'est pourquoi, en temps normal, elles sont purifiées puis jetées.\nCependant, Lorraine a eu une révélation et a décidé d'en faire un petit terrarium.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]17[-] sec.",
+    "description": "invocation de l’âme: Roburu, la Volonté de l'Arbre-Monde (10 s). intervalle 2 s → ennemi aléatoire: dégâts magiques (200% × attaque), dégâts magiques subis +20% (10 s), immobilisation (1.3 s). lanceur: mana +333 (intervalle 2 s).",
+    "cooldown": "21",
+    "uses": "7",
+    "thumbnail": "heroes/Lorraine/sw.png",
+    "advancement": {
+      "1": "Augmente possède ATQ de 80% pour la durée de l'âme.",
+      "2": "Pour la durée de l'âme, augmente la durée des effets contrôles pris par tous les ennemis de 11%."
+    },
+    "story": "Roburu, la branche de l'Arbre-Monde, possédait une puissante vigueur héritée de son origine.\nCette force vitale infinie amplifiait la magie de Lorraine, et accordait la caractéristique du 'bâton croissant' à Roburu lui-même. Passant de longs moments en compagnie de Lorraine, la branche de l'Arbre-Monde observait en silence cette dernière. Ses angoisses en tant que druidesse, en tant que professeur de la famille royale, en tant que compagnon de l'ancien Héros et conseillère du Héros actuel.\nAvec tous les soucis qui accompagnaient les étapes de ses choix, ainsi que les conséquences qui en découlaient. Après de longs moments passés, vint enfin l'heure du choix, et la branche de l'Arbre-Monde admit que Lorraine était sa propriétaire idéale. Ainsi, il venait de choisir de croître pas seulement en tant que nouvel Arbre-Monde, mais aussi en tant que bâton qui accompagnerait Lorraine.\nRoburu se mit à exercer la puissance innée en tant qu'Arbre-Monde, afin de protéger la forêt et de devenir une arme digne de Lorraine."
+  },
+  "splashart": "heroes/Lorraine/sa.png",
+  "costumes": "heroes/Lorraine/cos"
+}

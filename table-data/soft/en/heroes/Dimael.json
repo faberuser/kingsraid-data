@@ -1,0 +1,235 @@
+{
+  "id": "Dimael",
+  "profile": {
+    "name": "Dimael",
+    "title": "Shadow Hunter Dimael",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "1700",
+    "damage_type": "Magical",
+    "gender": "Male",
+    "age": "163 (Human years: 16)",
+    "height": "189",
+    "race": "Dark Elf",
+    "constellation": "Mira the Minstrel",
+    "birth": {
+      "month": 6,
+      "day": 13,
+      "monthName": "Month of Love"
+    },
+    "like": "His sister",
+    "dislike": "His fellow kinsmen who let his sister die",
+    "story": "This lonely Dark Elf swore vengeance against his own race for the death of his sister. Having barely survived his deployment to the Aegina Desert, the only thing waiting for him back home was the dreadful news that his sister had been killed as an Elven sacrifice. As he cried out her name in the darkness, he began succumbing to madness. Eventually, he swore an oath of hatred and vengeance against his own kind, the murderers of his sister.",
+    "thumbnail": "heroes/Dimael/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Dark Rampage",
+      "cost": "2",
+      "cooldown": "9",
+      "description": "Hits 1 enemy [64ffff]4[-] times for magic damage equal to [ffc800]465*(0.7+(0.3*Skill Level*Awakening Coefficient))+294% × ATK[-] per hit, then loads a powerful arrow and deals magic damage equal to [ffc800]798*(0.7+(0.3*Skill Level*Awakening Coefficient))+505% × ATK[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/1.png"
+    },
+    "2": {
+      "name": "Black Shackle",
+      "cost": "3",
+      "cooldown": "12",
+      "description": "Deals magic damage equal to [ffc800]2183*(0.7+(0.3*Skill Level*Awakening Coefficient))+1383% × ATK[-] to the target and inflicts [fa96fa]Root[-] for [64ffff]3.5[-] seconds. Deals magic damage equal to [ffc800]1819*(0.7+(0.3*Skill Level*Awakening Coefficient))+1153% × ATK[-] to other nearby enemies and inflicts [fa96fa]Root[-] for the same duration.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/2.png"
+    },
+    "3": {
+      "name": "Shadow Wave",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Aims at 1 enemy, deals magic damage equal to [ffc800]2226*(0.7+(0.3*Skill Level*Awakening Coefficient))+1411% × ATK[-] to enemies in a straight line and inflicts [fa96fa]Blind[-] for [64ffff]3.5[-] seconds.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/3.png"
+    },
+    "4": {
+      "name": "Black Stain",
+      "cost": null,
+      "cooldown": null,
+      "description": "On hit, deals additional magic damage equal to [ffc800]73*(0.7+(0.3*Skill Level*Awakening Coefficient))+46% × ATK[-] to the target. This damage gains [64ff64]1000[-] extra magic defense penetration.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Dimael/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Target takes [64ff64]30[-] % increased M.DMG."
+    },
+    "3": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Increases DMG by [64ff64]10%[-].",
+      "III": "Increases DMG by [64ff64]15%[-].",
+      "IV": "Increases DMG by [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "If there is only 1 enemy, damage dealt is increased by 80%.",
+          "thumbnail": "heroes/Dimael/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "On hit, has a 25% chance to blind the target for 3 sec.",
+          "thumbnail": "heroes/Dimael/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost is reduced by 1000.",
+          "thumbnail": "heroes/Dimael/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Pulls affected targets together.",
+          "thumbnail": "heroes/Dimael/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana cost is increased by 1000, and damage dealt is increased by 100%.",
+          "thumbnail": "heroes/Dimael/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Removes beneficial effects from enemies within range.",
+          "thumbnail": "heroes/Dimael/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "DMG is increased by 50%.",
+          "thumbnail": "heroes/Dimael/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Normal Attacks have a 10% chance to activate [Dark Rampage].",
+          "thumbnail": "heroes/Dimael/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / ATK Spd +9%",
+        "thumbnail": "heroes/Dimael/perks/light.png"
+      },
+      "dark": {
+        "effect": "On Normal Attack, deals additional Magic Damage equal to 52.8% of Attack Power and restores 66 Mana. There is a 10% chance for both the damage and Mana recovery effects to be doubled.",
+        "thumbnail": "heroes/Dimael/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Tears of the Moon, Nerius",
+    "description": "On hit, has a {0}% chance to deal Magic Damage equal to {1}% of Attack Power and reduce the cooldown of all skills by 10%.",
+    "thumbnail": "heroes/Dimael/uw.png",
+    "story": "A treasure of the Dark Elves created using a powerful moonlight stone from Arrovina and a moon tree branch of the highest quality. Nerius is a perfect medium for Moonlight Magic, and it is one of the most powerful magic weapons of the Dark Elves. However, it is said that the beautiful silver light of the moon can easily be tainted by darkness. A sublime love has turned into deep darkness, and the dark elf longing for vengeance has fused that darkness into this weapon.",
+    "value": {
+      "0": {
+        "0": "12.5",
+        "1": "14.2",
+        "2": "15.8",
+        "3": "18.3",
+        "4": "20.8",
+        "5": "25"
+      },
+      "1": {
+        "0": "503",
+        "1": "572",
+        "2": "636",
+        "3": "737",
+        "4": "874",
+        "5": "1007"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Vow of Black Moon",
+      "description": "[Dark Rampage] Dispels all negative effects from self and reduces Cooldown by {0} sec.",
+      "thumbnail": "heroes/Dimael/ut/1.png",
+      "story": "One of the daggers that Dimael shared with his comrades dispatched in Aegina.\nWhen the Black Moon rose in the desert sky, he gave them these daggers and they all vowed to face their destiny.\nThey supported each other and tended to each other's wounds while fighting the evil creatures storming out from the rift.\nHowever, he was the only one who returned alive from Aegina.",
+      "value": {
+        "0": {
+          "0": "1.25",
+          "1": "1.42",
+          "2": "1.58",
+          "3": "1.83",
+          "4": "2.17",
+          "5": "2.5"
+        }
+      }
+    },
+    "2": {
+      "name": "Unbreakable Bracelet",
+      "description": "[Black Shackle] Increases DMG by 50% and increases M.DMG taken by the target by {0}% for 6 sec.",
+      "thumbnail": "heroes/Dimael/ut/2.png",
+      "story": "A bracelet that was shared with Epigael a long time ago. It has shadow morion hanging, which is a precious jewel amongst the Dark Elves. \nIt is said that those who cut off the shadow morion and will have a thread of their souls, which will lead them to meet again in the next life.",
+      "value": {
+        "0": {
+          "0": "13",
+          "1": "15",
+          "2": "16",
+          "3": "19",
+          "4": "23",
+          "5": "26"
+        }
+      }
+    },
+    "3": {
+      "name": "Eye of Shadows",
+      "description": "[Shadow Wave] Increases DMG by 50% and increases the duration of Blind by {0} sec.",
+      "thumbnail": "heroes/Dimael/ut/3.png",
+      "story": "Tear fragments of the beast Heltanios, who lived at the bottom of the Fountain of Life. It spews out pitch darkness, and those who see its eyes end up having their souls stolen by the powerful dark energy.\nThose who become the master of these eyes will obtain great power and insight. When Dimael was captured in Aegina and was at the brink of death, Maria embedded these eye fragments.",
+      "value": {
+        "0": {
+          "0": "1.35",
+          "1": "1.62",
+          "2": "1.89",
+          "3": "2.16",
+          "4": "2.43",
+          "5": "2.7"
+        }
+      }
+    },
+    "4": {
+      "name": "Black Crown",
+      "description": "[Black Stain] Increases normal attack range by 27% and the range of [Dark Rampage] by 23%. Each hit increases damage by {0}%. The damage bonus stacks up to 10 times.",
+      "thumbnail": "heroes/Dimael/ut/4.png",
+      "story": "The crown of Dark Elves.\nRemebering the fall and tragedy of his race and the royal family, Dimael still can't wear this bloody crown.\nAll he can do is watch it and wait for the day the true king of Dark Elves appears.",
+      "value": {
+        "0": {
+          "0": "3.1",
+          "1": "3.5",
+          "2": "4",
+          "3": "4.7",
+          "4": "5.4",
+          "5": "6.2"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]5[-] times.",
+    "description": "Summons the soul of Tears of the Moon, Nerius, and deals magic damage equal to 522% of attack to enemies in front. For 10 seconds, the targets take 16% more magic damage and receive 16% less healing, while the caster gains 91% critical damage.",
+    "cooldown": "23",
+    "uses": "7",
+    "thumbnail": "heroes/Dimael/sw.png",
+    "advancement": {
+      "1": "Changes M.DMG taken increase to 35%.",
+      "2": "For the duration of Skill, increases own ATK by 84%."
+    },
+    "story": "Nerius had long feared the horrible memories that were engraved into Dimael’s heart.\nAfter he lost his friends, family, and everything, Dimael’s heart was like a wasteland unable to hold anything.\n\nDimael even refused to draw the power of the moon that Nerius radiated.\nPerhaps Dimael wished to deny his Dark Elven heritage.\n\nHowever, it all changed when the mark of oath showed itself once again on his hand. Seeing the mark of oath return, it reminded Dimael of that time when he and his comrades branded that mark under the dark moonlight. Dimael’s cold heart started beating vigorously.\n\nDimael changed.\n\nTo protect those precious to him,\nDimael swore to lead the Dark Elves into the world. As Dimael roared and let out a fierce cry, the great darkness his soul reflected converged with the power of the moon that flows within Dimael’s Dark Elven vein.\n\nNerius, embraced by the great eclipse of Dimael, kneeled and answered her legendary Dark Elven master’s call."
+  },
+  "splashart": "heroes/Dimael/sa.png",
+  "costumes": "heroes/Dimael/cos"
+}

@@ -1,0 +1,227 @@
+{
+  "id": "Baudouin",
+  "profile": {
+    "name": "Baudouin",
+    "title": "Heiliges Rauhbein Baudouin",
+    "class": "Priest",
+    "position": "Middle-100",
+    "attack_range": "2400",
+    "damage_type": "Magical",
+    "gender": "Männlich",
+    "age": "28",
+    "height": "190",
+    "race": "Menschen",
+    "constellation": "Layan, der Richter",
+    "birth": {
+      "month": 9,
+      "day": 12,
+      "monthName": "Monat der Wahrheit"
+    },
+    "like": "Lua",
+    "dislike": "Lua",
+    "story": "Baudouin ist der ungewöhnlichste Priester der Kirche von Lua und ist, kurz gesagt, ein Eigenbrötler. Seit seiner Kindheit war er stets ein schwarzes Schaf in der Kirche von Lua, die Wert auf Frömmigkeit legt. Er trat der Kirche mithilfe des Hohepriesters Berman bei, doch das religiöse Leben war äußerst schlecht für ihn geeignet. Und doch entschied er sich eines Tages dazu, sein früheres, abartiges Leben zu beenden und begab sich auf den Pfad des Hohepriestertums.",
+    "thumbnail": "heroes/Baudouin/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Heilige Nova",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Heilt den Verbündeten mit dem niedrigsten Strom TP und nahen Verbündeten für [ffc800]527*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 333% ANG[-] TP, verursacht [ffc800]189*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 119% ANG[-] Mag. Schaden nahen Feinden und verringert von ANG-GESCHW. um [ff6464]14%[-] für [64ffff]10 Sek[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/1.png"
+    },
+    "2": {
+      "name": "Speer des Lichts",
+      "cost": "2",
+      "cooldown": "15",
+      "description": "Verursacht [ffc800]605*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+383% des ANG[-] Mag. Schaden einem Feind, [fa96fa]Stößt sie zurück[-], [fa96fa]Wurzeln[-] sie für [64ffff]6.4 Sek[-], und erhöht sämtlicher erlittener Schaden um [ff6464]20%[-] für [64ffff]6.4 Sek[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/2.png"
+    },
+    "3": {
+      "name": "Heiliger Schutz",
+      "cost": "1",
+      "cooldown": "40",
+      "description": "Gewährt allen Verbündeten [fa96fa]Unbesiegbarkeit[-] für [64ffff]7 Sek[-] und Wiederherstellung TP um [ffc800]43*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 26.8% ANG[-] alle [64ffff]1 Sek[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/3.png"
+    },
+    "4": {
+      "name": "Gottes Training",
+      "cost": null,
+      "cooldown": null,
+      "description": "Beim Angriff hat eine [64ffff]20%[-] Chance auf verursachen [ffc800]491*(0.7+(0.3*Skill-Level*Erweckungskoeffizient)) + 308% des ANG[-] Mag. Schaden zum Ziel und [fa96fa]Betäubung[-] sie für [64ffff]1.2Sek[-]. Wenn dieser Effekt auslöst, ANG erhöht um [64ff64]5%[-], und dieser Effekt stapelt sich zu [64ffff]5 Mal[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Baudouin/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden und die Heilungsrate wird erhöht um [64ff64]10[-] %.",
+      "III": "Schaden und die Heilungsrate wird erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden und die Heilungsrate wird erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Die Heilungsrate ist erhöht um [64ff64]10[-] %.",
+      "III": "Die Heilungsrate ist erhöht um [64ff64]15[-] %.",
+      "IV": "Erhöht das Angriffstempo des Ziels für die Dauer des Effekts um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Schaden und die Heilungsrate wird erhöht um 40%.",
+          "thumbnail": "heroes/Baudouin/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Feinde getroffen sind fassungslos für 1 Sek.",
+          "thumbnail": "heroes/Baudouin/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, wird der Schaden um 80% erhöht.",
+          "thumbnail": "heroes/Baudouin/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 1000, aber die Anzahl der Ziele erhöht um 1.",
+          "thumbnail": "heroes/Baudouin/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Baudouin/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 3000 und Unbesiegbarkeit Dauer reduziert um 3 Sek, aber alle Verbündeten Angriff erhöht um 50% für 10 Sek und Abklingzeit reduziert um 15 Sek.",
+          "thumbnail": "heroes/Baudouin/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Die Aktivierungsmöglichkeit wird erhöht um 10%.",
+          "thumbnail": "heroes/Baudouin/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Maximale Angriff erhöhen Stapel werden um 5 erhöht.",
+          "thumbnail": "heroes/Baudouin/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Massenkontroll-Widerstand +180",
+        "thumbnail": "heroes/Baudouin/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Heilige Nova] oder [Speer des Lichts] · bei Treffer → zusätzlich magischer Schaden (90% × Angriff), verbleibende Abklingzeit −18%.",
+        "thumbnail": "heroes/Baudouin/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Alt und Neu, Genesis",
+    "description": "Beim Wirken von Fertigkeit 1 / 3: Anwender · Angriffstempo +15%. Beim Wirken von Fertigkeit 2: Angriffstempo +12.5%. Beim Einsatz einer Fertigkeit: alle Verbündeten · ANG, magische Verteidigung: +{0}%. max. Stapel: 7.",
+    "thumbnail": "heroes/Baudouin/uw.png",
+    "story": "Selbst unter den Relikten der Hohepriester der Kirche von Lua ist das Buch der Götter besonders. Glaubt man der Legende schrieb Lua dieses Buch, das über die Jahre von den Großpriestern der Kirche bewahrt wurde, selbst. Iris, der gegenwärtige Großpriester vertraute das Buch seinem Stiefvater Berman an, nachdem er wegen Baudouin eine Offenbarung hatte. Später erhielt Baudouin das Buch, als er zum Hohepriester wurde. Es heißt, dass diese göttliche Reliquie seinen Besitzer mit unendlicher heiliger Energie versorgt und ihn ermächtigt, das wahre Potential aller Gläubigen zu erschließen.",
+    "value": {
+      "0": {
+        "0": "0.5",
+        "1": "0.6",
+        "2": "0.7",
+        "3": "0.8",
+        "4": "0.9",
+        "5": "1"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Alter heiliger Gral",
+      "description": "[Heilige Nova] Verringert Mana Kosten um 1000 und erhöht Heilungsrate um {0}%.",
+      "thumbnail": "heroes/Baudouin/ut/1.png",
+      "story": "Ein hölzerner Grad, auf dem Göttin Luas Gesicht eingraviert ist.\nAls die Menschen zum ersten Mal von Luas Existenz erfahren haben, haben sie ihr zu Ehren diesen Gral hergestellt. Als die Zivilisation auf dem Orbis-Kontinent untergegangen ist, wurde der Gral vergraben und nur noch in alten Aufzeichnungen erwähnt. Doch als Baudouin eines Tages Reue für seine Sünden zeigte und das heilige Buch als Wahrheit annahm, erschien dieser alte heilige Gral vor ihm, der so hell wie die Sonne glänzt.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Letztes Kapitel der Bibel",
+      "description": "[Speer des Lichts] Während des Wirkens ist der Anwender immun gegen Kontrolleffekte. Das Ziel erleidet für 10 Sekunden zusätzlich {0}% mehr Schaden aus allen Quellen.",
+      "thumbnail": "heroes/Baudouin/ut/2.png",
+      "story": "Das letzte Kapitel der Legende, das zu furchtbar und angsteinflößend war, um es in die Bibel aufzunehmen. \nEs spricht vom heiligen Licht, das den dunkelsten Feind der Welt tötet.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "3": {
+      "name": "Alter Rosenkranz",
+      "description": "[Heiliger Schutz] Erhöht den ANG für die Dauer der Fertigkeit um 25% und stellt jede Sekunde {0} Mana wieder her.",
+      "thumbnail": "heroes/Baudouin/ut/3.png",
+      "story": "Der Rosenkranz, den die heilige Priesterin Evelyn der Kirche von Lua bis zu ihrem Tod bei sich trug. Es ist, als könne man Luas Stimme aus dem Rosenkranz hören, die dafür betet, dass die Welt nicht zusammenbricht. Die unbestreitbare heilige Energie umfängt den Körper und maximiert Baudouins Kraft.",
+      "value": {
+        "0": {
+          "0": "75",
+          "1": "90",
+          "2": "105",
+          "3": "120",
+          "4": "135",
+          "5": "150"
+        }
+      }
+    },
+    "4": {
+      "name": "Versengtes Tagebuch",
+      "description": "[Gottes Training] Erhöht die Betäubung Dauer von {0} Sek und erhöht sämtlicher erlittener Schaden durch das Ziel von 13% für 5 Sek.",
+      "thumbnail": "heroes/Baudouin/ut/4.png",
+      "story": "Das letzte Tagebuch eines großen Lehrers.\nEs enthält Priester Bermans Behandlungsmethoden für die Schwarze Pest sowie eine Zusammenfassung seines eigenen Kampfes gegen die Krankheit.\nBaudouin konnte das Tagebuch retten, als die ehemaligen Besitztümer des Lehrers nach dessen Tod verbrannt wurden. Anschließend schrieb er es mit Leo zusammen ab und nannte es Bermans Tagebuch. Es war eine große Hilfe beim Kampf gegen die Schwarze Pest.\nBaudouin hat das Original als Erinnerung an den Willen seines Lehrers behalten.",
+      "value": {
+        "0": {
+          "0": "0.65",
+          "1": "0.78",
+          "2": "0.91",
+          "3": "1.04",
+          "4": "1.17",
+          "5": "1.3"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Alt und Neu, Genesis ([64ffff]10[-] Sek.). Standardangriff: Gegner × [64ffff]2[-]. Intervall [64ffff]2[-] Sek. → alle Verbündeten: Heilung [ffc800]65% × ANG[-], entfernt negative Effekte. kein kritischer Heileffekt möglich.",
+    "cooldown": "22",
+    "uses": "5",
+    "thumbnail": "heroes/Baudouin/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Verringert Alle Schaden, dass alle Verbündeten um 4% und erhöht ihre Heilungsrate um 6% für die Dauer von Skill nehmen."
+    },
+    "story": "- Himmel, dieses Buch ist langweilig.\nSagte Baudouin, als er das Buch schloss. Er bereitete sich darauf vor, seinen Kopf auf das Buch zu legen. In diesem Moment gab das Buch ein starkes, schimmerndes Licht ab und Baudouin war sofort sehr überrascht. Das leuchtende Buch blätterte die Seiten schnell um. Schließlich hörte das Umdrehen auf und aus dem scheinenden Licht erschien ein alter Mann, den Baudouin noch nie zuvor gesehen hatte. Baudouin beobachtete das ganze Ereignis mit einem geistesabwesendem Gesicht. \n- Du da! Ich kann nicht mehr nur zuschauen! Ich hatte große Hoffnungen für dich! Du bist mit solch einer großen heiligen Kraft gesegnet worden! Ich hatte Pläne für ... \n- Ähm, wer seid Ihr denn ...?\n – Was!? Du weißt nicht einmal, welches Buch du gelesen hast?! Dieses Buch, das dir Kraft gab?! Ich bin Genesis, die wahre eigene Erscheinung dieses Buches, das du von deinem Pflegevater geerbt hast!"
+  },
+  "splashart": "heroes/Baudouin/sa.png",
+  "costumes": "heroes/Baudouin/cos"
+}

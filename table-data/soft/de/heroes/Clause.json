@@ -1,0 +1,235 @@
+{
+  "id": "Clause",
+  "profile": {
+    "name": "Clause",
+    "title": "Ritter der Eisernen Verteidigung Clause",
+    "class": "Knight",
+    "position": "Front-700",
+    "attack_range": "1500",
+    "damage_type": "Physical",
+    "gender": "Männlich",
+    "age": "20",
+    "height": "195",
+    "race": "Menschen",
+    "constellation": "Asiphia, die Herrscherin",
+    "birth": {
+      "month": 10,
+      "day": 22,
+      "monthName": "Monat der Freundschaft"
+    },
+    "like": "Seine neue Familie",
+    "dislike": "Freunden Schaden zuzufügen",
+    "story": "Dieser aufrichtige und gerechte Mann ist einer der Ritter und Beschützer Orvels. Viele Leute halten ihn für einen verlässlichen Verteidiger Orvels, doch aufgrund seines mangelnden Interesses an Reichtum und Erfolg bekleidete er innerhalb des Ordens nie einen höheren Rang. Er wuchs gemeinsam mit Kasel und Frey im selben Waisenhaus auf und liebt sein Land als die Heimat jener, die ihm etwas bedeuten. Vor Kurzem meldete er sich freiwillig für die Expedition zur Untersuchung der Königsebenen.",
+    "thumbnail": "heroes/Clause/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Boden aufreißen",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Sprünge und verursacht [ffc800]428*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+271% des ANG[-] Körp. Schaden zu Feinden in Reichweite und fügt [fa96fa]Betäubung[-] für [64ffff]3 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/1.png"
+    },
+    "2": {
+      "name": "Schildhieb",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]263*(0.3*Skill-Level*Erweckungskoeffizient)+100% der Körp. VERT[-] Körp. Schaden zu Feinden innerhalb der Reichweite [64ffff]2 Mal[-], [fa96fa]knocking sie zurück[-] und verringert ihre ANG um [ff6464]29%[-] und ANG-GESCHW. um [ff6464]15%[-] für [64ffff]6 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/2.png"
+    },
+    "3": {
+      "name": "Wächterschild",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Für [64ffff]20 Sek[-], erhöht die Absolute Körp. VERT der [64ffff]4[-] Verbündeten mit den niedrigsten Körp. VERT um [64ff64]133*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+25% der Körp. VERT[-] und Körp. Blockchance um [64ff64]200[-] und verringert Körp. Schaden genommen um [64ff64]17%[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/3.png"
+    },
+    "4": {
+      "name": "Eid der Ritter",
+      "cost": null,
+      "cooldown": "4",
+      "description": "Fähigkeit · bei Einsatz → Anwender: garantierter physischer Block ([64ffff]5.2[-] Sek.). während der Wirkung · beim Blocken (Mindestabstand zwischen Auslösungen 4 Sek.) → Gegner vor dem Anwender: physischer Schaden [ffc800]88*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+55% × ANG[-], Angriff −[ff6464]5%[-] ([64ffff]8[-] Sek.). Angriff ↓: max. [64ffff]4[-] Stapel.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Clause/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht VERT Boost um [64ff64]10%[-].",
+      "III": "Erhöht VERT Boost um [64ff64]15%[-].",
+      "IV": "Erhöht VERT Boost um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Abklingzeit ist reduziert um 2 Sek.",
+          "thumbnail": "heroes/Clause/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana kostet erhöht um 2000, zieht aber nahegelegene Gegner zum Ziel.",
+          "thumbnail": "heroes/Clause/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Im Block ist Abklingzeit reduziert um 0.5 Sek.",
+          "thumbnail": "heroes/Clause/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Nach dem Rückschlag betäubt das Ziel für 1 Sek.",
+          "thumbnail": "heroes/Clause/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Erhöht Körp. VERT Boost um 50%.",
+          "thumbnail": "heroes/Clause/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Physical Block Chance zusätzlich erhöht um 300.",
+          "thumbnail": "heroes/Clause/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Auf Block, erhöht Alle VERT um 5%. Dieser Effekt stapelt sich bis zu 4 Mal.",
+          "thumbnail": "heroes/Clause/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Der Effekt Abklingzeit reduziert sich auf 3 Sek.",
+          "thumbnail": "heroes/Clause/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Körp. Blockchance +270",
+        "thumbnail": "heroes/Clause/perks/light.png"
+      },
+      "dark": {
+        "effect": "Zu Beginn jeder Schlacht, erhöht alle Verbündeten Max. TP um 11%. Dieser Effekt stapelt sich bis zu 5 Mal und kann nicht entfernt werden.",
+        "thumbnail": "heroes/Clause/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Wächterin, Exian",
+    "description": "Alle 3 praktische Anwendungen, erhöht Körp. VERT von 4Verbündete mit dem niedrigsten Körp. VERT um {0}% und ANG um {1}% für 15 Sek.",
+    "thumbnail": "heroes/Clause/uw.png",
+    "story": "Ein Set aus Schwert und Schild, graviert mit verschiedenen Runen und voller antiker Magie. Es heißt, diese legendären Gegenstände wurden vor Äonen von einem antiken Drachen namens Exian aus dessen eigenen Schuppen geschaffen. Das Schwert ist einer der königlichen Schätze von Orvel und wird nur dem ehrenhaftesten Ritter verliehen. Sein Führer soll als Verteidiger des Königreichs und des Volkes sowie als Beschützer des Lebens dienen.",
+    "value": {
+      "0": {
+        "0": "28",
+        "1": "34",
+        "2": "39",
+        "3": "45",
+        "4": "50",
+        "5": "56"
+      },
+      "1": {
+        "0": "9",
+        "1": "11",
+        "2": "13",
+        "3": "14",
+        "4": "16",
+        "5": "18"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Umhang der Gerechtigkeit",
+      "description": "[Boden aufreißen] verringert Abklingzeit um {0}% pro feindlichem Treffer und erhöht Betäubung Dauer um 1 Sek.",
+      "thumbnail": "heroes/Clause/ut/1.png",
+      "story": "Ein Zeremonialumhang, der nur für besondere Anlässe in Orvelia verwendet wird.\nEr wurde Clause verliehen, als er zum Ritter geschlagen wurde. Seitdem erinnert ihn der Umhang an seine frühen Vorsätze. Wann immer er aufgeben möchte, weil er zu erschöpft von all den Kämpfen ist, holt er den Umhang hervor, um nachzudenken. Der junge Kasel hat Clause oft dabei beobachtet und träumt seither davon, auch ein Ritter zu werden.",
+      "value": {
+        "0": {
+          "0": "5",
+          "1": "6",
+          "2": "7",
+          "3": "8",
+          "4": "9",
+          "5": "10"
+        }
+      }
+    },
+    "2": {
+      "name": "Feste Entschlossenheit",
+      "description": "[Schildhieb] verringert Alle VERT der getroffenen Gegner um {0}% und ihre Alle Krit. Widerstand um 70 für 6 Sek.",
+      "thumbnail": "heroes/Clause/ut/2.png",
+      "story": "Alter Holzschild des Ritters der Eisernen Mauer. \nEin kostbarer Schild, den Clause benutzte, als er mit seinem ersten Training begann. Seitdem hat er die Namen all seiner gefallenen Gefährten hineingraviert, um ihn an seine Entschlossenheit als Ritterwache zu erinnern. \nJedes Mal, wenn er mit seinem Schild Feinde von sich schiebt, hilft ihm die feste ritterliche Entschlossenheit, Kräfte jenseits seiner Grenzen freizusetzen.",
+      "value": {
+        "0": {
+          "0": "7.5",
+          "1": "9",
+          "2": "10.5",
+          "3": "12",
+          "4": "13.5",
+          "5": "15"
+        }
+      }
+    },
+    "3": {
+      "name": "Rune der Ritter",
+      "description": "[Wächterschild] entfernt negative Effekte von sich selbst und erhöht VERT erhöht um {0}%.",
+      "thumbnail": "heroes/Clause/ut/3.png",
+      "story": "Rune der Ritterwache von Orvel. Eine goldene Löwenrune, die Rittern verliehen wird, wenn sie der Ritterwache beitreten und ihren Eid leisten, dass sie das Königreich mit ihrem Leben verteidigen. \nDie Rune der Ritterwache verstärkt den eisernen Willen eines Ritters und dessen Treue und erhöht die Effektivität des „Wächterschilds“.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Fäustlinge",
+      "description": "[Eid der Ritter] stellt TP gleich {0}% der Max. TP wieder her und ändert den ANG-Reduktionseffekt in 10%.",
+      "thumbnail": "heroes/Clause/ut/4.png",
+      "story": "Ein Paar Handschuhe, das Clause besonders gerne hat.\nEr hat es von Kasel und Frey bekommen, als er in einem sehr kalten Winter zum Ritter ernannt wurde.\nSie haben die Handschuhe mit ihren Initialen bestickt.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Wächterin, Exian ([64ffff]18[-] Sek.). alle Verbündeten: physische Verteidigung +[64ff64]30%[-]. während der Wirkung · Standardangriff (Chance 20%) → Ziel: [fa96fa]Betäubung[-] ([64ffff]0.2[-] Sek.), alle Verteidigungswerte −[ff6464]3%[-] ([64ffff]5[-] Sek.). alle Verteidigungswerte ↓ · max. [64ffff]3[-] Stapel.",
+    "cooldown": "22",
+    "uses": "5",
+    "thumbnail": "heroes/Clause/sw.png",
+    "advancement": {
+      "1": "Verbündete mit der niedrigsten physischen Verteidigung × 4: erlittener physischer Schaden −[64ff64]23%[-].",
+      "2": "Standardangriff → alle Verteidigungswerte −[ff6464]5%[-] pro Stapel."
+    },
+    "story": "Exian war immer mitdabei und hat zugesehen. Der Zeitpunkt als Clause beschloss, zu beschützen und nicht in Verzweiflung zu verfallen, obwohl er so viel durchgemacht hatte, als er seine Familie verlor. Exian, der den Glauben und den Mut von ihm bewunderte, hat zusammen getrauert, war zusammen wütend und schaltete die max. Kraft in sich frei, als ob er sich mit der Seele von Clause verbunden hätte.\n‘Der Ritter des Schutzes, ich werde dich von jetzt an beschützen. Damit dein Glaube niemals gebrochen wird ...!‘.\nDie Kraft von Exian, die die uralte Magie und den Willen der Eisenmauer wachgerufen hat, wird immer bei dem unzerstörbaren Ritter liegen. Auch wenn der Weg nicht leicht sein sollte ..."
+  },
+  "splashart": "heroes/Clause/sa.png",
+  "costumes": "heroes/Clause/cos"
+}

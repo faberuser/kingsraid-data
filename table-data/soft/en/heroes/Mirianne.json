@@ -1,0 +1,235 @@
+{
+  "id": "Mirianne",
+  "profile": {
+    "name": "Mirianne",
+    "title": "Servant of Blue Mirianne",
+    "class": "Assassin",
+    "position": "Middle-500",
+    "attack_range": "6500",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "12 (Physical age: 18)",
+    "height": "162",
+    "race": "Half-Elf",
+    "constellation": "Asiphia the Empress",
+    "birth": {
+      "month": 10,
+      "day": 5,
+      "monthName": "Month of Friendship"
+    },
+    "like": "Sonia, and everyone at the orphanage",
+    "dislike": "Bugs with many legs",
+    "story": "She is Sonia's maid and sister-like friend from the orphanage. When her village of Humans and Elves was attacked by the Demons, she was the only survivor. Ricardo found her and took her into his orphanage. For some unknown reason, she experienced explosive growth phase at the age of 6. Her body now resembles that of an 18-year-old, but she still has the mind of a child. She is pure and devotional to a fault. Perhaps these traits are related to the loss of her childhood memories.",
+    "thumbnail": "heroes/Mirianne/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Target Lock On",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Attacks the enemy with the lowest M.DEF [64ffff]3 times[-], dealing [ffc800]209*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 132% of ATK[-] M.DMG and [fa96fa]stunning[-] them for [64ffff]0.6sec[-]. If the target is under [fa96fa][Target Lock On][-], deals additional [ffc800]126*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 79% of ATK[-] M.DMG. The final hit inflicts [fa96fa][Target Lock On][-] on the enemy for [64ffff]10sec[-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/1.png"
+    },
+    "2": {
+      "name": "Restrain and Protect",
+      "cost": "2",
+      "cooldown": "12",
+      "description": "Deals [ffc800]383*(0.7+(0.3*Skill Level*Awakening Coefficient))+242% × ATK[-] magic damage to the target and nearby enemies and [fa96fa]stuns[-] them for [64ffff]1.2[-] seconds. Then moves to the other ally who has dealt the most damage. The caster and that ally gain a [fa96fa]shield[-] that absorbs [ffc800]484*(0.7+(0.3*Skill Level*Awakening Coefficient))+306% × ATK[-] damage for [64ffff]6[-] seconds and increases crowd control resistance by [64ff64]60%[-]. This effect does not activate if there are no allies.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/2.png"
+    },
+    "3": {
+      "name": "Assassination",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "Moves to the enemy with the lowest current HP, dealing [ffc800]1092*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 692% of ATK[-] M.DMG, then returns to the farthest ally. If the target is not a Hero, deals additional [ffc800]1638*(0.7+(0.3*Skill Level*Awakening Coefficient)) + 1038% of ATK[-] M.DMG. If the target is killed by this skill or is a Boss, uses [fa96fa][Check & Guard][-].\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/3.png"
+    },
+    "4": {
+      "name": "Target Eliminated",
+      "cost": null,
+      "cooldown": null,
+      "description": "If there is an enemy under [fa96fa][Target Lock On][-], increases Absolute ATK by [64ff64]245*(0.7+(0.3*Skill Level*Awakening Coefficient))[-], and all Skills prioritize enemies under [fa96fa][Target Lock On][-]. When an enemy under [fa96fa][Target Lock On][-] dies, inflicts another enemy with the lowest M.DEF with [fa96fa][Target Lock On][-] for [64ffff]10 sec[-].\n\n[fa96fa][Target Lock On]:[-] Increases M.DMG taken by [ff6464]20%[-]. This effect cannot be dispelled.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Mirianne/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DMG and Shield are increased by [64ff64]10[-] %.",
+      "III": "DMG and Shield are increased by [64ff64]15[-] %.",
+      "IV": "DMG and Shield are increased by [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "ATK boost is increased by [64ff64]10[-] %.",
+      "III": "ATK boost is increased by [64ff64]15[-] %.",
+      "IV": "ATK boost is increased by [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "When there is 1 enemy, DMG is boosted by 80%.",
+          "thumbnail": "heroes/Mirianne/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Stun duration is increased by 1 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Gain CC immunity while using said skill.",
+          "thumbnail": "heroes/Mirianne/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Stun duration is increased by 2 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Dispels target's positive effects and inflicts Stun for 1 sec.",
+          "thumbnail": "heroes/Mirianne/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "DMG is increased by 50%.",
+          "thumbnail": "heroes/Mirianne/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "When there is an enemy affected by 'Target Lock On', Crit Chance is increased by 300.",
+          "thumbnail": "heroes/Mirianne/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "When there is an enemy affected by 'Target Lock On', DMG taken is reduced by 12%.",
+          "thumbnail": "heroes/Mirianne/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit DMG +22%",
+        "thumbnail": "heroes/Mirianne/perks/light.png"
+      },
+      "dark": {
+        "effect": "Upon killing an enemy, reduces the Cooldown of all own Skills by 25% and recovers 416 Mana.",
+        "thumbnail": "heroes/Mirianne/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Endless Acceleration, Riventina",
+    "description": "When attacking an enemy affected by 'Target Lock On', deals additional Magic DMG equal to {0}% of ATK and increases ATK SPD by 1%. ATK SPD stacks up to {1} times, and this effect can only trigger once every 1 sec.",
+    "thumbnail": "heroes/Mirianne/uw.png",
+    "story": "A magic gear created by Sonia, the Archmage of Blue. It is enchanted with magic that allows it to reach incredible speeds. It is also enchanted with a special spell that always guides it back to its owner after it's thrown. It is the best gift Sonia could give to Mirianne, who is both a family and a friend to her. In other words, it's a unique expression of love reserved only for Mirianne.",
+    "value": {
+      "0": {
+        "0": "302",
+        "1": "363",
+        "2": "423",
+        "3": "484",
+        "4": "544",
+        "5": "605"
+      },
+      "1": {
+        "0": "20",
+        "1": "24",
+        "2": "28",
+        "3": "32",
+        "4": "36",
+        "5": "40"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Proof of Endeavor",
+      "description": "[Target Lock On] Increases DMG by {0}% and reduces the target’s M.Crit Resist by 160 for 10 sec.",
+      "thumbnail": "heroes/Mirianne/ut/1.png",
+      "story": "A throwing dagger made by Ricardo that Mirianne used for practice.\nMirianne was the only survivor of a village where elves and humans lived together. When Ricardo took her to the orphanage, he feared that she might close her heart after realizing that she was different from the others in the town. Sonia, who was visiting Orvelia, would be the one to allay his worries. He asked Sonia to look after the little girl and gave her this training dagger to prepare her for the journey.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Gemini Ring of Instant Teleportation",
+      "description": "[Restrain and Protect] Reduces Mana Cost by 1000, and on Critical Hit, recovers {0} Mana.",
+      "thumbnail": "heroes/Mirianne/ut/2.png",
+      "story": "Ring that Mirianne purchased at the 'Amazing Magic Toy Shop' in Orvel. She engraved Sonia's and her name in the ring. The two make a set, and it allows each other to teleport to the location of the other once a day. Though, Sonia doesn't use it since it's troublesome...\nIt may be a toy, but Mirianne is happy that there's one more way for her to protect Sonia.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    },
+    "3": {
+      "name": "Magic Powder of Lightning",
+      "description": "[Assassination] Increases DMG by 50%, and on Critical Hit, increases own ATK by {0}% for 14 sec.",
+      "thumbnail": "heroes/Mirianne/ut/3.png",
+      "story": "A collection of beautiful matter that is sprayed in Sonia's crystal ball like stars. Mirianne collected it to pull a prank, but it's so powerful that it's being used as a tool for assassination.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "4": {
+      "name": "Birth of Miracle",
+      "description": "[Target Eliminated] Increases ATK Boost by 50%, and every 5 sec, stuns enemies under 'Target Lock On' for {0} sec.",
+      "thumbnail": "heroes/Mirianne/ut/4.png",
+      "story": "A leaf necklace Mirianne's mother made to celebrate her birth.\nHer mother, praying that her beloved daughter would grow up in the town of Ella without harm, stuck an Elven jewel of luck into the wooden pendant.\nHowever, destiny had other plans, as Ella was invaded by demonic creatures. She died, leaving all that is left in her into Mirianne's necklace.\nIt protected Mirianne until Ricardo found her, and the necklace crumbled into dust after serving its purpose.\nRicardo pitied Mirianne, the lone survivor of Ella.\nA few years later, he asked Loman to make a similar necklace and gave it to Mirianne.",
+      "value": {
+        "0": {
+          "0": "0.75",
+          "1": "0.9",
+          "2": "1.05",
+          "3": "1.2",
+          "4": "1.35",
+          "5": "1.5"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up upon using Skills [64ff64]5[-] times.",
+    "description": "Summons the soul of Endless Acceleration, Riventina, and deploys [Lightning Sword Formation] for 10 seconds. Deals magic damage equal to 392% of attack to the enemy with the lowest magic defense. Applies [Target Lock On] for the same duration, increasing the target's magic damage taken by 18%.\n\nEvery 3 seconds, [Lightning Sword Formation] deals magic damage equal to 392% of attack to the enemy with the lowest magic defense and stuns it for 0.2 seconds.",
+    "cooldown": "23",
+    "uses": "6",
+    "thumbnail": "heroes/Mirianne/sw.png",
+    "advancement": {
+      "1": "During the effect, Mirianne gains 72% critical damage and 300 accuracy.",
+      "2": "For the duration, increases [Assassination] DMG by 50%."
+    },
+    "story": "A magical weapon Sonia crafted for Mirianne, Riventina.\nWhen Sonia infused the power of lightning into Riventina, Baikal within Sonia also infused part of itself into the new weapon.\n\nMirianne learned, experienced, and felt many aspects of life as time passed by, and the shard of lightning within Mirianne’s dagger grew with her.\nThe shard would shift its shape to project Mirianne’s emotion, experience, and her way of life.\n\nThe shard stayed with her, and watched over her whenever she went on an adventure to bring back her lost memory, whenever she suffered from nightmares and spent the night without getting any sleep, and whenever she concealed her tears with laughter.\n\nThe shard of lightning watched her journey unfold, and stayed by her side, waiting for the day it will become a strong power of lightning, powerful enough to protect Mirianne..."
+  },
+  "splashart": "heroes/Mirianne/sa.png",
+  "costumes": "heroes/Mirianne/cos"
+}

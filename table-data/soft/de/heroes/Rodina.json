@@ -1,0 +1,235 @@
+{
+  "id": "Rodina",
+  "profile": {
+    "name": "Rodina",
+    "title": "Schneesturm-Scharfschützin Rodina",
+    "class": "Mechanic",
+    "position": "Back-400",
+    "attack_range": "2200",
+    "damage_type": "Physical",
+    "gender": "Weiblich",
+    "age": "15",
+    "height": "146",
+    "race": "Menschen",
+    "constellation": "Hexipolia, der Wanderer",
+    "birth": {
+      "month": 12,
+      "day": 14,
+      "monthName": "Monat der Geduld"
+    },
+    "like": "Bären; Eisbären; Grizzlybären; kleine Bären; große Bären",
+    "dislike": "Jene, die das Leben nicht wertschätzen",
+    "story": "Die beste Scharfschützin des Kaiserreichs und eine große Bärenliebhaberin. Sie mag sie so sehr, dass sie stets Bärenohren nachempfundene Accessoires auf ihrem Hut trägt. Gelegentlich jagt sie Tiger, doch einen Bären würde sie niemals schießen. Obwohl ihre Schießkunst perfekt für Attentate geeignet wäre, schwor sie, diese niemals unrechtmäßig einzusetzen. Stattdessen nützt sie sie, um Andere zu beschützen. Momentan lebt sie mit Pavel im Windland-Schneegebirge, als seine persönliche, vom Kaiserreich bestellte Wache.",
+    "thumbnail": "heroes/Rodina/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Durchdringender Schuss",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "zielen → Schuss vorbereiten. erneuter Einsatz oder Vorbereitung abgeschlossen → Gegner auf einer geraden Linie: physischer Schaden [ffc800]619*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+392% × ANG[-]. Wirkzeit ↑ → Schaden +[64ff64]150%[-] max.. voll aufgeladen → [fa96fa]Niederschlag[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/1.png"
+    },
+    "2": {
+      "name": "Ziel Anvisieren",
+      "cost": "1",
+      "cooldown": "8",
+      "description": "Dauer [64ffff]13[-] Sek. → Anwender: fester Angriff +[64ff64]150*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))[-], Gegner: [fa96fa][Zielerfassung][-].\n\n[fa96fa][Zielerfassung][-] · Rodina: bevorzugtes Angriffsziel. Standardangriff + Zusatzschaden der einzigartigen Waffe → Ziel: Schaden +[64ff64]100%[-]. [Durchdringender Schuss], [Fokus-Feuer], [Schnellfeuer] → Ziel: Grundschaden und Angriffsskalierung +[64ff64]100%[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/2.png"
+    },
+    "3": {
+      "name": "Fokus-Feuer",
+      "cost": "4",
+      "cooldown": "13",
+      "description": "zufälliger Gegner: Treffer [64ffff]10[-], physischer Schaden [ffc800]323*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+204% × ANG[-] pro Treffer. pro Treffer: Schaden +[64ff64]10%[-], Angriffsgeschwindigkeit +[64ff64]10%[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/3.png"
+    },
+    "4": {
+      "name": "Schnellfeuer",
+      "cost": null,
+      "cooldown": "10",
+      "description": "Intervall [64ffff]10[-] Sek. → Treffer [64ffff]2[-], physischer Schaden [ffc800]1035*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+656% × ANG[-] pro Treffer.\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Kritische Schäden dieser Fertigkeit erhöht um [64ff64]80%[-]."
+    },
+    "2": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Erhöht Krit. Schaden um [64ff64]60%[-] für die Dauer von Skill."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Krit. Schaden um [64ff64]80%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Kritische Schäden dieser Fertigkeit erhöht um [64ff64]80%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana kostete erhöht um 1000, aber Schadensskalierung mit Wirkzeit erhöht bis 450%.",
+          "thumbnail": "heroes/Rodina/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Immune to status Beschwerden während des Wirkens.",
+          "thumbnail": "heroes/Rodina/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Während der Dauer wird ANG-GESCHW. erhöht um 15%.",
+          "thumbnail": "heroes/Rodina/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Rodina/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000, und die Anzahl der Ziele erhöht um 1.",
+          "thumbnail": "heroes/Rodina/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 1000, und Effekt erhöhen auf Angriff erhöht um 100%.",
+          "thumbnail": "heroes/Rodina/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Wenn es nur 1 Gegner gibt, wird der Schaden um 80% erhöht.",
+          "thumbnail": "heroes/Rodina/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Stuns beschädigte Gegner für 1.2 Sek.",
+          "thumbnail": "heroes/Rodina/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Chance +110",
+        "thumbnail": "heroes/Rodina/perks/light.png"
+      },
+      "dark": {
+        "effect": "Erhöht ANG um 20% für 10 Sekunden und Sets 3 zufällige Feinde als Rodina Ziel zu Beginn jeder Schlacht.",
+        "thumbnail": "heroes/Rodina/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Rodina Spezial Gewehr Mod.0",
+    "description": "bei Treffer → Ziel: zusätzlich physischer Schaden ({0}% × Angriff), Rückstoß. Zielerfassung → Ziel: Schaden × 2. anschließend → Anwender: Genauigkeit +{1} (9 Sek.), max. 3 Stapel. Mindestabstand zwischen Auslösungen: 4 Sek.",
+    "thumbnail": "heroes/Rodina/uw.png",
+    "story": "Der Inbegriff hochentwickelter kaiserlicher Technologie. Dieses Gewehr benötigt übermenschliche Präzision und kann nicht von einer normalen Person genutzt werden. Es wurde verzaubert, um dem Schützen eine Sicht über schier unmögliche Distanzen zu gewähren. Doch selbst das größte Zielfernrohr ist nutzlos, wenn es von jemandem benutzt wird, der nicht damit zielen kann. Die Leistung des Gewehrs hängt also stark von den Fähigkeiten seiner Benutzer ab. Rodina, allerdings, ist mit ihrer enormen Sehkraft und ihrer Genauigkeit eine angemessene Besitzerin des Gewehrs. Sie ging noch einen Schritt weiter, passte es nach ihren Vorstellungen an und nannte es „Rodina Spezial“.",
+    "value": {
+      "0": {
+        "0": "187",
+        "1": "225",
+        "2": "262",
+        "3": "300",
+        "4": "337",
+        "5": "375"
+      },
+      "1": {
+        "0": "38",
+        "1": "46",
+        "2": "53",
+        "3": "61",
+        "4": "68",
+        "5": "76"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Stoßdämpfender Spezialschutz",
+      "description": "[Durchdringender Schuss] · beim Wirken: Angriffsgeschwindigkeit +80%. bei kritischem Treffer → Anwender: Angriff +{0}% (20 Sek.). Angriff ↑ · max. 2 Stapel.",
+      "thumbnail": "heroes/Rodina/ut/1.png",
+      "story": "Ein spezieller Schulterschutz, den Fluss nur schwer für die zierliche Rodina finden konnte.\nEr wurde aus dem Leder schwarzer Larven hergestellt und ist sehr hart und widerstandsfähig. Er gehört zu Rodinas Lieblingsgegenständen, da er ideal dafür geeignet ist, den Rückstoß abzufangen.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Kristallene Unterstützung",
+      "description": "[Ziel Anvisieren] Wenn das Ziel von Rodina stirbt, wechselt es zu einem zufälligen Feind und erhöht besitzt ANG um {0}% für 10 Sek.",
+      "thumbnail": "heroes/Rodina/ut/2.png",
+      "story": "Ein Scharfschützengewehr, das von Pavel so angefertigt wurde, dass es zu Rodinas kleinem Körper passt.\nEs ist aus Kristallen hergestellt, ist also sehr hart und stabil. So ist es in der Lage, auf jedes Ziel zu schießen.",
+      "value": {
+        "0": {
+          "0": "20",
+          "1": "24",
+          "2": "28",
+          "3": "32",
+          "4": "36",
+          "5": "40"
+        }
+      }
+    },
+    "3": {
+      "name": "Spezielles Sperrfeuer VII",
+      "description": "[Fokus-Feuer] Erhöht Schaden um {0}%, und die letzten 2 Schüsse verursachen VERT-ignoring Schaden.",
+      "thumbnail": "heroes/Rodina/ut/3.png",
+      "story": "Ein Sperrfeuer, für das der legendäre Schmied des Kaiserreiches beauftragt wurde. Es enthält Schießpulver aus dem robusten Ei eines Pitta und dem Kieferknochen einer Drachenschildkröte. Es wurde klein gefertigt, so dass Rodina es leicht benutzen kann, aber sie besitzt die Kraft, alles zu zerstören.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Gewehr-Enzyklopädie",
+      "description": "[Schnellfeuer] Ändert die Anzahl der Ziele in 2 und verringert des Ziels P.Crit Resist um {0} für 10 Sek.",
+      "thumbnail": "heroes/Rodina/ut/4.png",
+      "story": "Ein Magazin für Schusswaffenfanatiker im Kaiserreich.\nEs wird regelmäßig von Magos Le'Flamme herausgegeben und enthält verschiedenste Informationen über die neusten Gewehre und Waffen.\nRodina besitzt jede Ausgabe und zweifelt niemals an den Inhalten des Magazins, da es von der Leiterin Valance herausgegeben wird, in die er verliebt ist.",
+      "value": {
+        "0": {
+          "0": "167",
+          "1": "200",
+          "2": "234",
+          "3": "267",
+          "4": "301",
+          "5": "334"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]22[-] Sek.",
+    "description": "Seelenbeschwörung: Rodina Spezial Gewehr Mod.0 (10 Sek.). Anwender: kritischer Schaden +51%. Intervall 2 Sek. → Ziel: physischer Schaden (146% × Angriff), Betäubung (0.7 Sek.). Zielerfassung → Ziel: Schaden +50%. gegen Bosse: (Schaden, Betäubung Dauer) × 2.",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Rodina/sw.png",
+    "advancement": {
+      "1": "Erhöht Schaden um 41%.",
+      "2": "Seele: Zusatzschaden 11%. Anwender: immun gegen Kontrolleffekte (1.1 Sek.)."
+    },
+    "story": "Das zarteste Gewehr, Mod.0. im Kaiserreich. Rodina handhabte dieses Gewehr perfekt und bewies ihre Fähigkeit als beste Scharfschützein. Aber auch sie kann nicht bei jedem Schuss Erfolg haben. Denn Schießen ist nichts, was gelingen würde, wenn ein guter Scharfschütze eine gute Waffe hätte. Der Erfolg des Schießens hängt von der natürlichen und körperlichen Verfassung ab. Es gibt viele Dinge, die nicht kontrolliert werden können und auch Glück brauchen. Aber Rodina hat nie aufgegeben. Sie entschloss sich zu trainieren, um Dinge zu kontrollieren, die sie kontrollieren kann. Am Schneeberg kann der Scharfschütze die Konzentration üben. Beim Schnee und Nebel kann der Mensch nicht klar sehen und der Versuch, auf das sich bewegende Ding zu schießen, erfordert eine extreme Konzentration von den Scharfschützen. Rodina, die ihren Zweck sieht, hat sich ständig weitergebildet. Eines Tages fühlte sich Rodina komisch. Bei all der Müdigkeit konnte sie das Ziel klar sehen. Als sie instinktiv abdrückte, sah sie. Es gab einen Zielpunkt vor dem Ziel, den sie noch nie gesehen hat. Es war das Gewehrgeschenk für den Besitzer, dem das harte Training gelingt."
+  },
+  "splashart": "heroes/Rodina/sa.png",
+  "costumes": "heroes/Rodina/cos"
+}

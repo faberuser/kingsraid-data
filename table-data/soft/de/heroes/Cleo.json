@@ -1,0 +1,243 @@
+{
+  "id": "Cleo",
+  "profile": {
+    "name": "Cleo",
+    "title": "Zauberin des Fegefeuers Cleo",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "300",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "17",
+    "height": "156",
+    "race": "Menschen",
+    "constellation": "Kandala, der Eroberer",
+    "birth": {
+      "month": 8,
+      "day": 1,
+      "monthName": "Monat der Lebenskraft"
+    },
+    "like": "Lagerfeuer; Kissen (?)",
+    "dislike": "Maschinen",
+    "story": "Cleos früheste Erinnerung beginnt im Turm der Weisen. Sie wurde von Dominics, dem Urweisen aufgezogen und ist gleichermaßen geniale Zauberin wie Unruhestifterin. Die Tatsache, dass sie ihre eigenen Kräfte nicht zu kontrollieren vermag, verursachte oftmals Probleme, darunter die teilweise Zerstörung des Roten Turms, ihrer eigenen Wohnstätte. Ihre scheinbare Immunität gegenüber dem Zorn des Urweisen sorgte aber dafür, dass sie von ihren Gleichaltrigen ausgegrenzt wurde. Obwohl sie dadurch selbstsüchtig und leichtfertig wurde, ist sie tief im Inneren immer noch ein gutherziges Mädchen, das sich davor fürchtet, von allen allein gelassen zu werden.",
+    "thumbnail": "heroes/Cleo/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Feuernadel",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Fügt einem zufälligen Gegner [64ffff]5-mal[-] [ffc800]110*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+69% des ANG[-] magischen Schaden zu. Der letzte Treffer [fa96fa]betäubt[-] das Ziel für [64ffff]1 Sek.[-].\nKritische Treffer stellen [64ff64]100[-] Mana wieder her. Gegner, die keine Helden sind, erleiden pro Stapel [fa96fa][Glut][-] zusätzlich [ffc800]11.2% des ANG[-] magischen Schaden.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/1.png"
+    },
+    "2": {
+      "name": "Feuerball",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Gegner im Wirkungsbereich: magischer Schaden [ffc800]597*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+378% × ANG[-], [fa96fa]Betäubung[-] ([64ffff]1.5[-] Sek.). Gegner außer Helden: magischer Schaden [ffc800]1113*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+705% × ANG[-] + ([ffc800]57% × ANG[-] pro Stapel [fa96fa][Glut][-]).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/2.png"
+    },
+    "3": {
+      "name": "Feuerregen",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800]207*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+131% des ANG[-] Mag. Schaden Für alle Feinde [64ffff]5 Mal[-]Dieser Angriff verursacht [64ff64]121%[-] erhöht Krit. Schaden. Gegner, die keine Helden sind zusätzliche Mag. Schaden gleich [ffc800]10% des ANG[-] pro Person [fa96fa][Glut][-] Stapel.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/3.png"
+    },
+    "4": {
+      "name": "Flammen-Diffusion",
+      "cost": null,
+      "cooldown": null,
+      "description": "Treffer mit aktiven Fertigkeiten belegen das Ziel mit einem Stapel [fa96fa][Glut][-]. Ein Angriff auf einen Gegner mit mindestens 10 Stapeln [fa96fa][Glut][-] stellt [64ff64]50[-] Mana wieder her.\n\n[fa96fa][Glut][-]: Verursacht [64ffff]20 Sek.[-] lang alle [64ffff]1 Sek.[-] [ffc800]49*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+30.8% des ANG[-] magischen Schaden. Bis zu [64ffff]10-mal[-] stapelbar.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Cleo/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Wenn es 5 oder mehr Feinde gibt, wird der Schaden reduziert um 50%, aber alle Feinde werden angegriffen.",
+          "thumbnail": "heroes/Cleo/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Mana kostete erhöht um 1000, beschädigte jedoch erhöht um 100%.",
+          "thumbnail": "heroes/Cleo/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Wenn Sie einen Gegner mit 10 oder mehr [Glut]-Stacks treffen, hat erhöht des Ziels Mag. Schaden um 20% für 5 Sek genommen.",
+          "thumbnail": "heroes/Cleo/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Abklingzeit ist um 10% pro feindlichem Treffer reduziert.",
+          "thumbnail": "heroes/Cleo/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Cleo/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Gegner ≥ 5 → Manakosten −2000 (10.5 Sek.). Mindestabstand zwischen Auslösungen: 10 Sek.",
+          "thumbnail": "heroes/Cleo/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Jede [Glut] Stapel erhöht das Ziel Mag. Schaden genommen um 1%.",
+          "thumbnail": "heroes/Cleo/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Jedes 10 Sek betäubt Gegner mit [Glut] für 1 Sek. Wenn das Ziel 10 oder mehr [Glut]-Stacks hat, betäuben Sie stattdessen 1.5 Sek.",
+          "thumbnail": "heroes/Cleo/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Chance +110",
+        "thumbnail": "heroes/Cleo/perks/light.png"
+      },
+      "dark": {
+        "effect": "Gilt 1 Stapel von [Glut] auf alle Gegner, die keine Helden sind jedes 1 Sek und verursacht zusätzlichen Mag. Schaden gleich 4.7% des ANG pro [Glut] Stapel.",
+        "thumbnail": "heroes/Cleo/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Urflamme, Flenos",
+    "description": "Erhöht Krit. Chance um {0}, Krit. Schaden um {1}% und die maximale Anzahl von [Glut]-Stacks um {2}.",
+    "thumbnail": "heroes/Cleo/uw.png",
+    "story": "Die Essenz der ersten Flamme der Welt. Der Feuerlord schenkte diesen schönen Edelstein einem Menschen, der einen Vertrag mit ihm geschlossen hatte. Im Laufe der Zeitalter gelangte er in die Hände eines Erzmagiers, der ihn zum Kern seines Stabes machte. Später gab der Erzmagier diesen Stab an seinen geschätzten Schüler weiter.",
+    "value": {
+      "0": {
+        "0": "42",
+        "1": "50",
+        "2": "59",
+        "3": "67",
+        "4": "76",
+        "5": "84"
+      },
+      "1": {
+        "0": "10",
+        "1": "12",
+        "2": "14",
+        "3": "16",
+        "4": "18",
+        "5": "20"
+      },
+      "2": {
+        "0": "3",
+        "1": "4",
+        "2": "4",
+        "3": "5",
+        "4": "5",
+        "5": "6"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Phönix Laterne",
+      "description": "[Feuernadel] Auf einem Kritischer Treffer verhindert, dass das Ziel positive Effekte für 1 Sek und verringert des Ziels Mana um {0} erhält. Der Mana-Reduktionseffekt wird gegenüber Heroes verdoppelt.",
+      "thumbnail": "heroes/Cleo/ut/1.png",
+      "story": "Eine magische Laterne vom Turm des Weisen.\nDer ewig brennende Phönix, die erste Flamme des Turms des Weisen, ist darin eingeschlossen. Dominics kümmert sich sorgfältig um ihn, da die Phönixe vom Aussterben bedroht sind. Aber Cleo benutzt ihn einfach für ihren Feuernadel-Zauber, ohne Rücksicht auf die Bedenken ihres Lehrers zu nehmen.",
+      "value": {
+        "0": {
+          "0": "50",
+          "1": "60",
+          "2": "70",
+          "3": "80",
+          "4": "90",
+          "5": "100"
+        }
+      }
+    },
+    "2": {
+      "name": "Flamels Elixier",
+      "description": "[Feuerball] Erhöht Schaden um {0}% und erhöht Betäubung Dauer um 1.25 Sek.",
+      "thumbnail": "heroes/Cleo/ut/2.png",
+      "story": "Ein Elixier, das der Alchemist Flamel herstellte, indem er Flammenessenz kondensierte.\nFlamels Flammen hören nie auf zu brennen. Jeder Zauberer lobt ihn für seine Flammen und die von ihm aus den Salamandern des Dragia-Vulkans geschaffene Flammenessenz maximiert den Effekt des Feuerballs.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Schriftrolle der Sengenden Hölle",
+      "description": "[Feuerregen] Erhöht den Schaden um {0}%. Ein kritischer Treffer gegen einen Gegner mit mindestens 5 Stapeln Glut verringert die verbleibende Abklingzeit um 3%.",
+      "thumbnail": "heroes/Cleo/ut/3.png",
+      "story": "Eine Schriftrolle, geschrieben von einer Zauberin, die als die Göttin des Feuers bekannt war. Eine Schriftrolle, die von Vesta, der größten Feuerzauberin von Orvelia hinterlassen wurde, als sie sich im Turm der Weisen aufhielt. Sie ist sehr mächtig, benötigt aber auch eine große Menge an Mana. Cleo nahm die Schriftrolle der Sengenden Hölle, die als verbotene Schriftrolle galt, aus dem Turm der Weisen. Jetzt benutzt sie sie, um damit ihren Feuerregen zu verstärken.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Einführung in die Zauber der Roten Hexe",
+      "description": "[Flammen-Diffusion] Erhöht Ember Schaden um {0}% und macht Ember nicht zerstreut werden.",
+      "thumbnail": "heroes/Cleo/ut/4.png",
+      "story": "Ein Fachbuch über den Gebrauch von Feuermagie für Rote Hexen.\nObwohl es unter den meisten Zauberern verpönt ist, weil seine zerstörerischen Zauber den Verstand des Zaubernden verderben können, verbreitet es sich im ganzen Kaiserreich.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]6[-] Mal verwenden.",
+    "description": "Beschwört die Seele des Urflamme, Flenos, verursacht dabei [64ff64]148% des ANG[-] + [fa96fa][Glut][-] Stapel × [ffc800]11.9% des ANG[-] Mag. Schaden bis [64ffff]5[-] Feinde. Wenn diese Fertigkeit verursacht Schaden, erhöht VERT-Durchdringung um [64ff64]33[-] für [64ffff]60[-] Sek Dieser Effekt stapelt sich bis zu [64ffff]20[-] Mal.",
+    "cooldown": "22",
+    "uses": "7",
+    "thumbnail": "heroes/Cleo/sw.png",
+    "advancement": {
+      "1": "Erhöht Schaden um 111%.",
+      "2": "Zusätzlich erhöht ANG um 2% pro Stapel."
+    },
+    "story": "Die Flamme in Flenos ist arrogant. Cleo könnte es aushalten, weil sie tolerant gegenüber Flammen ist, aber dann war das Risiko zu groß, dass sie ihr wehtun wird. Cleo gab vor, nichts davon zu wissen, obwohl sie es wusste.Sie erhoffte sich, dass sie eines Tages selbstständig die Flamme entzünden und nicht mehr so viel Angst davor haben wird.\nAber als sie mit der Realität konfrontiert wurde, begann Cleo demütig auf die innere Flamme zu schauen. Sie wollte die wilde Flamme akzeptieren, die sie gedankenlos führte. In diesem Moment erschien ihr Flenos. Als wäre es von ihrem Willen beeindruckt worden, als das Erscheinen der sehnsüchtigen Gestalt."
+  },
+  "splashart": "heroes/Cleo/sa.png",
+  "costumes": "heroes/Cleo/cos"
+}

@@ -1,0 +1,235 @@
+{
+  "id": "Priscilla",
+  "profile": {
+    "name": "Priscilla",
+    "title": "Prescilla, Servante d'Acier",
+    "class": "Warrior",
+    "position": "Front-600",
+    "attack_range": "4400",
+    "damage_type": "Physical",
+    "gender": "Femme",
+    "age": "27",
+    "height": "168",
+    "race": "Humain",
+    "constellation": "Mertis la Protectrice",
+    "birth": {
+      "month": 1,
+      "day": 15,
+      "monthName": "Mois de la Protection"
+    },
+    "like": "La fraternité d'armes, sa dame, de beaux costumes pour sa dame",
+    "dislike": "Le désordre, l'injustice",
+    "story": "Un ancien officier des forces armées d'Orvelia. Après avoir échoué à dévoiler la corruption des chefs militaires, elle fut dégradée. Pour mieux cacher leurs magouilles, les chefs militaires envoient constamment des assassins pour l'éliminer. Son combat interminable et solitaire commençait à lui peser, physiquement comme mentalement. Un jour, la famille aristocratique Daphnel lui proposa sa protection en échange de ses services. Elle accepta et travaille depuis comme servante d'Aisha dans la Tour des Sages. Depuis ce jour, elle mène son travail fidèlement et envoie tous ses salaires à un destinataire inconnu.",
+    "thumbnail": "heroes/Priscilla/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Frappe Vitale",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Inflige [ffc800]504*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 319% de l'ATQ[-] DEG P aux ennemis dans une zone frontale et les étourdit pour [64ffff]1[-]sec Cette attaque est garantie à Crit.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/1.png"
+    },
+    "2": {
+      "name": "Coordination",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Dissipe les effets négatifs de [64ffff]soi-même[-] et de [64ffff]3 alliés[-] ayant l’ATQ la plus élevée, et accorde [fa96fa][Assaut][-] pendant [64ffff]10[-] sec.\n\n[fa96fa][Assaut][-]: Augmente l’ATQ absolue de [64ff64]10%[-] de l’ATQ de Priscilla + [64ff64]55*(0.7+(0.3*Niveau de compétence*Coefficient d’éveil))[-].\n\n[ffc800]Coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/2.png"
+    },
+    "3": {
+      "name": "Danse Tournoyante",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Inflige [ffc800]1981*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil)) + 1256% de l'ATQ[-] DEG P aux ennemis dans une zone circulaire et les tire vers soi-même. Si [fa96fa][Assaut][-], augmente DEG P reçus de [ff6464]40[-]% pour [64ffff]10[-]sec.\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/3.png"
+    },
+    "4": {
+      "name": "Maîtrise des Armes",
+      "cost": null,
+      "cooldown": null,
+      "description": "Augmente Absolue ATQ de [64ff64]192*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))[-] et Pénétration DEF de [64ff64]160[-].\n\n[ffc800]Coefficient d'éveil([-]★1Z ~Z 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Priscilla/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "ATQ boost est augmenté de [64ff64]10[-] %.",
+      "III": "ATQ boost est augmenté de [64ff64]15[-] %.",
+      "IV": "ATQ boost est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "ATQ boost est augmenté de [64ff64]10[-] %.",
+      "III": "ATQ boost est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG Crit est augmenté de [64ff64]16[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Modifie la durée de Étourdissement en 1.8 sec.",
+          "thumbnail": "heroes/Priscilla/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "L'effet Coup critique garanti est supprimé, mais DEG Crit est augmenté de 150%.",
+          "thumbnail": "heroes/Priscilla/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Augmente PM Coût de 1000, mais augmente durée de 5 sec.",
+          "thumbnail": "heroes/Priscilla/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Dans [fa96fa][Assaut][-], sur Attaque automatique, augmente la cible est DEG P reçus de 25% pour 5 sec.",
+          "thumbnail": "heroes/Priscilla/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Sur un Coup critique, temps de recharge est réduit de 10%.",
+          "thumbnail": "heroes/Priscilla/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Lorsqu'il n'y a que l'ennemi 1, endommagez augmente de 80%.",
+          "thumbnail": "heroes/Priscilla/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Augmentation de la quantité d'attaque est augmenté de 40%.",
+          "thumbnail": "heroes/Priscilla/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Crit est augmenté de 250.",
+          "thumbnail": "heroes/Priscilla/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / ATQ +14%",
+        "thumbnail": "heroes/Priscilla/perks/light.png"
+      },
+      "dark": {
+        "effect": "tous les alliés: attaque +(5% × Priscilla attaque), défense physique +(5% × Priscilla défense physique).",
+        "thumbnail": "heroes/Priscilla/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Excilius, la Danse tumultueuse",
+    "description": "compétence 1 ou compétence 3 · à chaque coup au but → par cible touchée × 1: temps de recharge restant −{0} s, lanceur: vitesse d’attaque +{1}% (5 s). vitesse d’attaque bonus: max. 10 cumuls.",
+    "thumbnail": "heroes/Priscilla/uw.png",
+    "story": "Durant sa carrière militaire, Priscilla terrassa d'innombrables ennemis à l'aide de sa hallebarde. Si l'arme a été négligée une fois sa propriétaire à la retraite, elle fut par la suite ressuscitée sous le nom d'Exilius. Cette amélioration survint à l'occasion d'une commande reçue par Annette visant à créer Mahitra pour Aisha. Cette nouvelle arme tranchante comme une lame de rasoir et incroyablement résistante possède même le pouvoir d'attirer ses ennemis. Ceux qui ont eu l'occasion de voir Priscilla en action affirment qu'ils ont eu l'impression de regarder une irrésistible tempête se déchaîner.",
+    "value": {
+      "0": {
+        "0": "1",
+        "1": "1.2",
+        "2": "1.4",
+        "3": "1.6",
+        "4": "1.8",
+        "5": "2"
+      },
+      "1": {
+        "0": "2.5",
+        "1": "3",
+        "2": "3.5",
+        "3": "4",
+        "4": "4.5",
+        "5": "5"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Contrepoids d'attaque féroce",
+      "description": "[Frappe Vitale] Augmente DEG de 50%, et pour 10 sec, réduit la cible est Chance de Blocage P de {0}.",
+      "thumbnail": "heroes/Priscilla/ut/1.png",
+      "story": "Ce contrepoids est fixé à la poignée d'Exilius.\nIl améliore l'équilibre de Priscilla, ce qui lui permet d'asséner des attaques plus stables et précises. Lorsqu'Annette changea sa hallebarde en Exilius, elle remplaça également son contrepoids, considérablement durci grâce à une amélioration technomagique, ce qui lui permet d'exécuter des attaques d'une précision inégalée.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "2": {
+      "name": "Service à thé raffiné",
+      "description": "[Coordination] Augmente le bonus d’ATQ de {0}% et réduit de 15% tous les temps de recharge restants du lanceur et de l’allié ciblé.",
+      "thumbnail": "heroes/Priscilla/ut/2.png",
+      "story": "Tasses de thé en céramique d’Aisha que Priscilla sort en toute occasion. \nCes tasses de thé de luxe ont été fabriquées dans la meilleure argile du continent oriental par-delà l’océan. Elles servent principalement à prendre le thé avec Aisha, mais aussi à accomplir Coordination avec Priscilla.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Pierre magique de gravité",
+      "description": "[Danse Tournoyante] Augmente les dégâts de {0} % et étourdit la cible pendant 1.8 s.",
+      "thumbnail": "heroes/Priscilla/ut/3.png",
+      "story": "Le premier outil magique fabriqué par le Mage de Violet. Le premier cadeau reçu par Aisha gave. Aisha créa cet outil magique, car elle trouvait triste que Priscilla utilise tant de magie pour sa Danse Tournoyante. La Pierre Mana de Gravité soulage la pression du corps lors de l’utilisation de la Danse Tournoyante et augmente ses effets.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Début du tumulte",
+      "description": "[Maîtrise des Armes] Augmente ATQ Boost de 50% et augmente propres DEF P de {0}%.",
+      "thumbnail": "heroes/Priscilla/ut/4.png",
+      "story": "Une hallebarde dont Priscilla se sert pour s'entraîner.\nCette vieille lance émoussée a connu les tout débuts de la guerre.\nElle la prend parfois avec elle pour se remémorer l'époque de sa formation.\nC'est ainsi qu'elle est toujours restée fidèle à ses principes, protégeant sa dame de tous les dangers.",
+      "value": {
+        "0": {
+          "0": "12",
+          "1": "14",
+          "2": "17",
+          "3": "19",
+          "4": "22",
+          "5": "24"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]19[-] sec.",
+    "description": "invocation de l’âme: Excilius, la Danse tumultueuse (12 s). lanceur: attaque +43%, dégâts critiques +54%. alliés (attaque magique la plus élevée) × 3: attaque +21%, dégâts critiques +43%, immunité au contrôle (0.8 s).",
+    "cooldown": "18",
+    "uses": "6",
+    "thumbnail": "heroes/Priscilla/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Pendant l’effet, les 3 alliés ayant l’attaque magique la plus élevée infligent 17% de dégâts supplémentaires aux ennemis."
+    },
+    "story": "Excilius s'en rappelait encore.\nElle se souvenait de la guerrière à l'âme inébranlable, qui avait montré une volonté de fer en la brandissant.\nElle se souvenait aussi du mot de remerciement qu'elle lui avait adressé lorsqu'elle avait été abîmée.\n\nExcilius pouvait sentir.\nElle pouvait sentir la main de la guerrière trembler en la retrouvant.\nEIle sentait également du bout de ses doigts la volonté de fer se répandre en elle.\n\nPuisque sa volonté l'avait réveillée, pour que sa résolution de protéger tout le monde n'ait pas à faillir, elle l'assisterait d'un tourbillon de fer."
+  },
+  "splashart": "heroes/Priscilla/sa.png",
+  "costumes": "heroes/Priscilla/cos"
+}

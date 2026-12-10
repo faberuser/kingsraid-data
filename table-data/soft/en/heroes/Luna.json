@@ -1,0 +1,243 @@
+{
+  "id": "Luna",
+  "profile": {
+    "name": "Luna",
+    "title": "Child of Moonlight Luna",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "2900",
+    "damage_type": "Magical",
+    "gender": "Female",
+    "age": "???",
+    "height": "110",
+    "race": "Animal Hybrid (Rabbit)",
+    "constellation": "Kandala the Conqueror",
+    "birth": {
+      "month": 8,
+      "day": 8,
+      "monthName": "Month of Vitality"
+    },
+    "like": "Carrots, friends",
+    "dislike": "Hunger",
+    "story": "Lulus, very rarely sighted and often considered mythical, are a race of animal hybrids. They live in an extremely cold region, and are very fearful of contacting the outside world. One day, a Lulu child was born with the exact opposite personality that is typical her race. That child is Luna. It's not that she was unhappy with the ways of her people. Nor did she have any grand purpose of experiencing the world outside. She was simply picking flowers, one step at a time. Another step to pick up some frozen branches for her slingshot. And another step to follow the scent of some sweet, red fruit. Before she knew it, she was outside, running toward a carrot field away from the mountain.",
+    "thumbnail": "heroes/Luna/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pew!",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "The attack bounces [64ffff]4[-] times, starting with the nearest enemy, and deals magic damage equal to [ffc800]535*(0.7+(0.3*Skill Level*Awakening Coefficient))+338% × ATK[-] to each enemy. Damage increases with distance to the target. This counts as a normal attack.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/1.png"
+    },
+    "2": {
+      "name": "Look out above!",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Hits a random enemy and nearby enemies [64ffff]2[-] times for magic damage equal to [ffc800]523*(0.7+(0.3*Skill Level*Awakening Coefficient))+331% × ATK[-] per hit and inflicts [fa96fa]Stun[-] for [64ffff]1[-] seconds. Damage increases with distance to the target.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/2.png"
+    },
+    "3": {
+      "name": "Twinkle Twinkle",
+      "cost": "4",
+      "cooldown": "16",
+      "description": "Deals magic damage equal to [ffc800]157*(0.7+(0.3*Skill Level*Awakening Coefficient))+99% × ATK[-] to enemies in range [64ffff]6[-] times, inflicts [fa96fa]Knockback[-] for [64ffff]1[-] seconds and reduces their critical chance by [ff6464]52%[-] for [64ffff]4[-] seconds. Damage increases with distance to the target.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/3.png"
+    },
+    "4": {
+      "name": "Gotcha!",
+      "cost": null,
+      "cooldown": "12",
+      "description": "Deals magic damage equal to [ffc800]1288*(0.7+(0.3*Skill Level*Awakening Coefficient))+816% × ATK[-] to the farthest enemy, inflicts [fa96fa]Knockback[-] for [64ffff]2.1[-] seconds and increases their magic damage taken by [ff6464]18%[-] for [64ffff]14[-] seconds. Damage increases with distance to the target.\n\n[ffc800]Awakening Coefficient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "DMG is increased by [64ff64]10[-] %.",
+      "III": "DMG is increased by [64ff64]15[-] %.",
+      "IV": "DMG is increased by [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Damage increases by 50%.",
+          "thumbnail": "heroes/Luna/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Stuns enemies hit for 0.6 sec.",
+          "thumbnail": "heroes/Luna/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana cost is increased by 2000, but the number of hits is increased by 2.",
+          "thumbnail": "heroes/Luna/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana cost is increased by 1000, but targets the farthest enemy.",
+          "thumbnail": "heroes/Luna/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Damage increases by 50%.",
+          "thumbnail": "heroes/Luna/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Reduces ACC of hit enemies by 500 for 4 sec.",
+          "thumbnail": "heroes/Luna/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Removes positive effects from the target.",
+          "thumbnail": "heroes/Luna/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Increases Cooldown by 6 sec, but changes the number of targets to 2.",
+          "thumbnail": "heroes/Luna/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATK, DEF, HP +5% / Crit DMG +22%",
+        "thumbnail": "heroes/Luna/perks/light.png"
+      },
+      "dark": {
+        "effect": "Increases DMG dealt to Non-Hero enemies by 18% and reduces DMG taken from Non-Hero enemies by 18%.",
+        "thumbnail": "heroes/Luna/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Flower of Eternity, Hyacinth",
+    "description": "Critical Damage is increased by {0}%, Normal Attack damage by {1}%, and Attack Range by {2}%.",
+    "thumbnail": "heroes/Luna/uw.png",
+    "story": "A slingshot made from hyacinth, a silver tree that only grows in extremely cold regions. It is said that hyacinths have been blessed by the Queen of Ice, and are able to bear bright red fruits even in the coldest weather. Simply holding onto a hyacinth branch allows one to ignore the coldness around the holder. These blessed trees also have the power to call upon snowstorms and frost. Needless to say, these powers are best harnessed by a weapon carved from one of these trees.",
+    "value": {
+      "0": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "19",
+        "4": "22",
+        "5": "24"
+      },
+      "1": {
+        "0": "14",
+        "1": "17",
+        "2": "20",
+        "3": "22",
+        "4": "25",
+        "5": "28"
+      },
+      "2": {
+        "0": "15",
+        "1": "18",
+        "2": "21",
+        "3": "24",
+        "4": "27",
+        "5": "30"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Golden Bell of Luck",
+      "description": "[Pew!] Increases DMG by {0}% and ignores the target's Block.",
+      "thumbnail": "heroes/Luna/ut/1.png",
+      "story": "A golden bell that brings luck.\nIt's Luna's second favorite thing after carrots, and it brightly glitters when she walks and trots. The sound of the golden bell has a mystical power that summons luck from her homeland.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Moonlight Carrot",
+      "description": "[Look out above!] Increases DMG by {0}%. Landing a critical hit reduces the remaining cooldown by 10%.",
+      "thumbnail": "heroes/Luna/ut/2.png",
+      "story": "A carrot that grew from receiving moonlight a thousand times. \nThose hit by this carrot will have all evil stripped away from them, and they'll be able to tell apart good from bad.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Never-Melting Snow Flower",
+      "description": "[Twinkle Twinkle] Reduces M.Crit Resist by {0}, and this reduction becomes irremovable.",
+      "thumbnail": "heroes/Luna/ut/3.png",
+      "story": "A legendary snowfield flower that blossomed from the never melting land of Windland Snow Mountain. It is said that it makes the energy of its master's body flow clearly and beautifully. An item that makes Luna's pure energy shine even brighter.",
+      "value": {
+        "0": {
+          "0": "269",
+          "1": "323",
+          "2": "377",
+          "3": "430",
+          "4": "484",
+          "5": "538"
+        }
+      }
+    },
+    "4": {
+      "name": "Carrot Cake",
+      "description": "[Gotcha!] reduces Cooldown by {0} sec and cleanses self when affected by a CC once every 15 sec.",
+      "thumbnail": "heroes/Luna/ut/4.png",
+      "story": "Juno's special carrot cake.\nThis special carrot cake was made especially for Luna, who misses her family back in her hometown and the carrots she used to eat.\nAs it has the exact same taste like the ones Luna would eat back at home, the cake has become Luna's new soul food.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charges up over [64ff64]17[-] sec.",
+    "description": "Summons the soul of Flower of Eternity, Hyacinth, dealing magic damage equal to 28.5% of attack to nearby enemies, freezing them for 1.6 seconds and pushing them back. Then deals magic damage equal to 104% of attack to frozen enemies and increases the caster's critical damage by 28% for 10 seconds.",
+    "cooldown": "17",
+    "uses": "5",
+    "thumbnail": "heroes/Luna/sw.png",
+    "advancement": {
+      "1": "For the duration, increases ATK by 70%.",
+      "2": "For the duration, increases the number of Normal Attack targets to 2 and knocks targets back for 1 sec on hit."
+    },
+    "story": "The flower never withered. No matter how hard the rain fell, no matter how much snow poured, it stayed strong. Like Luna’s endless innocence, the flower did not wither but showed off its presence instead.. The flower abolished the cold of the steep snow mountain, and quelled the raging snowstorm for the tiny, weak girl, and followed wherever she went. Eventually, when the innocent girl’s curiosity touched the flower, it showed the girl its true form. \n- You have finally found me, dear little girl."
+  },
+  "splashart": "heroes/Luna/sa.png",
+  "costumes": "heroes/Luna/cos"
+}

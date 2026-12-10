@@ -1,0 +1,251 @@
+{
+  "id": "Lakrak",
+  "profile": {
+    "name": "Lakrak",
+    "title": "Handkanonenjäger Lakrak",
+    "class": "Mechanic",
+    "position": "Middle-400",
+    "attack_range": "700",
+    "damage_type": "Physical",
+    "gender": "Männlich",
+    "age": "19",
+    "height": "120",
+    "race": "Goblins",
+    "constellation": "Graham, der Dieb",
+    "birth": {
+      "month": 5,
+      "day": 12,
+      "monthName": "Monat der Hoffnung"
+    },
+    "like": "Schießpulver; Gewehre; Kanonen",
+    "dislike": "Alberne Goblins",
+    "story": "Dieser verschrobene Albino-Goblin hat an nichts mehr Spaß, als an der Entwicklung mächtiger Waffen. Weil er von anderen Goblins aufgrund seiner Hautfarbe belästigt und ausgegrenzt wurde, hat er keinerlei Mitgefühl mit seiner eigenen Rasse. Bereitwillig erschießt, zerschmettert oder sprengt er andere Goblins, um seine Waffen zu testen. Doch er zeigt jenen, die ihm helfen, seine Dankbarkeit. So wurde er auch zu Rois Freund. Unglücklicherweise ist er sehr schlecht darin, sich Gesichter zu merken, weshalb er öfter versucht, Roi zu erschießen, ehe er sich daran erinnert, wer er eigentlich ist.",
+    "thumbnail": "heroes/Lakrak/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Schnellfeuer",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "Verursacht [ffc800]496*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+314% ANG[-] Körp. Schaden Feinde in einem frontalen geradlinigen Bereich und betäubt sie für [64ffff]1Sek[-]Nichtheldenfeinde nehmen zusätzliche [ffc800]776*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+491% ANG[-] Körp. Schaden.\n\n[fa96fa][Experiment war erfolgreich!]:[-] Diese Fertigkeit löst keine Abklingzeit.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/1.png"
+    },
+    "2": {
+      "name": "Rauchbombe",
+      "cost": "2",
+      "cooldown": "14",
+      "description": "Verursacht [ffc800]330*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+209% ANG[-] Körp. Schaden am Ziel und Gegnern in seiner Nähe. Belegt sie mit [fa96fa][Explosive Substanz][-] für [64ffff]7 Sek[-], erhöht ihren erlittenen Körp. Schaden um [ff6464]20%[-] und verursacht [fa96fa]Blindheit[-] für [64ffff]1 Sek[-].\n\n[fa96fa][Experiment war erfolgreich!]:[-] Entfernt positive Effekte von Gegnern im Wirkungsbereich.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/2.png"
+    },
+    "3": {
+      "name": "Leim-Bombe",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Heftet eine Haftbombe an einen zufälligen Gegner.\nNach [64ffff]3 Sek.[-] explodiert die Bombe, fügt dem Ziel und Gegnern in der Nähe körperlichen Schaden in Höhe von [ffc800]845*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+535% des ANG[-] zu und bewirkt für [64ffff]1 Sek.[-] eine [fa96fa]Betäubung[-]. Gegner mit [fa96fa][Explosive Substanz][-] erleiden zusätzlichen körperlichen Schaden in Höhe von [ffc800]475*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+301% des ANG[-].\n\n[fa96fa][Experiment war erfolgreich!]:[-] Die Bombe explodiert und wirkt sofort beim Anheften.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/3.png"
+    },
+    "4": {
+      "name": "Kanone laden",
+      "cost": null,
+      "cooldown": null,
+      "description": "Normale Angriffe haben eine Chance von [64ffff]15%[-], eine Granate abzufeuern. Sie fügt dem Ziel und nahen Gegnern [ffc800]787*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+498% des ANG[-] physischen Schaden zu und [fa96fa]betäubt[-] sie für [64ffff]3[-] Sek.\nAm Ende jeder Fertigkeit wird [fa96fa][Experiment][-] versucht. Bei Erfolg (Chance: [64ffff]50%[-]) wird die nächste Fertigkeit verstärkt. Verstärkte Fertigkeiten lösen [fa96fa][Experiment][-] nicht aus.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Lakrak/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Verursacht Schaden und betäubt den Feind für 1 Sek."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Schäden erhöht um 50%.",
+          "thumbnail": "heroes/Lakrak/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Verringert das Ziel Mana um 700.",
+          "thumbnail": "heroes/Lakrak/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Lakrak/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Erhöht die Dauer von Blind um 1 Sek.",
+          "thumbnail": "heroes/Lakrak/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana kostet erhöht um 2000, und die Anzahl der Bombenplatzierungen wird in 2 geändert.",
+          "thumbnail": "heroes/Lakrak/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Ändert das Ziel zum Feind mit dem höchsten ANG.",
+          "thumbnail": "heroes/Lakrak/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Die Auslösechance der Granate steigt auf 25 %. Die Betäubung dauert 0.5 Sek. länger.",
+          "thumbnail": "heroes/Lakrak/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Bei [Experiment] Erfolg stellt 500 Mana wieder her.",
+          "thumbnail": "heroes/Lakrak/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Krit. Schaden +22%",
+        "thumbnail": "heroes/Lakrak/perks/light.png"
+      },
+      "dark": {
+        "effect": "[Experiment] Erfolg, erhöht ANG-GESCHW. um 18% und Status Ailment Accuracy um 220 für 10 Sek.",
+        "thumbnail": "heroes/Lakrak/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Lakrak MK-1",
+    "description": "[Experiment] Erfolgschance erhöht um {0}%.\nOn [Experiment] Erfolg, Angriff erhöht um {1}%, ANG-GESCHW. erhöht um {2}% und Schaden, der Nicht-Heldengegnern erhöht um {3}% zugefügt wurde. Dieser Effekt stapelt sich auf 3 Mal und kann nicht entfernt werden.",
+    "thumbnail": "heroes/Lakrak/uw.png",
+    "story": "Das zerstörerische und doch künstlerische Opus Magnum eines schrulligen Goblin-Erfinders. Diese Einhandkanone verfügt über die maximale Feuerkraft, die ein Goblin körperlich handzuhaben vermag. Trotz der gefährlich großen Menge des verwendeten Schießpulvers ist diese Waffe glücklicherweise bislang nicht explodiert.",
+    "value": {
+      "0": {
+        "0": "25",
+        "1": "30",
+        "2": "35",
+        "3": "40",
+        "4": "45",
+        "5": "50"
+      },
+      "1": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "2": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      },
+      "3": {
+        "0": "5",
+        "1": "6",
+        "2": "7",
+        "3": "8",
+        "4": "9",
+        "5": "10"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Rückstoßkugel",
+      "description": "[Schnellfeuer] Erhöht Schaden um 50% und stellt {0} Mana auf einem Kritischer Treffer wieder her.",
+      "thumbnail": "heroes/Lakrak/ut/1.png",
+      "story": "Eine Kugel zur Selbstverteidigung mit wenig Zerstörungskraft.\nDiese Kugel basiert auf Lakraks Wissen über Sprengstoffingenieurskunst. Sie wird verwendet, um Ziele beim Einsatz von Schnellfeuer zurückzustoßen. Um unnötige Todesopfer zu vermeiden, achtet er stets darauf, seine Sprengstoffe richtig zu beschriften.",
+      "value": {
+        "0": {
+          "0": "250",
+          "1": "300",
+          "2": "350",
+          "3": "400",
+          "4": "450",
+          "5": "500"
+        }
+      }
+    },
+    "2": {
+      "name": "Spezialgasmaske",
+      "description": "[Rauchbombe] Verringert Abklingzeit um 30% und erhöht die Dauer von Blind um {0} Sek.",
+      "thumbnail": "heroes/Lakrak/ut/2.png",
+      "story": "Eine Hochleistungsmaske, die aus speziellen Materialien geschaffen wurde, die Lakrak aus dem ganzen Orbis-Kontinent zusammensammelte. \nDiese Maske ist aus der ersten Feder einer Harpyie, einer Drachenschuppe, einem Blatt des Weltenbaums und dem Mithril des Kaiserreiches hergestellt – alles schwer zu findende Materialien. \nDie Maske schützt vor giftigem Gas und dem Blindheitseffekt von Rauchbomben.",
+      "value": {
+        "0": {
+          "0": "0.5",
+          "1": "0.6",
+          "2": "0.7",
+          "3": "0.8",
+          "4": "0.9",
+          "5": "1"
+        }
+      }
+    },
+    "3": {
+      "name": "Speziell verdichteter Goblin-Sprengstoff",
+      "description": "[Leim-Bombe] Erhöht Schaden um 50% und verringert das Heilungsrate des Trefferziels um {0}% für 7 Sek.",
+      "thumbnail": "heroes/Lakrak/ut/3.png",
+      "story": "Schießpulver, das mittels Lakraks gefährlichen Geheimrezept hergestellt wurde. \nLakrak glaubte, dass einfache Explosionen für Kampfstrategien nicht effektiv genug seien, also fügte er etwas Ameisensäure und Brennnesselgift hinzu, um einen Betäubungseffekt zu erzielen. \nEs benötigt einen extrem genauen Filterprozess und er benutzt es im Geheimen, um einem Missbrauch vorzubeugen.",
+      "value": {
+        "0": {
+          "0": "15",
+          "1": "18",
+          "2": "21",
+          "3": "24",
+          "4": "27",
+          "5": "30"
+        }
+      }
+    },
+    "4": {
+      "name": "Kabumm-Kanonenkugel",
+      "description": "[Kanone laden] Verringert Mana von getroffenen Zielen durch {0}. Der erste Treffer zu Beginn jedes Gefechts aktiviert garantiert [Kanone laden].",
+      "thumbnail": "heroes/Lakrak/ut/4.png",
+      "story": "Eine Kanonenkugel, die Lakrak zusammen mit den Miruru-Piraten angefertigt hat.\nNach vielen anfänglichen Schwierigkeiten haben die Miruru-Piraten und Lakrak endlich begonnen, gemeinsam an dieser Waffe zu arbeiten.\nDas spezielle Schießpulver der Miruru-Piraten hat die zerstörerische Kraft von Lakraks Kanonenkugel beträchtlich gesteigert.",
+      "value": {
+        "0": {
+          "0": "700",
+          "1": "800",
+          "2": "1000",
+          "3": "1100",
+          "4": "1300",
+          "5": "1400"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]18[-] Sek.",
+    "description": "Seelenbeschwörung: Lakrak MK-1 (12 Sek.). Intervall 4 Sek. → Gegner im Umkreis eines zufälligen Gegners: Treffer 5, physischer Schaden (27.8% × Angriff), Betäubung (1.3 Sek.), erlittener physischer Schaden +19% (8 Sek.).",
+    "cooldown": "19",
+    "uses": "6",
+    "thumbnail": "heroes/Lakrak/sw.png",
+    "advancement": {
+      "1": "Wird immun gegen Massenkontrolle für 2.8 Sek.",
+      "2": "Jede 4 Sek, verringert Abklingzeit aller Fähigkeiten um 0.9 Sek."
+    },
+    "story": "Bis jetzt gab es viele Waffen, aber keine war wie Lakrak MK-1. Es funktioniert problemlos, obwohl man viel Schießpulver einstreut. Und es erkennt die ideale Sprengkraft, die Lakrak denkt. Aber Lakrak ist niemals zufrieden. Er ist zwar ein kleiner und schwacher Goblin, aber die beste Waffe der Welt zu erfinden, ist alles für ihn. So befreite sein Wunsch nach der Erfindung einer starken Waffe die potentielle Seele in Lakrak MK-1. Aber er übersieht die Tatsache, dass es eine Bedrohung für den Besitzer sein kann, obwohl es die stärkste Zerstörungskraft für den Besitzer Lakrak anstrebt."
+  },
+  "splashart": "heroes/Lakrak/sa.png",
+  "costumes": "heroes/Lakrak/cos"
+}

@@ -1,0 +1,235 @@
+{
+  "id": "Rodina",
+  "profile": {
+    "name": "Rodina",
+    "title": "Rodina, Sniper du Blizzard",
+    "class": "Mechanic",
+    "position": "Back-400",
+    "attack_range": "2200",
+    "damage_type": "Physical",
+    "gender": "Femme",
+    "age": "15",
+    "height": "146",
+    "race": "Humain",
+    "constellation": "Hexipolia le Vagabond",
+    "birth": {
+      "month": 12,
+      "day": 14,
+      "monthName": "Mois de la Patience"
+    },
+    "like": "Les ours, les ours polaires, les grizzlis, les petits ours, les gros ours",
+    "dislike": "Les personnes qui n'ont aucun respect pour la vie",
+    "story": "La meilleure tireuse d'élite de l'empire est une amoureuse des ours. Elle les aime tellement qu'elle porte toujours des accessoires ressemblant à des oreilles d'ours sur son chapeau. Elle chasse parfois les tigres, mais jamais elle ne tirera sur un ours. Même si ses talents au tir sont plus adaptés à l'assassinat, elle a juré de ne jamais les utiliser pour des raisons injustes. Au contraire, elle met ses talents au service des autres. Elle vit actuellement avec Pavel dans la Montagne Enneigée Terre-Venteuse et lui sert de garde du corps délégué par l'empire.",
+    "thumbnail": "heroes/Rodina/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Tir Pénétrant",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "visée → préparation du tir. nouvelle utilisation ou préparation terminée → ennemis en ligne droite: dégâts physiques [ffc800]619*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+392% × ATQ[-]. temps d’incantation ↑ → dégâts +[64ff64]150%[-] max.. charge complète → [fa96fa]Renversement[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/1.png"
+    },
+    "2": {
+      "name": "Visée",
+      "cost": "1",
+      "cooldown": "8",
+      "description": "durée [64ffff]13[-] s → lanceur: attaque fixe +[64ff64]150*(0.7+(0.3*niveau de compétence*coefficient d’éveil))[-], ennemis: [fa96fa][Verrouillage de cible][-].\n\n[fa96fa][Verrouillage de cible][-] · Rodina: cible prioritaire. attaque normale + dégâts supplémentaires de l’arme unique → cible: dégâts +[64ff64]100%[-]. [Tir Pénétrant], [Feu Focalisé], [Tir Rapide] → cible: dégâts de base et coefficient d’attaque +[64ff64]100%[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/2.png"
+    },
+    "3": {
+      "name": "Feu Focalisé",
+      "cost": "4",
+      "cooldown": "13",
+      "description": "ennemi aléatoire: coups [64ffff]10[-], dégâts physiques [ffc800]323*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+204% × ATQ[-] par coup. par coup: dégâts +[64ff64]10%[-], vitesse d’attaque +[64ff64]10%[-].\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/3.png"
+    },
+    "4": {
+      "name": "Tir Rapide",
+      "cost": null,
+      "cooldown": "10",
+      "description": "intervalle [64ffff]10[-] s → coups [64ffff]2[-], dégâts physiques [ffc800]1035*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+656% × ATQ[-] par coup.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Rodina/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Les dommages critiques de cette compétence sont augmentés de [64ff64]80%[-]."
+    },
+    "2": {
+      "II": "Augmente ATQ Boost de [64ff64]10%[-].",
+      "III": "Augmente ATQ Boost de [64ff64]15%[-].",
+      "IV": "Augmente DEG Crit de [64ff64]60%[-] pour la durée de la compétence."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente DEG Crit de [64ff64]80%[-]."
+    },
+    "4": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Les dommages critiques de cette compétence sont augmentés de [64ff64]80%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM coûte augmente de 1000, mais l'échelle des dommages avec durée d'incantation augmente jusqu'à 450%.",
+          "thumbnail": "heroes/Rodina/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Immune aux affections d'état pendant l'incantation.",
+          "thumbnail": "heroes/Rodina/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Pendant la durée, Vitesse d'ATQ est augmenté de 15%.",
+          "thumbnail": "heroes/Rodina/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "PM les coûts sont réduits de 1000.",
+          "thumbnail": "heroes/Rodina/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Le coût de PM est augmenté de de 1000, et le nombre de cibles est augmenté de de 1.",
+          "thumbnail": "heroes/Rodina/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Le coût de PM est augmenté de 1000, et l'augmentation des effets sur l'attaque est augmentée de 100%.",
+          "thumbnail": "heroes/Rodina/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "S'il n'y a que l'ennemi 1, DEG infligés est augmenté de 80%.",
+          "thumbnail": "heroes/Rodina/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Stuns ennemis endommagés pour 1.2 sec.",
+          "thumbnail": "heroes/Rodina/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Crit +110",
+        "thumbnail": "heroes/Rodina/perks/light.png"
+      },
+      "dark": {
+        "effect": "Augmente ATQ de 20% pour 10 secondes et définit les ennemis aléatoires 3 comme cible de Rodina au début de chaque bataille.",
+        "thumbnail": "heroes/Rodina/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Fusil modifié Mod. 0 de Rodina",
+    "description": "à chaque coup au but → cible: supplémentaire dégâts physiques ({0}% × attaque), repoussement. Verrouillage de cible → cible: dégâts × 2. puis → lanceur: précision +{1} (9 s), max. 3 cumuls. intervalle minimal entre activations: 4 s.",
+    "thumbnail": "heroes/Rodina/uw.png",
+    "story": "L'essence même de la technologie impériale la plus sophistiquée. Ce fusil demande une précision surhumaine et ne peut être manié par une personne normale. Il a été magiquement enchanté pour permettre au tireur de voir à une portée incroyablement longue. Cependant, même le meilleur télescope du monde est inutile dans les mains de celui qui ne sait pas l'utiliser, c'est pourquoi les performances de ce fusil dépendent beaucoup du talent de son utilisateur. Rodina, qui a une superbe vision et un sang-froid parfait, est la propriétaire idéale de ce fusil. Elle l'a même personnalisé en le surnommant « Rodina Fusil Personnalisé ».",
+    "value": {
+      "0": {
+        "0": "187",
+        "1": "225",
+        "2": "262",
+        "3": "300",
+        "4": "337",
+        "5": "375"
+      },
+      "1": {
+        "0": "38",
+        "1": "46",
+        "2": "53",
+        "3": "61",
+        "4": "68",
+        "5": "76"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Épaulière antichoc",
+      "description": "[Tir Pénétrant] · pendant l’incantation: vitesse d’attaque +80%. sur coup critique → lanceur: attaque +{0}% (20 s). attaque ↑ · max. 2 cumuls.",
+      "thumbnail": "heroes/Rodina/ut/1.png",
+      "story": "Fluss s'est procurée à grand-peine cette épaulière spéciale pour Rodina.\nConstituée de cuir de larve noire, elle est extrêmement résistante et solide. Rodina l'adore pour sa manière d'absorber le recul.",
+      "value": {
+        "0": {
+          "0": "10",
+          "1": "12",
+          "2": "14",
+          "3": "16",
+          "4": "18",
+          "5": "20"
+        }
+      }
+    },
+    "2": {
+      "name": "Soutien en cristal",
+      "description": "[Visée] Quand Rodina La cible meurt, passe à un ennemi aléatoire et augmente propres ATQ de {0}% pour 10 sec.",
+      "thumbnail": "heroes/Rodina/ut/2.png",
+      "story": "Fusil de précision fabriqué par Pavel pour correspondre à la taille de Rodina.\nFait de cristaux, il est solide et résistant. Ce soutien est capable de verrouiller n’importe quelle cible.",
+      "value": {
+        "0": {
+          "0": "20",
+          "1": "24",
+          "2": "28",
+          "3": "32",
+          "4": "36",
+          "5": "40"
+        }
+      }
+    },
+    "3": {
+      "name": "Déluge sur mesure VII",
+      "description": "[Feu Focalisé] Augmente DEG de {0}%, et les dernières photos de 2 infliger DEF DEG.",
+      "thumbnail": "heroes/Rodina/ut/3.png",
+      "story": "Un barrage commandé au forgeron légendaire de l’empire. Il contient de la poudre à canon fait à partir de l’œuf solide de pitta et de la mâchoire d’une tortue dragon. Il fut miniaturisé afin que Rodina l’utilise aisément, mais il a le pouvoir de tout détruire.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Encyclopédie des armes à feu",
+      "description": "[Tir Rapide] Change le nombre de cibles en 2, et réduit la cible P.Crit Resist de {0} pour 10 sec.",
+      "thumbnail": "heroes/Rodina/ut/4.png",
+      "story": "Un magazine pour les excités de la gâchette de l'empire.\nPublié régulièrement par Magos Le'Flamme, il contient diverses informations concernant les armes dernier cri.\nRodina est une fidèle lectrice et boit les paroles du magazine, car il est édité sous la supervision de la directrice générale Valance, adulée par Rodina.",
+      "value": {
+        "0": {
+          "0": "167",
+          "1": "200",
+          "2": "234",
+          "3": "267",
+          "4": "301",
+          "5": "334"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]22[-] sec.",
+    "description": "invocation de l’âme: Fusil modifié Mod. 0 de Rodina (10 s). lanceur: dégâts critiques +51%. intervalle 2 s → cible: dégâts physiques (146% × attaque), étourdissement (0.7 s). Verrouillage de cible → cible: dégâts +50%. contre les boss: (dégâts, étourdissement durée) × 2.",
+    "cooldown": "22",
+    "uses": "6",
+    "thumbnail": "heroes/Rodina/sw.png",
+    "advancement": {
+      "1": "Augmente DEG de 41%.",
+      "2": "âme: dégâts supplémentaires 11%. lanceur: immunité au contrôle (1.1 s)."
+    },
+    "story": "Fusil Mod. 0, était le fusil le plus sensible parmi les armes à feu créées par l'empire.\nMais Rodina, qui avait prouvé ses aptitudes en maniant un tel fusil, était une tireuse d'élite hors pair. Cependant, même-elle ne parvenait pas à réussir tous ses tirs.\nCar la réussite du tir ne dépendait pas uniquement des talents de la tireuse et de la qualité de l'arme utilisée.\nCela demandait des conditions 'optimales', que ce soit le climat ou l'état physique de la tireuse. Beaucoup d'éléments étaient incontrôlables, et il fallait également de la chance.\nPourtant, Rodina n'abandonna pas, ne se résigna pas. Et elle décida qu'elle emploierait au maximum les éléments qu'elle était capable de maîtriser.\nDans les montagnes enneigées, la tireuse pouvait entraîner facilement la concentration. Car dans des conditions extrêmes telles que la chute de la neige ou le brouillard qui réduisaient la visibilité, il fallait une concentration intense pour toucher une cible mouvante. Après avoir fixé un but, Rodina continua à s'entraîner.\nPuis un jour, Rodina ressentit une sensation étrange. Son regard s'était brouillé à cause de la fatigue, mais malgré tout, elle parvenait à percevoir parfaitement la cible. En appuyant sur la gâchette instinctivement, Rodina vit nettement un nouveau point de mire, qui n'avait jamais existé jusque-là, apparaître dans sa visée.\nC'était un cadeau offert par son fusil, pour sa propriétaire qui s'était entraînée sévèrement."
+  },
+  "splashart": "heroes/Rodina/sa.png",
+  "costumes": "heroes/Rodina/cos"
+}

@@ -1,0 +1,243 @@
+{
+  "id": "Luna",
+  "profile": {
+    "name": "Luna",
+    "title": "Luna, Enfant du Clair de Lune",
+    "class": "Archer",
+    "position": "Back-300",
+    "attack_range": "2900",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "???",
+    "height": "110",
+    "race": "Hybride animal (Lapin)",
+    "constellation": "Kandala le Conquérant",
+    "birth": {
+      "month": 8,
+      "day": 8,
+      "monthName": "Mois de la Vitalité"
+    },
+    "like": "Les carottes, les grandes sœurs",
+    "dislike": "La faim",
+    "story": "Les Lulus, que l'on aperçoit rarement, sont considérés comme une race mythique d'hybrides animaux. Ils vivent dans des régions extrêmement froides et ont très peur d'entrer en contact avec le monde extérieur. Un jour, un enfant Lulu est né avec une personnalité totalement opposée à celle de sa race. Il s'agissait de Luna. Elle ne détestait pas pour autant les habitudes de son peuple et ne cherchait pas forcément à explorer le monde extérieur. Elle commença par cueillir des fleurs, puis ramasser des branches gelées pour faire une fronde. Ensuite, elle suivit l'odeur appétissante d'un fruit. Puis, sans même sans rendre compte, elle descendit de la montagne pour explorer un champ de carottes.",
+    "thumbnail": "heroes/Luna/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Pew !",
+      "cost": "2",
+      "cooldown": "8",
+      "description": "rebonds × [64ffff]4[-] · ennemi le plus proche → par cible touchée: dégâts magiques [ffc800]535*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+338% × ATQ[-]. distance de la cible ↑ → dégâts ↑ · compte comme une attaque normale.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/1.png"
+    },
+    "2": {
+      "name": "Au-dessus !",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "ennemi aléatoire et ennemis proches de lui: coups [64ffff]2[-], dégâts magiques [ffc800]523*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+331% × ATQ[-] par coup, [fa96fa]Étourdissement[-] ([64ffff]1[-] s). distance de la cible ↑ → dégâts ↑.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/2.png"
+    },
+    "3": {
+      "name": "Brille Brille",
+      "cost": "4",
+      "cooldown": "16",
+      "description": "ennemis dans la zone: dégâts magiques [ffc800]157*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+99% × ATQ[-] × [64ffff]6[-], [fa96fa]Repoussement[-] ([64ffff]1[-] s), chance de critique −[ff6464]52%[-] ([64ffff]4[-] s). distance de la cible ↑ → dégâts ↑.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/3.png"
+    },
+    "4": {
+      "name": "Je t'ai eu !",
+      "cost": null,
+      "cooldown": "12",
+      "description": "ennemi le plus éloigné: dégâts magiques [ffc800]1288*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+816% × ATQ[-], [fa96fa]Repoussement[-] ([64ffff]2.1[-] s), dégâts magiques subis +[ff6464]18%[-] ([64ffff]14[-] s). distance de la cible ↑ → dégâts ↑.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Luna/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    },
+    "4": {
+      "II": "DEG est augmenté de [64ff64]10[-] %.",
+      "III": "DEG est augmenté de [64ff64]15[-] %.",
+      "IV": "DEG est augmenté de [64ff64]25[-] %."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Dommages augmente de 50%.",
+          "thumbnail": "heroes/Luna/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Étourdit les ennemis touchés pendant 0,6 s.",
+          "thumbnail": "heroes/Luna/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Le coût de PM est augmenté de 2000, mais le nombre de visites est augmenté de 2.",
+          "thumbnail": "heroes/Luna/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "PM coût est augmenté de 1000, mais cible le plus lointain ennemi.",
+          "thumbnail": "heroes/Luna/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Dommages augmente de 50%.",
+          "thumbnail": "heroes/Luna/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Réduit Précision d'ennemis touchés de 500 pour 4 sec.",
+          "thumbnail": "heroes/Luna/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Supprime effets positifs de la cible.",
+          "thumbnail": "heroes/Luna/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Augmente Temps de recharge de 6 sec, mais change le nombre de cibles en 2.",
+          "thumbnail": "heroes/Luna/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / DEG Crit +22%",
+        "thumbnail": "heroes/Luna/perks/light.png"
+      },
+      "dark": {
+        "effect": "Augmente DEG infligés à ennemis non-héros de 18% et réduit DEG reçus de ennemis non-héros de 18%.",
+        "thumbnail": "heroes/Luna/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Jacinthe, la Fleur d'Éternité",
+    "description": "Les dommages critiques sont augmentés de {0}%, Attaque automatique endommage de {1}% et la gamme d'attaque de {2}%.",
+    "thumbnail": "heroes/Luna/uw.png",
+    "story": "Une fronde faite d'hyacinthe, un arbre argenté ne poussant que dans les régions extrêmement froides. On dit que les hyacinthes ont été bénies par la Reine de Glace et qu'elles peuvent donner des fruits rouge vif, même lorsqu'il fait glacial. Tenir une branche d'hyacinthe permet d'ignorer le froid. Ces arbres bénis ont également le pouvoir de déclencher des tempêtes de neige et de givre. Ces pouvoirs sont mieux utilisés avec une arme taillée dans un de ces arbres.",
+    "value": {
+      "0": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "19",
+        "4": "22",
+        "5": "24"
+      },
+      "1": {
+        "0": "14",
+        "1": "17",
+        "2": "20",
+        "3": "22",
+        "4": "25",
+        "5": "28"
+      },
+      "2": {
+        "0": "15",
+        "1": "18",
+        "2": "21",
+        "3": "24",
+        "4": "27",
+        "5": "30"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Cloche dorée de la chance",
+      "description": "[Pew !] Augmente DEG par {0}% et ignore le bloc de la cible.",
+      "thumbnail": "heroes/Luna/ut/1.png",
+      "story": "Cette cloche dorée porte bonheur.\nIl s'agit de la deuxième chose que Luna préfère au monde, après les carottes. Quand elle se déplace avec, elle se met à scintiller. Son tintement possède un pouvoir mystique qui attire la chance depuis son pays d'origine.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Carotte du clair de lune",
+      "description": "[Au-dessus !] Augmente les dégâts de {0}%. Un coup critique réduit le temps de recharge restant de 10%.",
+      "thumbnail": "heroes/Luna/ut/2.png",
+      "story": "Carotte ayant reçu mille fois la lumière du clair de lune. \nÊtre touché par cette carotte signifie que les ténèbres vous quittent entièrement et que vous pourrez dorénavant discerner le bien et le mal.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "3": {
+      "name": "Fleur des neiges éternelles",
+      "description": "[Brille Brille] Réduit M.Crit Resist de {0}, et cette réduction devient impossible à dissiper.",
+      "thumbnail": "heroes/Luna/ut/3.png",
+      "story": "Une fleur de Champ enneigé légendaire qui pousse dans les terres perpétuellement gelées de la Montagne Enneigée Terre-Venteuse. On dit qu’elle permet à l’énergie du corps de son possesseur de circuler librement et magnifiquement. Cet objet permet à l’énergie pure de Luna de briller encore plus fort.",
+      "value": {
+        "0": {
+          "0": "269",
+          "1": "323",
+          "2": "377",
+          "3": "430",
+          "4": "484",
+          "5": "538"
+        }
+      }
+    },
+    "4": {
+      "name": "Gâteau à la carotte",
+      "description": "[Je t'ai eu !] réduit Temps de recharge de {0} sec et se purifie en cas de contrôles une fois 15 sec.",
+      "thumbnail": "heroes/Luna/ut/4.png",
+      "story": "Le gâteau à la carotte spécial de Juno.\nCe gâteau fut créé spécialement pour Luna, car sa famille de sa ville natale et les carottes qu'elle y mangeait lui manquent.\nIl a exactement le même goût que les gâteaux que Luna mangeait chez elle, et est donc naturellement devenu son nouveau péché mignon.",
+      "value": {
+        "0": {
+          "0": "2",
+          "1": "2.4",
+          "2": "2.8",
+          "3": "3.2",
+          "4": "3.6",
+          "5": "4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge sur [64ff64]17[-] sec.",
+    "description": "invocation de l’âme: Jacinthe, la Fleur d'Éternité → ennemis proches: dégâts magiques (28.5% × attaque), gel (1.6 s), repoussement. puis → ennemis gelés: dégâts magiques (104% × attaque). lanceur: dégâts critiques +28% (10 s).",
+    "cooldown": "17",
+    "uses": "5",
+    "thumbnail": "heroes/Luna/sw.png",
+    "advancement": {
+      "1": "Pour la durée, augmente ATQ de 70%.",
+      "2": "Pour la durée, augmente le nombre de cibles Attaque automatique vers 2 et renverse les cibles pour 1 sec en cas de frappe."
+    },
+    "story": "La fleur ne se flétrissait pas. Que ce soit sous la pluie et le vent, que ce soit sous la neige, la fleur ne fanait pas. Pareille à l'innocence infinie de Luna, la fleur ne se déséchait pas, en marquant ainsi l'esprit de sa présence. Pour la petite fille frêle, la fleur repoussa le froid des montagnes enneigées et fit disparaître la tempête de neige violente. La fleur l'accompagna partout où elle se rendait. Lorsque la curiosité de la petite fille candide se porta sur elle, elle montra enfin sa véritable apparence.\n- Petite jeune fille, tu m'as enfin découverte."
+  },
+  "splashart": "heroes/Luna/sa.png",
+  "costumes": "heroes/Luna/cos"
+}

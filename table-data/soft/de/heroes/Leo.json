@@ -1,0 +1,235 @@
+{
+  "id": "Leo",
+  "profile": {
+    "name": "Leo",
+    "title": "Ewiger Schreiber Leo",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "2700",
+    "damage_type": "Physical",
+    "gender": "Männlich",
+    "age": "???",
+    "height": "144",
+    "race": "Gnome",
+    "constellation": "Lasiphil, die Prophetin",
+    "birth": {
+      "month": 3,
+      "day": 23,
+      "monthName": "Monat der Einsicht"
+    },
+    "like": "Lesen; Schreiben; Dokumentieren",
+    "dislike": "Einsamkeit",
+    "story": "Im königlichen Palast von Orvel existiert eine Bibliothek, von der man behauptet, sie wäre unendlich groß. Leo ist ein Gnom, der diese Bibliothek seit einer Ewigkeit schützt. Weil er jedes Buch der Bibliothek auswendig beherrscht, ist er die weiseste Person des gesamten Palastes. Viele besuchen die Bibliothek, um von seiner Weisheit zu profitieren. Doch, so scheint es, hat er immer noch Schwierigkeiten im Umgang mit anderen Leuten.",
+    "thumbnail": "heroes/Leo/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Rune der Schwäche",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Gravuren ein sigil auf [64ffff]2[-] Feinde, verursacht dabei [ffc800]555*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+351% des ANG[-] Körp. Schaden und verringert dabei alle VERT um [ff6464]20%[-] für [64ffff]7 Sek[-]Diese Fertigkeit erhält eine zusätzliche [64ff64]450[-] VERT-Durchdringung, und Schaden erhöht bis zu [ffc800]100%[-] Basierend auf dem fehlenden Ziel TP.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/1.png"
+    },
+    "2": {
+      "name": "Rune der Heilung",
+      "cost": "2",
+      "cooldown": "7",
+      "description": "Verbündete mit den wenigsten aktuellen LP × [64ffff]4[-]: Heilung [ffc800]360*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+228% × ANG[-]. anschließend: Heilung [ffc800]116*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))+73% × ANG[-] (Intervall [64ffff]1[-] Sek., Dauer [64ffff]5[-] Sek.). Ziel: erlittener physischer Schaden −[64ff64]15%[-] ([64ffff]5.5[-] Sek.).\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/2.png"
+    },
+    "3": {
+      "name": "Rune des Schweigens",
+      "cost": "3",
+      "cooldown": "40",
+      "description": "Verursacht [ffc800]741*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+469% des ANG[-] Körp. Schaden an alle Feinde, entfernt positive Effekte, und [fa96fa]Stillschweigen[-] sie für [64ffff]2.5 Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Leo/skills/3.png"
+    },
+    "4": {
+      "name": "Rune des Schutzes",
+      "cost": null,
+      "cooldown": "10",
+      "description": "Alle [64ffff]10 Sek[-], [fa96fa]Negate[-] Schäden [64ffff]1 Zeit[-] für die [64ffff]2[-] Verbündete mit dem niedrigsten Strom TP.",
+      "thumbnail": "heroes/Leo/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Schaden erhöht um [64ff64]10[-] %.",
+      "III": "Schaden erhöht um [64ff64]15[-] %.",
+      "IV": "Schaden erhöht um [64ff64]25[-] %."
+    },
+    "2": {
+      "II": "Die Heilungsrate ist erhöht um [64ff64]10[-] %.",
+      "III": "Die Heilungsrate ist erhöht um [64ff64]15[-] %.",
+      "IV": "Die Heilungsrate ist erhöht um [64ff64]25[-] %."
+    },
+    "3": {
+      "II": "Die Dauer der Stille wird erhöht um [64ff64]0.25[-] Sek.",
+      "III": "Die Dauer der Stille wird erhöht um [64ff64]0.25[-] Sek.",
+      "IV": "Die Dauer der Stille wird erhöht um [64ff64]0.5[-] Sek."
+    },
+    "4": {
+      "II": "Verkürzt das Auslöseintervall des Siegels um [64ffff]1 Sek.[-]",
+      "III": "Verkürzt das Auslöseintervall des Siegels um [64ffff]1.5 Sek.[-]",
+      "IV": "Ziel: Kontrollresistenz +[64ff64]212[-] (7 Sek.)."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Die Abklingzeit sinkt um 3 Sek. und die Manakosten steigen um 1000.",
+          "thumbnail": "heroes/Leo/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Gegner × 1 → Schaden +80%.",
+          "thumbnail": "heroes/Leo/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Die Heilungsrate ist erhöht um 40%.",
+          "thumbnail": "heroes/Leo/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Erhöhen Sie den Verbündeten Körp. VERT für 25% für 5.5 Sek nach der Heilung.",
+          "thumbnail": "heroes/Leo/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Leo/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Schaden erhöht um 100%, und das feindliche Ziel nimmt 15% erhöht Alle Schaden. Mana Kosten erhöht um 2000.",
+          "thumbnail": "heroes/Leo/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Rune des Schutzes]: Anzahl der Ziele +1.",
+          "thumbnail": "heroes/Leo/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Nach der Heilung eines Verbündeten erhöhen Ziel Körp. VERT für 92% für eine Dauer von 7 Sek.",
+          "thumbnail": "heroes/Leo/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG +14%",
+        "thumbnail": "heroes/Leo/perks/light.png"
+      },
+      "dark": {
+        "effect": "bei Treffer (Chance 10%) → zufälliger Gegner: physischer Schaden (77% × Angriff), Mana −194, Stille (0.6 Sek.). Mindestabstand zwischen Auslösungen: 0.5 Sek.",
+        "thumbnail": "heroes/Leo/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Phoenixfeder, Belisa",
+    "description": "Intervall 20 Sek.: alle Verteidigungswerte +{0}%, Angriffsgeschwindigkeit +{1}% (12 Sek.). erste eingesetzte Fähigkeit → Zusatzeffekt.\n[Rune der Schwäche]: Verteidigungsdurchdringung +500 (zusätzlich).\n[Rune der Heilung] · bei Einsatz → Anwender: entfernt Kontrolleffekte.\n[Rune des Schweigens]: Stille Dauer +0.5 Sek.",
+    "thumbnail": "heroes/Leo/uw.png",
+    "story": "Der Phönix ist eine heilige Kreatur, die das ewige Leben symbolisiert. Genauso wie das Tier selbst sind auch dessen Federn extrem selten. Es heißt, dass ein Federkiel, der aus einer Phönixfeder hergestellt wurde, selbst ein mächtiges magisches Werkzeug sei. Runen, die mit dieser Feder geschrieben werden, sind ein mächtiges Mittel für Runenmagie.",
+    "value": {
+      "0": {
+        "0": "43",
+        "1": "52",
+        "2": "60",
+        "3": "69",
+        "4": "77",
+        "5": "86"
+      },
+      "1": {
+        "0": "43",
+        "1": "52",
+        "2": "60",
+        "3": "69",
+        "4": "77",
+        "5": "86"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Antike Buchstabenenzyklopädie – Erster Band",
+      "description": "[Rune der Schwäche] Die Verteidigungssenkung kann nicht entfernt werden. Der Schaden steigt um {0}%.",
+      "thumbnail": "heroes/Leo/ut/1.png",
+      "story": "Leos Lieblingsenzyklopädie. Sie dient der Interpretation antiker Buchstaben.\nDie Enzyklopädie besteht aus drei Bänden, wobei der zweite und dritte Band absichtlich von jemandem verbrannt wurde. Es blieb nur [Band I – Buchstaben für Flüche und Heilzauber] zurück. Leo wird immer wütend, wenn er daran denkt, welche antiken Geheimnisse er mithilfe der anderen zwei Bände entschlüsseln hätte können. In der Zwischenzeit wurde der Band weggesperrt und mit einem mystischen Zauber belegt, der verhindert, dass man ihn lesen kann, außer er selbst gestattet es einem.",
+      "value": {
+        "0": {
+          "0": "20",
+          "1": "24",
+          "2": "28",
+          "3": "32",
+          "4": "36",
+          "5": "40"
+        }
+      }
+    },
+    "2": {
+      "name": "Tinte der Lebenskraft",
+      "description": "[Rune der Heilung] Erhöht die Heilungsmenge von 50% und erhöht Verbündeten Körp. Krit. Widerstand von {0} für 5.5 Sek.",
+      "thumbnail": "heroes/Leo/ut/2.png",
+      "story": "Tinte, die aus jungen Blättern des Weltenbaums extrahiert wurde. Nur 10 Tropfen können im Jahr produziert werden.\nDie Zaubersprüche, die mit dieser Tinte niedergeschrieben werden, verleihen dem Körper große Lebenskraft.\nSie ist sehr kostbar und schwer zu bekommen, weshalb Leo sie nur zu wirklich besonderen Anlässen benutzt.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "3": {
+      "name": "Schriftrolle der Erinnerung",
+      "description": "[Rune des Schweigens] Erhöht Schaden das Ziel nimmt um 15% und verringert Massenkontroll-Widerstand um {0} für 10 Sek.",
+      "thumbnail": "heroes/Leo/ut/3.png",
+      "story": "Uralter Zauberkodex. Ein Kodex, der von angesehenen Zauberern geschrieben wurde und die Prinzipien hinter einer Magie beinhaltet, die alles Leben und die ganze Schöpfung nutzt. Er ist in einer unbekannten Sprache verfasst, also kann nur ein Teil davon entziffert werden. Wenn das uralte Textsystem entschlüsselt würde, wäre es vielleicht möglich, Zauber ohne jegliche Kosten einzusetzen.",
+      "value": {
+        "0": {
+          "0": "150",
+          "1": "180",
+          "2": "210",
+          "3": "240",
+          "4": "270",
+          "5": "300"
+        }
+      }
+    },
+    "4": {
+      "name": "Goldene Lupe",
+      "description": "[Rune des Schutzes] Anzahl der Ziele +1. Ziel · Angriffstempo +{0}% (7 Sek.).",
+      "thumbnail": "heroes/Leo/ut/4.png",
+      "story": "Eine Luoe aus Gold, die den Geschichtsschreibern gegeben wird.\nSie ist ein Zeichen der Anerkennung und wird nur wahrheitsgetreuen und unvoreingenommenen Geschichtsschreibern von Orvel verliehen.\nEs gibt keine größere Ehre für einen Historiker, als die Goldene Lupe zu erhalten.",
+      "value": {
+        "0": {
+          "0": "17",
+          "1": "20",
+          "2": "24",
+          "3": "27",
+          "4": "31",
+          "5": "34"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Phoenixfeder, Belisa. Verbündete (höchster Angriff) × 4: Schild ([64ffff]10[-] Sek., Schildstärke [ffc800]230% × ANG[-], immun gegen Kontrolleffekte), Schaden +[64ff64]20%[-]. anschließend → Gegner vor dem Anwender · Gegner auf einer geraden Linie: physischer Schaden [ffc800]230% × ANG[-], entfernt positive Effekte.",
+    "cooldown": "23",
+    "uses": "5",
+    "thumbnail": "heroes/Leo/sw.png",
+    "advancement": {
+      "1": "-",
+      "2": "Verhindert, dass Gegner positive Effekte für 0.7 Sek erhalten."
+    },
+    "story": "Der Phönix, Symbol der Ewigkeit und Göttliche Bestie der Flamme, ist genug, um den ewigen Willen von Leo zum Ausdruck zu bringen. Viele Zauberer beneiden ihn um diese Weisheit, weil er fließend alte Schriften lesen kann. Aber Leo gibt sich viel Mühe, um die ungelösten Schriften zu entzifern und die Geschichte und Wahrheit in ihnen zu erkennen. Leo hört nie auf zu recherchieren, um herauszufinden, welche Bedeutung und welchen Zweck alte Schriften hatten, und sein Pflichtgefühl, eine alte Geschichte aufzuzeichnen, weckt die Seele seiner Lieblingsfeder. Belisa, die als Phoenix erwacht ist, hat ihre eigenen Erinnerungen an die Vergangenheit geteilt, die ewig gelebt hat, und wird die Antwort über die Bedeutung und Geschichte antiker Schriften geben, die Leo wissen möchte."
+  },
+  "splashart": "heroes/Leo/sa.png",
+  "costumes": "heroes/Leo/cos"
+}

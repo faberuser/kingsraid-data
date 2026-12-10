@@ -1,0 +1,243 @@
+{
+  "id": "Frey",
+  "profile": {
+    "name": "Frey",
+    "title": "Priesterin des Lichts Frey",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "200",
+    "damage_type": "Magical",
+    "gender": "Weiblich",
+    "age": "18",
+    "height": "170",
+    "race": "Menschen",
+    "constellation": "Mertis, die Wächterin",
+    "birth": {
+      "month": 1,
+      "day": 1,
+      "monthName": "Monat des Schutzes"
+    },
+    "like": "Lua; derzeitige Arbeit",
+    "dislike": "Ungerechtigkeit",
+    "story": "Eine angehende Priesterin in den Diensten der Göttin Lua. Die Kirche hat hohe Erwartungen an sie als zukünftige Priesterin. Seit den ersten Tagen ihrer Ausbildung begeisterte sie mit ihrem starken Glauben und ihrer natürlichen Gabe, Luas Macht zu beschwören selbst die Hohepriester. Sie selbst sieht das Priestertum als ihre Bestimmung und ihr gütiges Herz spiegelt ihre Entschlossenheit wider. Für Frevler hat sie allerdings keine Gnade übrig.",
+    "thumbnail": "heroes/Frey/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Wundersames Licht",
+      "cost": "2",
+      "cooldown": "6",
+      "description": "Zerstreut negative Effekte vom Verbündeten mit dem niedrigsten Strom TP und heilt deren TP um [ffc800]298*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+188% des ANG[-] [64ffff]3 Mal[-]. Wenn der Zielverbündete geheilt wird, heilt er zusätzlich die nahegelegenen Verbündeten um [64ffff]25%[-] der Heilungsmenge.\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/1.png"
+    },
+    "2": {
+      "name": "Segen des Lichts",
+      "cost": "3",
+      "cooldown": "15",
+      "description": "Erschafft einen Schild auf der [64ffff]4[-] Verbündete mit den höchsten verursachter Schaden für [64ffff]20 Sek[-] die absorbiert [ffc800]1229*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+779% des ANG[-] Schaden, und erhöht Heilungsrate um [64ff64]17%[-] und Massenkontroll-Widerstand um [64ff64]240[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/2.png"
+    },
+    "3": {
+      "name": "Himmlische Rache",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "Verursacht [ffc800] 486*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+308% of ANG [-] Mag. Schaden [64ffff]6 Mal [-] zum Feind und in der Nähe Feinde, und für [64ffff]6 Sek [-], verursacht [fa96fa]Blind[-]. Diese Fertigkeit wird mit [64ff64]450[-] höher Krit. Chance und [64ff64]70%[-] höher Krit. Schaden angewendet.\n\n[ffc800] Erweckungskoeffizient ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/3.png"
+    },
+    "4": {
+      "name": "Anmut der Göttin",
+      "cost": null,
+      "cooldown": "13",
+      "description": "Verbündete mit den wenigsten aktuellen LP × [64ffff]4[-]: Heilung ([64ff64]3%[-] × max. LP des Ziels) × [64ffff]10[-] (Dauer [64ffff]15[-] Sek.). Ziel ([64ffff]18[-] Sek.): alle Verteidigungswerte +[64ff64]100*(0.7+(0.3*Fertigkeitsstufe*Erweckungsfaktor))[-], Gegner außer Helden → gesamter erlittener Schaden −[64ff64]15%[-].\n\n[ffc800]Erweckungsfaktor([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Frey/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Heilungsrate um [64ff64]10%[-].",
+      "III": "Erhöht Heilungsrate um [64ff64]15%[-].",
+      "IV": "Erhöht Heilungsrate um [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Erhöht Schild um [64ff64]10%[-].",
+      "III": "Erhöht Schild um [64ff64]15%[-].",
+      "IV": "Erhöht Schild um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Erhöht den Bonus auf alle VER-Werte um [64ff64]10%[-].",
+      "III": "Erhöht den Bonus auf alle VER-Werte um [64ff64]15%[-].",
+      "IV": "Erhöht den Bonus auf alle VER-Werte um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana kostet erhöht um 1000, aber die Zielanzahl ändert sich zu 2.",
+          "thumbnail": "heroes/Frey/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Geheilte Verbündete nehmen 10% reduziert Mag. Schaden für 11 Sek.",
+          "thumbnail": "heroes/Frey/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Schildbetrag erhöht um 50%.",
+          "thumbnail": "heroes/Frey/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Verringert Abklingzeit um 1 Sek.",
+          "thumbnail": "heroes/Frey/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Mana Kosten erhöht um 1000, aber Schaden erhöht um 87%.",
+          "thumbnail": "heroes/Frey/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Erhöht Alle Schaden vom Ziel um 13% für 12 Sek genommen.",
+          "thumbnail": "heroes/Frey/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Aktiviert [Anmut der Göttin] zusätzlich zu Beginn jedes Gefechts.",
+          "thumbnail": "heroes/Frey/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Alle Schaden von Frey genommen reduziert um 7%.",
+          "thumbnail": "heroes/Frey/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / Massenkontroll-Widerstand +180",
+        "thumbnail": "heroes/Frey/perks/light.png"
+      },
+      "dark": {
+        "effect": "Erhöht alle Verbündeten Absolute ANG von 7% von Frey ANG.",
+        "thumbnail": "heroes/Frey/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Autorität Gottes, Rosmerta",
+    "description": "Intervall 8 Sek. → Verbündete mit den wenigsten aktuellen LP × 4: Heilung ({0}% × Angriff). Verbündete (höchster Angriff) × 4: kritische Trefferchance +{1}, kritischer Schaden +{2}% (13 Sek.).",
+    "thumbnail": "heroes/Frey/uw.png",
+    "story": "Es heißt, die Engel wären Lua ähnlicher als jedes andere Volk. Ein hochrangiger Engel, Rosmerta, vermachte ihren Kern der Kirche von Lua. Dieser heilige Stab wurde aus der göttlichen Energie des Kerns erzeugt.",
+    "value": {
+      "0": {
+        "0": "80",
+        "1": "96",
+        "2": "112",
+        "3": "128",
+        "4": "144",
+        "5": "160"
+      },
+      "1": {
+        "0": "90",
+        "1": "108",
+        "2": "126",
+        "3": "144",
+        "4": "162",
+        "5": "180"
+      },
+      "2": {
+        "0": "12",
+        "1": "14",
+        "2": "17",
+        "3": "19",
+        "4": "22",
+        "5": "24"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Ei des Engels",
+      "description": "[Wundersames Licht] Erhöht die Heilungsrate um 50% und macht das Ziel für {0} Sek. immun gegen Schaden.",
+      "thumbnail": "heroes/Frey/ut/1.png",
+      "story": "Freys heißgeliebter Schatz.\nFrey trug diese Kristallkugel bei sich, als sie als Kleinkind unter dem Weltenbaum gefunden wurde. Frey nannte sie das Ei des Engels, weil sie wie Engelshaar glänzte. Sie pflegte es ihr ganzes Leben lang.",
+      "value": {
+        "0": {
+          "0": "1",
+          "1": "1.2",
+          "2": "1.4",
+          "3": "1.6",
+          "4": "1.8",
+          "5": "2"
+        }
+      }
+    },
+    "2": {
+      "name": "Wundersame Medaille",
+      "description": "[Segen des Lichts] · Schildstärke +50%. Ziel: Mana +{0} (Intervall 1 Sek., Dauer 4 Sek.).",
+      "thumbnail": "heroes/Frey/ut/2.png",
+      "story": "Medaille, die mit der Offenbarung der Göttin von Yvonne, der Heiligen Jungfrau der Wunder geschaffen wurde. \nDie Medaille der Wunder ist ein Relikt, welches die Magie des Lichts enthält. Es heißt, dass die Heilige Jungfrau Yvonne mit dem durch die Medaille verstärkten Segen des Lichts die Stadt rettete, die von den Dämonen angegriffen wurde.",
+      "value": {
+        "0": {
+          "0": "90",
+          "1": "108",
+          "2": "126",
+          "3": "144",
+          "4": "162",
+          "5": "180"
+        }
+      }
+    },
+    "3": {
+      "name": "Feder des Vergessenen Schlichters",
+      "description": "[Himmlische Rache] Die Anzahl der Ziele wird in 2 geändert und die Blind-Dauer wird erhöht um {0} Sek.",
+      "thumbnail": "heroes/Frey/ut/3.png",
+      "story": "Feder des Wächters der Sonne. Feder eines Engels, der in der Vergangenheit die Menschheit durch den Kampf gegen die Dämonen gerettet hat. Er ließ seine Feder als Versprechen zurück, wiederzukommen, wenn die Welt erneut im Chaos versinken sollte. Ein Relikt der Kirche von Lua, das heilige Strahlen der Sonne beschwört, um den Feind zu blenden.",
+      "value": {
+        "0": {
+          "0": "2.7",
+          "1": "3.2",
+          "2": "3.8",
+          "3": "4.3",
+          "4": "4.9",
+          "5": "5.4"
+        }
+      }
+    },
+    "4": {
+      "name": "Die Ankunft der Engel",
+      "description": "[Anmut der Göttin] Erhöht ANG um 15% und Heilungsrate um {0}% für die Dauer.",
+      "thumbnail": "heroes/Frey/ut/4.png",
+      "story": "Ein altes Geschichtsbuch, das Frey gehört.\nEs ist das erste Buch, das Frey geschenkt bekommen hat, und es erzählt die Geschichte eines Kampfes zwischen Engeln und Dämonen.\nFrey mag vor allem den Teil, in dem die Engel als Sieger hervorgehen und alle Dämonen besiegen.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Ladet sich auf, wenn Sie Skills [64ff64]5[-] Mal verwenden.",
+    "description": "Seelenbeschwörung: Autorität Gottes, Rosmerta ([64ffff]12[-] Sek.). Intervall 1 Sek. → Verbündete mit den wenigsten aktuellen LP × [64ffff]1[-]: Heilung [ffc800]70% × ANG[-]. Intervall [64ffff]3[-] Sek. → Gegner (höchster Angriff) + nahe Gegner: magischer Schaden [ffc800]143% × ANG[-], [fa96fa]Betäubung[-] ([64ffff]1[-] Sek.).",
+    "cooldown": "25",
+    "uses": "6",
+    "thumbnail": "heroes/Frey/sw.png",
+    "advancement": {
+      "1": "Seele: Dauer +[64ffff]5[-] Sek.",
+      "2": "Seele · beim Heilen eines Verbündeten → Ziel: [fa96fa]Blocken[-] (alle Angriffe, [64ffff]0.4[-] Sek.)."
+    },
+    "story": "Rosmerta ist der Engel, der Menschen sehr liebte. Sie konnte die Macht von Lua nicht erreichen, aber der Wille, geliebte Menschen zu beschützen, ist der gleiche wie der der Göttin.\n- Obwohl die Göttin sie im Stich lässt, möchte ich sie beschützen. Auch wenn es der Weg ist, meine Anwesenheit zu leugnen ...\nAls die Gebetszeit von Frey ansammelte, hat sie ihre Flügel ausgebreitet und ist geflogen.\nDas Licht, das Lua ähnelt, aber doch nicht gleich ist.\nUnd doch so großzügig und warm ist wie sie.\n\nWenn Frey um Liebe betet, wird sie immer antworten und ihre kostbaren Wesen segnen."
+  },
+  "splashart": "heroes/Frey/sa.png",
+  "costumes": "heroes/Frey/cos"
+}

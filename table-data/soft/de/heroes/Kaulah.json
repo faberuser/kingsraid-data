@@ -1,0 +1,235 @@
+{
+  "id": "Kaulah",
+  "profile": {
+    "name": "Kaulah",
+    "title": "Blitzschamane Kaulah",
+    "class": "Priest",
+    "position": "Back-100",
+    "attack_range": "800",
+    "damage_type": "Magical",
+    "gender": "Männlich",
+    "age": "46",
+    "height": "210",
+    "race": "Orks",
+    "constellation": "Lasiphil, die Prophetin",
+    "birth": {
+      "month": 3,
+      "day": 11,
+      "monthName": "Monat der Einsicht"
+    },
+    "like": "Verwandte; Weltfrieden",
+    "dislike": "Malduk; Krieg",
+    "story": "Dieser große Ork-Schamane verfügt über die Stromkraft. Er ist der Häuptling des Himmelwind-Stammes und ein respektierter Ältester der Ork-Allianz. Zahllose Ork-Schamanen wurden von ihm ausgebildet und er wird als deren spiritueller Anführer angesehen. Er ist einer der wenigen Schamanen mit hellseherischen Träumen und auch weise genug, sie richtig zu deuten.",
+    "thumbnail": "heroes/Kaulah/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Blitzstrahl",
+      "cost": "3",
+      "cooldown": "10",
+      "description": "Verursacht [ffc800]183*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+115% ANG[-] Mag. Schaden zu einem zufälligen Feind [64ffff]5 Mal[-] und Zusätze [fa96fa]Stromschlag[-]Feinde, die von [fa96fa]Stromschlag[-] sind betäubt für [64ffff]2Sek[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/1.png"
+    },
+    "2": {
+      "name": "Heilender Regen",
+      "cost": "2",
+      "cooldown": "20",
+      "description": "Stellt im Abstand von [64ffff]1 Sek.[-] insgesamt [64ffff]5[-]-mal jeweils [ffc800] 124*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+78% ANG [-] TP wieder her. Während der Fertigkeit kann der Anwender keine anderen Aktionen ausführen und alle Verbündeten erleiden [64ff64]64 %[-] weniger magischen Schaden.\n\n[ffc800] Erweckungskoeffizient ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/2.png"
+    },
+    "3": {
+      "name": "Flinker Wind",
+      "cost": "4",
+      "cooldown": "14",
+      "description": "für [64ffff]9 Sek[-], erhöht Das Absolute ANG aller Verbündeten um [64ff64]351*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))[-], ANG-GESCHW. um [64ff64]15%[-], und Krit. Chance um [64ff64]176[-].\n\n[ffc800]Erweckungskoeffizient([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/3.png"
+    },
+    "4": {
+      "name": "Kettenblitz",
+      "cost": null,
+      "cooldown": "15",
+      "description": "Alle [64ffff]15 Sek [-], verursacht [ffc800] 570*(0.7+(0.3*Skill-Level*Erweckungskoeffizient))+361% ANG [-] Mag. Schaden bis [64ffff]4 Feind[-], verursacht [fa96fa]Stromschlag[-] für [64ffff]20 Sek [-], und [fa96fa]Betäubung[-] Das Ziel für [64ffff]0.6 Sek [-] auf a Kritischer Treffer .\nDer entstandene Schaden wird reduziert durch [64ff64]15%[-] pro Person [64ffff]1[-] Ein Feind, der mit [fa96fa]Stromschlag[-], Stapeln bis [64ffff]3 Mal [-].\n\n[fa96fa]Electrocute:[-] Verursacht Mag. Schaden über die Zeit gleich [ffc800]33.4% ANG [-] jeder [64ffff]1 Sek [-] für [64ffff]20 Sek [-].\n\n[ffc800] Erweckungskoeffizient ([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Kaulah/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Krit. Chance um [64ff64]250[-]."
+    },
+    "2": {
+      "II": "Erhöht Heilungsrate um [64ff64]10%[-].",
+      "III": "Erhöht Heilungsrate um [64ff64]15%[-].",
+      "IV": "Die Heilungsmenge ist erhöht um [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Erhöht ANG Boost um [64ff64]10%[-].",
+      "III": "Erhöht ANG Boost um [64ff64]15%[-].",
+      "IV": "Krit. Chance erhöht um [64ff64]25[-] für die Dauer der Fertigkeit."
+    },
+    "4": {
+      "II": "Erhöht Schaden um [64ff64]10%[-].",
+      "III": "Erhöht Schaden um [64ff64]15%[-].",
+      "IV": "Erhöht Schaden um [64ff64]25%[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "Mana Kosten reduziert um 1000.",
+          "thumbnail": "heroes/Kaulah/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Erhöht das Ziel ist alle Schaden genommen um 10% für 10 Sek.",
+          "thumbnail": "heroes/Kaulah/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "Sie sind immun gegen Statuskrankheiten während des Wirkens.",
+          "thumbnail": "heroes/Kaulah/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Mana Kosten erhöht um 1000, und jede Heilung zusätzlich wiederherstellt 5% des Ziels Max. TP.",
+          "thumbnail": "heroes/Kaulah/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Restauriert 1000 Mana für alle Verbündeten.",
+          "thumbnail": "heroes/Kaulah/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Alle Effekte werden unaussprechlich.",
+          "thumbnail": "heroes/Kaulah/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "[Stromschock]-Effekte werden unaussprechlich.",
+          "thumbnail": "heroes/Kaulah/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Wenn die Anzahl der Gegner 3 oder weniger beträgt, werden die positiven Auswirkungen des Ziels entfernt.",
+          "thumbnail": "heroes/Kaulah/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ANG, VERT, TP +5% / ANG +14%",
+        "thumbnail": "heroes/Kaulah/perks/light.png"
+      },
+      "dark": {
+        "effect": "bei erlittenem Treffer → Angreifer: Angriffsgeschwindigkeit −12% (5 Sek.), Manaentzug 59 Mana pro Sekunde. Mindestabstand zwischen Auslösungen: 5 Sek.",
+        "thumbnail": "heroes/Kaulah/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Blauwind, Coventina",
+    "description": "Auf Normaler Angriff hat eine 30% Chance auf verursachen Mag. Schaden gleich {0}% des ANG auf 2 zufällige Gegner und reduziert ihren Angriff um {1}% für 10 Sek. Wenn sie schockiert sind, sind sie für 0.7 Sek betäubt.",
+    "thumbnail": "heroes/Kaulah/uw.png",
+    "story": "Ein Stab in Gestalt des vierflügeligen Donnervogels. Er wurde tatsächlich aus einer Feder eines Donnervogels hergestellt, einer Bestie, die den Himmelwind-Orks heilig ist. Der Stab hat die Macht, mit dem Himmel zu kommunizieren, das Wetter zu lesen und die Luft zu kontrollieren. Für einen Himmelwind-Schamanen, der die Stromkraft nützt, ist dieser Stab der ultimative Gegenstand.",
+    "value": {
+      "0": {
+        "0": "140",
+        "1": "168",
+        "2": "196",
+        "3": "224",
+        "4": "252",
+        "5": "280"
+      },
+      "1": {
+        "0": "11",
+        "1": "13",
+        "2": "15",
+        "3": "18",
+        "4": "20",
+        "5": "22"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Blitzsteinarmreif",
+      "description": "[Blitzstrahl] Für 5 Sek, verringert das Ziel Heilungsrate von 40% und verringert das Ziel Mana von {0}.",
+      "thumbnail": "heroes/Kaulah/ut/1.png",
+      "story": "Ein Armreif, der aus einem heiligen Blitzstein hergestellt wurde.\nEr ist außerdem als Träne des Donnergottes bekannt und dient dazu, die Macht des Blitzstrahls zu maximieren. Es wird schon seit Generationen von Ork-Schamanen weitergegeben.",
+      "value": {
+        "0": {
+          "0": "125",
+          "1": "150",
+          "2": "175",
+          "3": "200",
+          "4": "225",
+          "5": "250"
+        }
+      }
+    },
+    "2": {
+      "name": "Donnervogelmaske",
+      "description": "[Heilender Regen] absorbiert Schaden von {0}% ANG und erstellt einen Schild, der Immunität gegen Massenkontrolle für 1 Sek gewährt, wenn er auf Verbündeten mit vollem TP verwendet wird.",
+      "thumbnail": "heroes/Kaulah/ut/2.png",
+      "story": "Maske des Glück verheißenden Donnervogels, der Regen bringt. \nWenn die Heilenden Tropfen des Himmelswind-Schamanen einmal anfangen, bleibt die Seele des Donnervogels bei denen, die vom Heilenden Regen berührt wurden und heilt ihre müden Knochen.",
+      "value": {
+        "0": {
+          "0": "200",
+          "1": "240",
+          "2": "280",
+          "3": "320",
+          "4": "360",
+          "5": "400"
+        }
+      }
+    },
+    "3": {
+      "name": "Dekorationsfeder der Himmelwinde",
+      "description": "[Flinker Wind] Verringert Mana Kosten durch 1000 und fügt einen Effekt hinzu, dass erhöht Krit. Schaden von {0}%.",
+      "thumbnail": "heroes/Kaulah/ut/3.png",
+      "story": "Feder eines Donnervogels, dem Wächter von Regen und Donner. Die hochrangigen Schamanen des Himmelwind-Stammes kommunizieren durch die Federn eines Donnervogels. Schamanen nutzen diesen Federschmuck, wenn sie „Flinker Wind“ einsetzen, \num eins mit dem Donnervogel zu werden, was ANG und Angriffsgeschw. aller Verbündeten erhöht.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Himmelwind-Stein",
+      "description": "[Kettenblitz] Verringert das Ziel ANG-GESCHW. um 20% und erhöht alle Schaden von dem Ziel um {0}% für 7 Sek genommen.",
+      "thumbnail": "heroes/Kaulah/ut/4.png",
+      "story": "Ein mysteriöser Stein, der den Donnervogel beschwört.\nIn das Innere des legendären Artefaktes, das die Macht des Donnervogels entfesseln kann, ist der Donner-Elementar eingebettet.",
+      "value": {
+        "0": {
+          "0": "7",
+          "1": "8",
+          "2": "10",
+          "3": "11",
+          "4": "13",
+          "5": "14"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Aufladungen über [64ff64]20[-] Sek.",
+    "description": "Beschwören Sie die Seele von Blue Wind, Coventina, erholt sich [ffc800]2000[-] Mana Für alle Verbündeten, verringert dabei Heilungsrate aller Feinde um [ff6464]30%[-] für [64ffff]10Sek[-]und alle [64ffff]3Sek[-], schlägt einen zufälligen Feind mit Blitz, verursacht dabei [ffc800]50% des ANG[-] Mag. Schaden. Nach [64ffff]10Sek[-], verursacht [ffc800]100% des ANG[-] Mag. Schaden zu allen Feinden und Zerstreuungen positive Effekte.",
+    "cooldown": "20",
+    "uses": "7",
+    "thumbnail": "heroes/Kaulah/sw.png",
+    "advancement": {
+      "1": "Ändert Heilungsrate Reduktion in 48%.",
+      "2": "Erhöht VERT-Durchdringung aller Verbündeten um 159 für die Dauer von Skill."
+    },
+    "story": "Donnervogel, der Beschützer von Regen und Donner, ist das Symbol von Himmelwind-Stamm und ein heiliges mystisches Wesen. Aber er mischt sich niemals in die Wesen auf Erden ein, weil sie glauben, dass sie ihren Glauben selbst entscheiden müssen. Vor 100 Jahren hat Donnervogel seine Fähigkeiten nur dann eingesetzt, als die Dämonen zum ersten Mal einmarschierten und nicht persönlich gekämpft haben. Aber sein falsches Urteil führte zur großen Katastrophe. Viele Kreaturen wurden von Dämonen getötet und Ogria wurde schwer zerstört. Obwohl der Dunkler Lord Angmund von Kyle besiegt wurde und der Krieg vor dem Ende stand, bedauerte der Donnervogel immer die Tragödie an diesem Tag. Nach 100 Jahren ist die vergangene Wunde kaum geheilt, aber die Dunkelheit kehrte zur Welt zurück und Ogria ist wieder in Gefahr. Viele Orks sind von Dämonen getötet worden, der Anführer Sieg ist gefallen, und die Toten haben sich in Untote verwandelt und ihr eigenes Volk verletzt. Auch wenn Kaulah dem Überlebenden verzweifelt Widerstand leistet, scheint es doch so, als würden sie nicht lange anhalten. Also beschloss Donnervogel, um Ogria zu kämpfen und nicht den gleichen Fehler zu wiederholen. Er ging auf die Erde und hörte sich das Geschehen von Kaulah an und versprach, die wahre Macht zu teilen, um Ogria zu retten. Schließlich konnte Kaulah direkt mit dem Heiligen Vogel Donnervogel in Resonanz treten und mit der Kraft der heiligen mystischen Kreaturen umgehen, und diese heilige Fähigkeit wird alle bösen Dinge auf der Welt reinigen."
+  },
+  "splashart": "heroes/Kaulah/sa.png",
+  "costumes": "heroes/Kaulah/cos"
+}

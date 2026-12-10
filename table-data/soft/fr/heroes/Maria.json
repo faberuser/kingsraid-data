@@ -1,0 +1,235 @@
+{
+  "id": "Maria",
+  "profile": {
+    "name": "Maria",
+    "title": "Maria, Sorcière déchue",
+    "class": "Wizard",
+    "position": "Middle-200",
+    "attack_range": "1100",
+    "damage_type": "Magical",
+    "gender": "Femme",
+    "age": "125 ans (Physiquement fixé à 25 ans)",
+    "height": "168",
+    "race": "Humain",
+    "constellation": "Notmun l'Accordeur",
+    "birth": {
+      "month": 7,
+      "day": 19,
+      "monthName": "Mois de l'Harmonie"
+    },
+    "like": "Corrompre les croyants de Lua",
+    "dislike": "Lua et son Église",
+    "story": "Bien qu'elle ait été une Sainte Guerrière de Lua, elle finit par sombrer dans la corruption. Désormais, cette sorcière cynique, qui commande aux corbeaux, se terre dans les ténèbres et maudit son ancienne déesse. À une époque, elle était amie avec Kyle et l'héroïne de son peuple. Cependant, lorsque Kyle disparut, elle fit de même. Elle finit par revenir, mais elle était devenue une sorcière déchue, menaçant l'humanité à l'avant-garde de l'Armée Démoniaque. Ces derniers temps, elle semble manigancer quelque chose pour son propre compte et pas celui des démons.",
+    "thumbnail": "heroes/Maria/ico.png"
+  },
+  "skills": {
+    "1": {
+      "name": "Tempête du Corbeau",
+      "cost": "3",
+      "cooldown": "8",
+      "description": "ennemis devant soi: coups [64ffff]3[-], dégâts magiques [ffc800]284*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+179% × ATQ[-], repoussement, vitesse d’attaque −[ff6464]15%[-] ([64ffff]4[-] s). ennemis hors héros: dégâts magiques [ffc800]569*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+359% × ATQ[-] par coup.\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/1.png"
+    },
+    "2": {
+      "name": "Griffe de Restriction",
+      "cost": "2",
+      "cooldown": "10",
+      "description": "Inflige [ffc800]616*(0.7+(0.3*Niveau de compétence*Coefficient d'éveil))+390% ATQ[-] DEG M à [64ffff]2[-] ennemi et inflige [fa96fa]Reliure[-] pour [64ffff]2sec[-]. L'ennemi endommagé prend [ffc800]20.8% ATQ[-] Magic DoT chaque [64ffff]0.5 sec[-] pour [64ffff]6sec[-]et DEG M reçus est augmenté de [ff6464]20%[-].\n\n[ffc800]Coefficient d'éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/2.png"
+    },
+    "3": {
+      "name": "Zone Ténébreuse",
+      "cost": "4",
+      "cooldown": "20",
+      "description": "[fa96fa]Attraction[-] → centre. ennemis: dégâts magiques [ffc800]233*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+147% × ATQ[-] × [64ffff]5[-]. ennemis hors héros: dégâts magiques [ffc800]462*(0.7+(0.3*niveau de compétence*coefficient d’éveil))+291% × ATQ[-] par coup. dernier coup → cible: [fa96fa]Étourdissement[-] ([64ffff]1[-] s).\n\n[ffc800]coefficient d’éveil([-]★1 ~ 5[ffc800]): [[-] 1 / 2 / 3.5 / 5.5 / 8 [ffc800]][-]",
+      "thumbnail": "heroes/Maria/skills/3.png"
+    },
+    "4": {
+      "name": "Vent Noir",
+      "cost": null,
+      "cooldown": null,
+      "description": "Augmente Coup critique Chance de [64ff64]159[-]. Chaque fois que des dommages sont infligés, applique [fa96fa][Malédiction de Lea][-] à la cible pour [64ffff]10sec[-]Z.\n[fa96fa][Malédiction de Lea]:[-] Coup critique La chance est réduite de [ff6464]106[-], et ATQ est réduite de [ff6464]11%[-].",
+      "thumbnail": "heroes/Maria/skills/4.png"
+    }
+  },
+  "books": {
+    "1": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "2": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "3": {
+      "II": "Augmente les DEG de [64ff64]10%[-].",
+      "III": "Augmente les DEG de [64ff64]15%[-].",
+      "IV": "Augmente les DEG de [64ff64]25%[-]."
+    },
+    "4": {
+      "II": "Augmente Crit Boost de [64ff64]50[-].",
+      "III": "Augmente Crit Boost de [64ff64]75[-].",
+      "IV": "Augmente Crit Boost de [64ff64]125[-]."
+    }
+  },
+  "perks": {
+    "t3": {
+      "1": {
+        "light": {
+          "effect": "PM coûte augmente de 1000, mais endommage augmente de 100%.",
+          "thumbnail": "heroes/Maria/perks/s1l.png"
+        },
+        "dark": {
+          "effect": "Racine la cible pour 1 sec.",
+          "thumbnail": "heroes/Maria/perks/s1d.png"
+        }
+      },
+      "2": {
+        "light": {
+          "effect": "PM coûte augmente de 2000, mais la cible est changée à tous les ennemis.",
+          "thumbnail": "heroes/Maria/perks/s2l.png"
+        },
+        "dark": {
+          "effect": "Durée de racine augmente de 2 sec.",
+          "thumbnail": "heroes/Maria/perks/s2d.png"
+        }
+      },
+      "3": {
+        "light": {
+          "effect": "Augmente la cible DEG M reçus de 15% pour 10 sec.",
+          "thumbnail": "heroes/Maria/perks/s3l.png"
+        },
+        "dark": {
+          "effect": "Le coût PM est augmenté de 1000, mais DEG infligés est augmenté de 100%.",
+          "thumbnail": "heroes/Maria/perks/s3d.png"
+        }
+      },
+      "4": {
+        "light": {
+          "effect": "Augmente ATQ par 10% pour chaque 1 cibles touchées par [La malédiction de Lea]. Cet effet empile jusqu'à 5 fois et ne peut pas être dissipé .",
+          "thumbnail": "heroes/Maria/perks/s4l.png"
+        },
+        "dark": {
+          "effect": "Réduit la cible est la résistance magique critique de 20% pour 10 sec.",
+          "thumbnail": "heroes/Maria/perks/s4d.png"
+        }
+      }
+    },
+    "t5": {
+      "light": {
+        "effect": "ATQ, DEF, PV +5% / Crit +110",
+        "thumbnail": "heroes/Maria/perks/light.png"
+      },
+      "dark": {
+        "effect": "Lors d'un coup critique, réduit la cible est Résistance aux effets de statut de 76 pour 10 sec et réduit la temps de recharge de toutes les compétences sauf la compétence dans l'utilisation de de 1%.",
+        "thumbnail": "heroes/Maria/perks/dark.png"
+      }
+    }
+  },
+  "uw": {
+    "name": "Cocytus, le Messager de Lea",
+    "description": "Un coup critique réduit de {0}% les soins reçus par la cible et augmente de {1}% les dégâts critiques du lanceur pendant 10 s. Ce bonus de dégâts critiques se cumule jusqu’à 20 fois.",
+    "thumbnail": "heroes/Maria/uw.png",
+    "story": "Un corbeau mystérieux voyageant entre les dimensions. Son intelligence et sa sagacité ne sont pas celles d'un oiseau ordinaire. En réalité, c'est un monstre plein d'énergie ténébreuse, comme les démons. On dit d'ailleurs que cette bête est aussi puissante qu'un démon de haut rang. Certains disent qu'il survole parfois le champ de bataille en parlant des langues humaines. L'identité de cette créature reste nimbée de mystère.",
+    "value": {
+      "0": {
+        "0": "9.5",
+        "1": "11.4",
+        "2": "13.3",
+        "3": "15.2",
+        "4": "17.1",
+        "5": "19"
+      },
+      "1": {
+        "0": "2",
+        "1": "2.4",
+        "2": "2.8",
+        "3": "3.2",
+        "4": "3.6",
+        "5": "4"
+      }
+    }
+  },
+  "uts": {
+    "1": {
+      "name": "Danse tournoyante",
+      "description": "[Tempête du Corbeau] Accorde immunité aux contrôles pendant son utilisation et augmente DEG par {0}%.",
+      "thumbnail": "heroes/Maria/ut/1.png",
+      "story": "Un miroir magique capable d'invoquer Aerial, un élémentaire de tempête.\nFabriqué en obsidienne du Pandémonium, il renferme Aerial, un élémentaire de tempête endormi. À chaque fois que Tempête du corbeau est déclenchée, Aerial sort de son sommeil et décuple son effet grâce à sa danse ravageuse.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "2": {
+      "name": "Sabaton d’esprit",
+      "description": "[Griffe de Restriction] Réduit la cible PM par 250 et augmente DEG M reçus par des ennemis frappés par {0}% pour 10 sec.",
+      "thumbnail": "heroes/Maria/ut/2.png",
+      "story": "Armure de griffes offerte par Maria au messager de Lea. \nCette armure fabriquée en or raffiné renferme une malédiction d’entrave qui n’offre aucun répit à celui qui en est victime. Les ennemis touchés par ce sabaton de messager seront sans défense face aux attaques magiques et subiront de lourds dégâts.",
+      "value": {
+        "0": {
+          "0": "13",
+          "1": "15",
+          "2": "17",
+          "3": "19",
+          "4": "23",
+          "5": "26"
+        }
+      }
+    },
+    "3": {
+      "name": "Pendentif de l'ombre",
+      "description": "[Zone Ténébreuse] Augmente DEG par {0}% et augmente l'attaque finale DEG par 400%.",
+      "thumbnail": "heroes/Maria/ut/3.png",
+      "story": "Cendres d’un messager gris annonçant la fin de tout. Ce sont les cendres d’un corbeau qui est venu à l’Église de Lua juste avant l’effondrement du Grand-Duché de Gray il y a une centaine d’années de cela. Tout le monde ignora ce mauvais présage et seule la prêtresse Maria s’occupa de l’oiseau jusqu’à ses derniers jours. Même après sa mort, il a aidé Maria à développer ses connaissances des ténèbres en lui infusant de l’énergie sombre.",
+      "value": {
+        "0": {
+          "0": "25",
+          "1": "30",
+          "2": "35",
+          "3": "40",
+          "4": "45",
+          "5": "50"
+        }
+      }
+    },
+    "4": {
+      "name": "Lettre des abysses",
+      "description": "[Vent Noir] Chaque 10 sec attaque les ennemis affligés par la malédiction de Lea, infligeant DEG M égal à 266% de l'ATQ. Pour chaque frappe ennemie 1, augmente possède ATQ par {0}% pour 20 sec. Cet effet empile jusqu'à 10 fois.",
+      "thumbnail": "heroes/Maria/ut/4.png",
+      "story": "Une lettre d'avis provenant du messager de Lea.\nCette lettre rédigée par l'Essence de l'ombre contient un avertissement ainsi que les conditions du contrat passé entre Maria et les ténèbres.",
+      "value": {
+        "0": {
+          "0": "2.7",
+          "1": "3.2",
+          "2": "3.8",
+          "3": "4.3",
+          "4": "4.9",
+          "5": "5.4"
+        }
+      }
+    }
+  },
+  "sw": {
+    "requirement": "Charge à l'aide de Compétences [64ff64]4[-] fois.",
+    "description": "invocation de l’âme: Cocytus, le Messager de Lea → ennemis devant soi · ennemis en ligne droite: dégâts magiques (291% × attaque), repousse au loin (1.4 s), [Fléau du corbeau] (10 s).\n\n[Fléau du corbeau] · attaque −18%.",
+    "cooldown": "15",
+    "uses": "8",
+    "thumbnail": "heroes/Maria/sw.png",
+    "advancement": {
+      "1": "Réduit Taux de récupération d'ennemis affectés par Raven Catastrophe de 27%.",
+      "2": "-"
+    },
+    "story": "En observant Maria de près, le corbeau avait toujours su ce qu'il devait faire et comment l'accomplir. En même temps, le corbeau savait également que le temps lui manquait par rapport à la quantité de la tâche restante. Le corbeau, embrassant profondément les ténèbres, porta son regard sur Maria. En la regardant, il se remémora de nouveau ce qu'il devait faire. Finalement, le corbeau déploya ses immenses ailes funestes et s'envola vers le ciel."
+  },
+  "splashart": "heroes/Maria/sa.png",
+  "costumes": "heroes/Maria/cos"
+}
