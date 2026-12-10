@@ -34,21 +34,21 @@
       "name": "My Turn",
       "cost": "2",
       "cooldown": "14",
-      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]7[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice. When this skill is used while Esker has 10 or more stacks of [This Is Not a Trick], it also grants all allies extra effects in sequence up to the number rolled on the dice: 1+: DMG dealt +1.5%, 2+: DEF Penetration +30, 3+: Block +30, 4+: Crit Resist +20, 5+: HP +2%, 6: DMG taken -2%. Each effect can be stacked up to max 10 times and can't be dispelled.",
+      "description": "Rolls the dice and increases ATK and Crit DMG of 2 random allies by [64ff64]20 + 20 * Level Scaling(Skill Level) * Awakening Coefficient[-] and [64ff64]7[-]% respectively for 60 sec. This effect can be stacked up to max 10 times, and the number of targets increases by 1 per 1 pip on the rolled dice. When this skill is used while Esker has 10 or more stacks of [This Is Not a Trick], it also increases DMG dealt of all allies by 1.5% and DEF Penetration by 30. This effect can be stacked up to max 10 times and can't be dispelled.",
       "thumbnail": "heroes/Esker/skills/2.png"
     },
     "3": {
       "name": "Shall I Try My Luck?",
       "cost": "4",
       "cooldown": "22",
-      "description": "Attacks all enemies and deals [ffc800]905 + 905 * Level Scaling(Skill Level) * Awakening Coefficient + 555.1% of M.ATK[-] M.DMG, permanently reducing Cooldown of this skill by 2 sec or increasing its DMG by 30%, each with a 50% chance. This effect can be stacked up to max 10 times. DMG increase effect will activate after the Cooldown Reduction effect activates at max stack first.",
+      "description": "Attacks all enemies and deals [ffc800]905 + 905 * Level Scaling(Skill Level) * Awakening Coefficient + 555.1% of M.ATK[-] M.DMG. Each use permanently reduces Cooldown of this skill by 2 sec, up to max 10 times. Once the Cooldown Reduction effect reaches max stack, each use permanently increases this skill's DMG by 30% instead, up to max 10 times.",
       "thumbnail": "heroes/Esker/skills/3.png"
     },
     "4": {
       "name": "This Is Not a Trick",
       "cost": null,
       "cooldown": null,
-      "description": "Every 10 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 13 times. This effect can't be dispelled. Increases DMG against Non-Hero enemies by 3% per stack.",
+      "description": "Every 13 sec, increases own ATK by [64ff64]18 + 18 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF by [64ff64]11 + 11 * Level Scaling(Skill Level) * Awakening Coefficient[-]. This effect can be stacked up to max 7 times. This effect can't be dispelled. Increases DMG against Non-Hero enemies by 3% per stack.",
       "thumbnail": "heroes/Esker/skills/4.png"
     }
   },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Esker/perks/s2l.png"
         },
         "dark": {
-          "effect": "Doubles the extra dice effects, but they are granted only to self.",
+          "effect": "Doubles the ATK, Crit DMG, DMG dealt and DEF Penetration effects, but they are granted only to self.",
           "thumbnail": "heroes/Esker/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Esker/perks/s3l.png"
         },
         "dark": {
-          "effect": "The Cooldown Reduction effect is applied 3 times per use, but the DMG increase effect can be stacked up to max 4 times.",
+          "effect": "Upon killing an enemy with this skill, resets its Cooldown and grants 1 stack of the DMG increase effect. The DMG increase effect can be stacked up to max 5 times.",
           "thumbnail": "heroes/Esker/perks/s3d.png"
         }
       },
@@ -112,14 +112,14 @@
           "thumbnail": "heroes/Esker/perks/s4l.png"
         },
         "dark": {
-          "effect": "If the battle's time limit is 210 sec or less when the battle starts, [My Turn] rolls an extra die and grants 1 stack of this skill when used.",
+          "effect": "Changes this skill's interval to 7 sec and its max number of stacks to 13 times.",
           "thumbnail": "heroes/Esker/perks/s4d.png"
         }
       }
     },
     "t5": {
       "light": {
-        "effect": "ATK, DEF, HP +15% / ATK Spd +100",
+        "effect": "ATK, DEF, HP +15% / Crit DMG +20%",
         "thumbnail": "heroes/Esker/perks/light.png"
       },
       "dark": {
@@ -130,15 +130,15 @@
   },
   "uw": {
     "name": "Wanderer's Pleasure, Lu Etrona Dice",
-    "description": "Reduces Cooldown of [My Turn] by {2}%. Upon a Critical Skill Hit, increases M.DMG that target receives by {0}% for 10 sec and recovers own Mana by {1}.",
+    "description": "Upon a Critical Skill Hit, increases M.DMG that target receives by {0}% for 10 sec and recovers own Mana by {1}.",
     "value": {
       "0": {
-        "0": "20",
-        "1": "24",
-        "2": "29",
-        "3": "35",
-        "4": "42",
-        "5": "50"
+        "0": "25",
+        "1": "30",
+        "2": "36",
+        "3": "43",
+        "4": "51",
+        "5": "60"
       },
       "1": {
         "0": "200",
@@ -147,14 +147,6 @@
         "3": "350",
         "4": "420",
         "5": "500"
-      },
-      "2": {
-        "0": "12",
-        "1": "14",
-        "2": "17",
-        "3": "21",
-        "4": "25",
-        "5": "30"
       }
     },
     "thumbnail": "heroes/Esker/uw.png",
@@ -195,15 +187,15 @@
     },
     "3": {
       "name": "Old Fishing Rod",
-      "description": "[Shall I Try My Luck?] Reduces Mana Cost by 1 and increases M.DMG target receives by {0}% for 10 sec.",
+      "description": "[Shall I Try My Luck?] Reduces Mana Cost by 1 and increases DMG by {0}%.",
       "value": {
         "0": {
-          "0": "10",
-          "1": "12",
-          "2": "14",
-          "3": "17",
-          "4": "21",
-          "5": "25"
+          "0": "20",
+          "1": "24",
+          "2": "29",
+          "3": "35",
+          "4": "42",
+          "5": "50"
         }
       },
       "thumbnail": "heroes/Esker/ut/3.png",
@@ -233,8 +225,8 @@
     "uses": "7",
     "thumbnail": "heroes/Esker/sw.png",
     "advancement": {
-      "1": "Changes the max number of stacks to 7 times.",
-      "2": "Increases Crit DMG of all allies by 10% per every stack."
+      "1": "Changes the max number of stacks to 7 times. Increases Crit DMG of all allies by 20% per every stack.",
+      "2": "Each use of [Shall I Try My Luck?] increases the effect of Cooldown Reduction effects it receives by 15%. This effect can be stacked up to max 4 times."
     },
     "story": "A pair of dice that appeared one day with a brilliant light and sheltered itself inside Esker's grasp.\nEsker cast the dice onto the gambling table.\n\nThe moment the dice parted his hand, it would create a dimension of fantasy taking whatever shape its master wanted.\nThe dice held bewitching magic that enchanted Esker's opponent into believing what's not real is real.\nLies, created to confuse his opponents.\n\nBut this power came with a cost.\n\nTo create a world that was not supposed to exist, the pair of dice required an enormous amount of Esker's willpower.\nThe price of opening the grand illusion was to have horrible nightmares that consumed Esker every night.\n\nIt was a night that was so horrible that Esker could barely distinguish reality from his nightmares.\nJust when Esker was about to give up on everything because of the pain, he painfully reminisced Stardust.\nHis favorite place of all.\n\nThe dice escaped Esker's grasp and rolled away slowly as it opened a dimension never seen before.\nEsker heard someone's footsteps across the area he created.\n\n- Finally. It's the first time you made my dice do what they were supposed to do.\n\nA smiling face could be seen faintly.\n\n- You, who are born to be a wanderer, you may use this dice as you please. I will not intervene at any moment.\n- But know this: I will always watch you from this illusion so that you do not walk the lonely road by yourself.\n\nHexipolia the Wanderer, the ancient one, the creator of the dice… Revealed its true form to Esker."
   },

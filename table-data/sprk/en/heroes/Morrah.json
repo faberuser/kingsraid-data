@@ -27,7 +27,7 @@
       "name": "Burning Power",
       "cost": "2",
       "cooldown": "6",
-      "description": "Deals [ffc800]3 * (56 + 56 * Level Scaling(Skill Level) * Awakening Coefficient + ((434 + 17 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and knocks them down, inflicting 3 stacks of Flame. Then for [64ffff]15[-] sec, ATK Spd is increased by [64ff64]150[-] and each auto attack deals [ffc800]34 + 34 * Level Scaling(Skill Level) * Awakening Coefficient + ((261 + 10 * Stacks) / 10)% of M.ATK[-] M.DMG and inflicts 1 stack of Flame on enemy. Per each stacked Flame, DMG is increased by [64ff64]2[-] %. Each Flame stack deals separate M.DMG and reduces Heal rate by 1%.",
+      "description": "Deals [ffc800]3 * (56 + 56 * Level Scaling(Skill Level) * Awakening Coefficient + ((434 + 17 * Stacks) / 10)% of M.ATK)[-] M.DMG to enemies in range and knocks them down, inflicting 3 stacks of Flame. Then for [64ffff]15[-] sec, ATK Spd is increased by [64ff64]150[-] and each auto attack deals [ffc800]34 + 34 * Level Scaling(Skill Level) * Awakening Coefficient + ((261 + 10 * Stacks) / 10)% of M.ATK[-] M.DMG and inflicts 1 stack of Flame on enemy. Per each stacked Flame, DMG is increased by [64ff64]2[-] %. Each Flame stack deals separate M.DMG, increases M.DMG taken by 0.5% and reduces Heal rate by 1%. Flame can be stacked up to max 120 times.",
       "thumbnail": "heroes/Morrah/skills/1.png"
     },
     "2": {
@@ -48,7 +48,7 @@
       "name": "Fire Smash",
       "cost": null,
       "cooldown": "1",
-      "description": "At the beginning of the first battle, grants self [fa96fa][Dragon Knight Commander][-], reducing M.DMG taken by [64ff64]5[-]% and increasing own Max HP by [64ff64]5[-]%. This effect cannot be removed. Upon Block, deals [ffc800]104 + 104 * Level Scaling(Skill Level) * Awakening Coefficient + 78% of M.ATK[-] M.DMG to enemies in range, and inflicts 2 stacks of Flame.",
+      "description": "Upon Block, deals [ffc800]104 + 104 * Level Scaling(Skill Level) * Awakening Coefficient + 78% of M.ATK[-] M.DMG to enemies in range, and inflicts 2 stacks of Flame. When Morrah attacks an enemy with 100 or more stacks of Flame, grants all allies [fa96fa][Dragon Knight Commander][-], reducing M.DMG taken by [64ff64]0.2[-]% and increasing Recovery Rate by [64ff64]0.3[-]%. This effect can be stacked up to max 100 times and cannot be removed.",
       "thumbnail": "heroes/Morrah/skills/4.png"
     }
   },
@@ -130,15 +130,23 @@
   },
   "uw": {
     "name": "Flame of Victory, Carprain",
-    "description": "Normal attacks increase M.DMG the target takes by {0}% for 5 sec. Normal attacks also have a 25% chance to reduce the target's ATK by 10% for 10 sec and recover HP equal to 5% of the DMG dealt.",
+    "description": "Normal attacks increase M.DMG the target takes by {0}% for 5 sec. Normal attacks also reduce the target's ATK by 10% for 10 sec and inflict Burn, dealing a total of {1}% M.ATK as continuous M.DMG over 10 sec. When attacking an enemy with 100 or more stacks of Flame, the increase in M.DMG taken is doubled.",
     "value": {
       "0": {
-        "0": "10",
-        "1": "12",
-        "2": "14",
-        "3": "17",
-        "4": "24",
-        "5": "30"
+        "0": "8",
+        "1": "10",
+        "2": "13",
+        "3": "16",
+        "4": "20",
+        "5": "25"
+      },
+      "1": {
+        "0": "200",
+        "1": "240",
+        "2": "290",
+        "3": "350",
+        "4": "420",
+        "5": "500"
       }
     },
     "thumbnail": "heroes/Morrah/uw.png",
@@ -166,12 +174,12 @@
       "description": "[Hellfire] Additionally increases M.Block Chance by 150 and Recovery Rate by {0}% for the duration of the skill.",
       "value": {
         "0": {
-          "0": "2",
-          "1": "4",
-          "2": "6",
-          "3": "8",
-          "4": "10",
-          "5": "12"
+          "0": "5",
+          "1": "6",
+          "2": "8",
+          "3": "10",
+          "4": "12",
+          "5": "15"
         }
       },
       "thumbnail": "heroes/Morrah/ut/2.png",
@@ -218,7 +226,7 @@
     "thumbnail": "heroes/Morrah/sw.png",
     "advancement": {
       "1": "For the duration of Skill, all allies recover 1000 Mana every 3 sec.",
-      "2": "For the duration of Skill, increases M.DMG all nearby enemies take by 25%. The effect is increased by 100% against Bosses."
+      "2": "For the duration of Skill, increases M.DMG all nearby enemies take by 25%. Against Bosses, the effect is 80% instead."
     },
     "story": "Carprain was originally a weapon tailored for the use of a human warrior, but it became distorted after falling into the hands of Morrah, the Draconic Commander.\nThe power of lava and fire of Carprain imbued by Temeraire became tainted by Morrah’s destructive willpower, and this sword became more and more corrupted after absorbing countless blood of dragons from battlefields.\nUltimately, Carprain, the sword originally crafted to be wielded by the protector of the world, transformed into a sword of destruction.\n\nHowever, Morrah, after absorbing God Dragon Oricana during the final battle of the Demon War, experienced changes in her soul. And this in turn, influenced Carprain as well.\nThe power of darkness within Carprain had evolved anew after being exposed to Oricana’s strength.\nDespite being a weapon of a Draconic, Carprain came to contain the light of protection which guards all life, not the power of death and destruction.\n\nA sword of flame, imbued with light and reborn with the holy soul contained within, had become a guardian of flame that protects precious ones."
   },
