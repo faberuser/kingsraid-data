@@ -48,7 +48,7 @@
       "name": "Dominateur Sanguinaire",
       "cost": null,
       "cooldown": null,
-      "description": "Lorsque ses PV sont supérieurs ou égaux à 50%, augmente l'ATQ de [ffc800]148 + 148 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] et la Pénétration DEF de 250. L'attaque applique Malédiction sanguine à la cible, ce qui lui inflige un total de [ffc800]2.2% de M.ATK * 20[-] DEG M en continu pendant 20 sec et restaure 10% des DEG infligés par Malédiction sanguine en PV. Malédiction sanguine est cumulable jusqu'à [64ffff]60[-] fois et ne peut pas être dissipée.",
+      "description": "Lorsque ses PV sont supérieurs ou égaux à 50%, augmente l'ATQ de [ffc800]148 + 148 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil[-] et la Pénétration DEF de 250. L'attaque applique Malédiction sanguine à la cible, ce qui lui inflige un total de [ffc800]2.2% de M.ATK * 20[-] DEG M en continu pendant 20 sec et restaure 10% des DEG infligés par Malédiction sanguine en PV. Malédiction sanguine est cumulable jusqu'à [64ffff]60[-] fois et ne peut pas être dissipée. Augmente aussi sa propre Récupération de [64ff64]0,5[-]% par charge de Malédiction sanguine sur l'ennemi qui en a le plus.",
       "thumbnail": "heroes/Lewisia/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Augmente le coût en PM de 1 et les DEG infligés de 100%.",
+          "effect": "Augmente les DEG infligés de 100%.",
           "thumbnail": "heroes/Lewisia/perks/s1l.png"
         },
         "dark": {
@@ -133,12 +133,12 @@
     "description": "Si les PV sont au-dessus de 50%, l'ATQ est augmentée de {0}%. Si les PV sont sous les 50%, les DEG reçus sont réduits de {1}%.",
     "value": {
       "0": {
-        "0": "20",
-        "1": "24",
-        "2": "29",
-        "3": "35",
-        "4": "42",
-        "5": "50"
+        "0": "30",
+        "1": "36",
+        "2": "43.5",
+        "3": "52.5",
+        "4": "63",
+        "5": "75"
       },
       "1": {
         "0": "10",

@@ -26,21 +26,21 @@
     "1": {
       "name": "Devouring Flame – Caienne",
       "cost": "2",
-      "cooldown": "10",
+      "cooldown": "7",
       "description": "Deals [ffc800]408 + 408 * Level Scaling(Skill Level) * Awakening Coefficient + 255% of P.ATK[-] P.DMG to frontal enemies and inflicts them with [ff6464][Ignite][-]. Enemies inflicted with [ff6464][Ignite][-] have their Heal Rate reduced by [ff6464]25[-]% for [64ffff]7[-] sec.",
       "thumbnail": "heroes/Isolet/skills/1.png"
     },
     "2": {
       "name": "Frost of Absolute Zero - Devion",
       "cost": "3",
-      "cooldown": "20",
+      "cooldown": "15",
       "description": "Deals a total of [ffc800](161 + 161 * Level Scaling(Skill Level) * Awakening Coefficient + 102% of P.ATK) * 5[-] P.DMG to frontal enemies over [64ffff]5[-] times, freezing the targets for [64ffff]3[-] sec each hit. Dealing DMG to an enemy inflicted by [ff6464][Ignite][-] creates [64ffff][Explosive Reaction][-] that deals [ffc800]136 + 136 * Level Scaling(Skill Level) * Awakening Coefficient + 85.7% of P.ATK[-] additional DMG that ignores DEF.",
       "thumbnail": "heroes/Isolet/skills/2.png"
     },
     "3": {
       "name": "Raging Storm – Icarus",
       "cost": "4",
-      "cooldown": "26",
+      "cooldown": "20",
       "description": "Deals [ffc800]98 + 98 * Level Scaling(Skill Level) * Awakening Coefficient + 58.5% of P.ATK[-] P.DMG each hit over [64ffff]20[-] times to frontal enemies for [64ffff]10[-] sec, reducing ATK of targets by [ff6464]15[-]% for [64ffff]10[-] sec. Upon dealing DMG to an enemy inflicted with [ff6464][Ignite][-], the Skill changes to [64ff64][Blazing Storm][-], dealing [ffc800]196 + 196 * Level Scaling(Skill Level) * Awakening Coefficient + 117% of P.ATK[-] P.DMG and reducing enemy's Heal Rate by [ff6464]1.5[-]% for [64ffff]60[-] sec each hit. This effect can be stacked up to max [64ffff]30[-] times.",
       "thumbnail": "heroes/Isolet/skills/3.png"
     },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Isolet/perks/s2l.png"
         },
         "dark": {
-          "effect": "Increases DMG of [Explosive Reaction] by 60% instead of freezing enemies.",
+          "effect": "Increases Cooldown by 4 sec and DMG of [Explosive Reaction] by 80% instead of freezing enemies.",
           "thumbnail": "heroes/Isolet/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Isolet/perks/s3l.png"
         },
         "dark": {
-          "effect": "Increases DMG by 60%.",
+          "effect": "Increases Cooldown by 5 sec and DMG by 60%.",
           "thumbnail": "heroes/Isolet/perks/s3d.png"
         }
       },
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Isolet/perks/light.png"
       },
       "dark": {
-        "effect": "When there is 1 enemy, increases own DMG dealt to bosses by 50%.\nWhen there are 6 or more allies, increases all allies' DMG dealt to bosses excluding self by 5%.",
+        "effect": "When there is 1 enemy, increases own DMG dealt to bosses by 50%.\nWhen there are 6 or more allies, increases all allies' DMG dealt to bosses excluding self by 10%.",
         "thumbnail": "heroes/Isolet/perks/dark.png"
       }
     }
@@ -225,8 +225,8 @@
     "uses": "5",
     "thumbnail": "heroes/Isolet/sw.png",
     "advancement": {
-      "1": "Increases the duration of the spacial barrier by 4 sec.",
-      "2": "Increases Isolet's DMG dealt to non-Hero enemies by 35% and reduces her Cooldown of active Skills by 2 sec every sec for the duration of soul."
+      "1": "Increases the duration of the spacial barrier by 4 sec. Reduces Isolet's Cooldown of active Skills by 1 sec every sec for the duration of soul.",
+      "2": "Increases Isolet's DMG dealt to non-Hero enemies by 35% for the duration of soul, and her Cooldown Reduction of active Skills is increased to 2 sec every sec."
     },
     "story": "The life of someone who has suffered loss can never be the same as before. The magnitude of those that once supported their faith and ideology is no longer the same as before and can no longer support them fully. Eventually, parts of themselves fall apart, little by little. Isolet was one of the people that changed due to loss.\nOn the surface, however, nothing seemed changed. Isolet's personality remained the same, and she didn't commit wrongs. She remained the same Isolet who's good and righteous. But those who know her well noticed that she had changed. Her change was manifested via Del Terravion.\nWhen Isolet joined Pandora, an organization that opposes the Empire, she was able to add an extra power output device on Del Terravion using Pandora's technomagic technology. She swore that she will never be powerless nor have anything taken away from her. To do so, she needed power more than ever, even if it meant that she will have to walk a path painted in blood and covered in curses and resentment.\nThe forced technomagic output device engulfed Del Terravion's heart with sunlight, removing any trace of the azure color that once existed. Each time the staff was processed, Isolet could hear Del Terravion's scream—the scream of Del Terravion struggling in pain and sorrow. Only Isolet who could hear these painful screams, and she thought that they sounded exactly like her. To her, it sounded exactly like her cries from her nightmare, from when she had to watch her friend die every night. Thus, Isolet guarded Pandora's workshop every time Del Terravion was processed. It was Isolet's way of executing herself. Because she was pure, she ended up experiencing loss.\nOnce Del Terravion, the relic of the witches, was combined with the power of technomagic that mocks magic, it exuded overwhelming power like nothing before. The dragon within the staff, with wings that once embraced the sky, is now bound to a desolate apparatus. It is now but an empty shell of a guardian that is stripped of its glory. Isolet named this shell Gigantes."
   },

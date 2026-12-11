@@ -26,21 +26,21 @@
     "1": {
       "name": "Flammes dévorantes – Caienne",
       "cost": "2",
-      "cooldown": "10",
+      "cooldown": "7",
       "description": "Inflige [ffc800]408 + 408 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 255% de P.ATK[-] DEG P aux ennemis à portée situés à l'avant, et leur applique l'état d'[ff6464][Ignition][-]. La récupération des PV de l'ennemi à l'état d'[ff6464][Ignition][-] est réduite de [ff6464]25[-]%, pendant [64ffff]7[-] sec.",
       "thumbnail": "heroes/Isolet/skills/1.png"
     },
     "2": {
       "name": "Froid du Zéro absolu – Devion",
       "cost": "3",
-      "cooldown": "20",
+      "cooldown": "15",
       "description": "Inflige à [64ffff]5[-] reprises [ffc800](161 + 161 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 102% de P.ATK) * 5[-] DEG P au total à l'ennemi à portée situé à l'avant, et gèle la cible pendant [64ffff]3[-] sec à chaque coup porté. En infligeant des DEG à l'ennemi à l'état d'[ff6464][Ignition][-], provoque [64ffff][Réaction explosive][-] à chaque coup porté, ce qui inflige [ffc800]136 + 136 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 85.7% de P.ATK[-] DEG supplémentaires ignorant la DEF.",
       "thumbnail": "heroes/Isolet/skills/2.png"
     },
     "3": {
       "name": "Ouragan déferlant – Icarus",
       "cost": "4",
-      "cooldown": "26",
+      "cooldown": "20",
       "description": "Inflige à l'ennemi à portée situé à l'avant [ffc800]98 + 98 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 58.5% de P.ATK[-] DEG P à chaque coup porté, à [64ffff]20[-] reprises, pendant [64ffff]10[-] sec. Ensuite, réduit l'ATQ de la cible de [ff6464]15[-]% pendant [64ffff]10[-] sec. En infligeant des DEG à l'ennemi à l'état d'[ff6464][Ignition][-], se modifie en [64ff64][Ouragan de Flammes][-], ce qui inflige [ffc800]196 + 196 * Échelle de niveau(Niveau de compétence) * Coefficient d'éveil + 117% de P.ATK[-] DEG P à chaque coup porté, et ajoute l'effet qui réduit la récupération des PV de l'ennemi de [ff6464]1.5[-]% pendant [64ffff]60[-] sec. Cet effet est cumulable jusqu'à [64ffff]30[-] fois.",
       "thumbnail": "heroes/Isolet/skills/3.png"
     },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Isolet/perks/s2l.png"
         },
         "dark": {
-          "effect": "[Réaction explosive] Supprime l'effet de gel, mais augmente les DEG de cette réaction de 60%.",
+          "effect": "Supprime l'effet de gel, mais augmente le temps de recharge de 4 sec et les DEG de [Réaction explosive] de 80%.",
           "thumbnail": "heroes/Isolet/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Isolet/perks/s3l.png"
         },
         "dark": {
-          "effect": "Augmente les DEG infligés de 60%.",
+          "effect": "Augmente le temps de recharge de 5 sec et les DEG infligés de 60%.",
           "thumbnail": "heroes/Isolet/perks/s3d.png"
         }
       },
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Isolet/perks/light.png"
       },
       "dark": {
-        "effect": "Augmente de 50% les DEG infligés au boss lorsque le nombre d'ennemi est de 1.\nAugmente de 5% les DEG infligés au boss de tous les alliés, en dehors d'elle-même, lorsque le nombre d'allié est de 6 ou plus.",
+        "effect": "Augmente de 50% les DEG infligés au boss lorsque le nombre d'ennemi est de 1.\nAugmente de 10% les DEG infligés au boss de tous les alliés, en dehors d'elle-même, lorsque le nombre d'allié est de 6 ou plus.",
         "thumbnail": "heroes/Isolet/perks/dark.png"
       }
     }
@@ -225,8 +225,8 @@
     "uses": "5",
     "thumbnail": "heroes/Isolet/sw.png",
     "advancement": {
-      "1": "Augmente la durée de la barrière d'espace de 4 sec.",
-      "2": "Pendant la durée de l'invocation de l'âme, augmente de 35% les DEG infligés par Isolet à l'ennemi non-héros et réduit le temps de recharge de ses compétences actives de 2 sec chaque seconde."
+      "1": "Augmente la durée de la barrière d'espace de 4 sec. Pendant la durée de l'invocation de l'âme, réduit le temps de recharge des compétences actives d'Isolet de 1 sec chaque seconde.",
+      "2": "Pendant la durée de l'invocation de l'âme, augmente de 35% les DEG infligés par Isolet à l'ennemi non-héros et porte la réduction du temps de recharge de ses compétences actives à 2 sec chaque seconde."
     },
     "story": "Une personne qui subit une lourde perte ne peut plus retrouver sa vie d'antan. Les piliers qui la soutiennent se retrouvant réduits, elle ne peut qu'éroder sa conviction et ses croyances, afin de s'adapter à la vie qui dure. C'est ce qui arriva à Isolet. Elle changea, bien que ses changements n'étaient pas clairement perceptibles.\nPuisque son caractère ne s'était pas modifié, et qu'elle ne commettait aucun acte répréhensible, elle semblait toujours pareille à elle-même, distinguant le bien du mal. Mais ceux qui lui étaient proches ressentaient que cette constance n'était qu'apparente. Le changement transparut à travers Del Terravion.\nDevenue membre de l'organisation Pandora, elle ajouta un dispositif additionnel sur Del Terravion, avec l'aide de la technomagie possédée par Pandora. Car elle était résolue à devenir plus puissante, afin de ne plus subir de perte par manque de pouvoir. Et ce, même si cela devait la souiller de sang, de malédiction ou de rancœur.\nLe dispositif technomagique força le cœur azuré de Del Terravion à se consumer, tel le soleil. Chaque fois que le bâton était reforgé, Del Terravion hurlait, se tordant dans une atroce douleur et du chagrin. Ce cri, uniquement audible aux oreilles d'Isolet, ressemblait fort à son propre hurlement, qu'elle entendait sans cesse lorsqu'elle revivait la mort de son ami dans le cauchemar, toutes les nuits. Malgré cela, elle continuait à se rendre à l'atelier de Pandora, afin d'observer l'ouvrage effectué sur le bâton. C'était comme si elle s'exécutait elle-même, pour se débarrasser d'Isolet du passé, qui avait subi des pertes parce qu'elle avait été trop candide.\nLorsque Del Terravion, le trésor sacré des sorcières, fut complètement reforgé par la technomagie, il obtint une puissance incommensurable. Le Dragon du bâton, contenant dans ses ailes toute la voûte céleste, fut entravé par le dispositif technomagique, perdant le statut du gardien. Il fut réduit à l'état d'une carapace vide, et Isolet le nomma Gigantes."
   },

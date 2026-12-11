@@ -48,7 +48,7 @@
       "name": "Blood Dominator",
       "cost": null,
       "cooldown": null,
-      "description": "When HP is 50% or above, increases ATK by [ffc800]148 + 148 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF Penetration by 250. Upon attack, inflicts target with Blood Curse, dealing a total of [ffc800]2.2% of M.ATK * 20[-] continuous M.DMG over time for 20 sec and recovering HP equal to 10% of DMG dealt by Blood Curse. Blood Curse can be stacked up to max [64ffff]60[-] times, and it is irremovable.",
+      "description": "When HP is 50% or above, increases ATK by [ffc800]148 + 148 * Level Scaling(Skill Level) * Awakening Coefficient[-] and DEF Penetration by 250. Upon attack, inflicts target with Blood Curse, dealing a total of [ffc800]2.2% of M.ATK * 20[-] continuous M.DMG over time for 20 sec and recovering HP equal to 10% of DMG dealt by Blood Curse. Blood Curse can be stacked up to max [64ffff]60[-] times, and it is irremovable. Increases own Recovery Rate by [64ff64]0.5[-]% per Blood Curse stack on the enemy with the most stacks.",
       "thumbnail": "heroes/Lewisia/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Mana cost is increased by 1 orb but DMG is boosted by 100%.",
+          "effect": "Increases DMG by 100%.",
           "thumbnail": "heroes/Lewisia/perks/s1l.png"
         },
         "dark": {
@@ -133,12 +133,12 @@
     "description": "If HP is over 50%, ATK is increased by {0}%. If HP is under 50%, takes {1}% reduced DMG.",
     "value": {
       "0": {
-        "0": "20",
-        "1": "24",
-        "2": "29",
-        "3": "35",
-        "4": "42",
-        "5": "50"
+        "0": "30",
+        "1": "36",
+        "2": "43.5",
+        "3": "52.5",
+        "4": "63",
+        "5": "75"
       },
       "1": {
         "0": "10",

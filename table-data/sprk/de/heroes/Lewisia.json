@@ -48,7 +48,7 @@
       "name": "Blut-Beherrschung",
       "cost": null,
       "cooldown": null,
-      "description": "ANG wird um [ffc800]148 + 148 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und VERT-Durchdr. um 250 erhöht, wenn die eigenen TP über 50 % liegen. Verursacht beim Angriff Blutfluch auf dem Ziel, fügt 20 Sek. lang insgesamt [ffc800]2.2% von M.ATK * 20[-] kontinuierlichen Mag. Schaden zu und gibt 10 % des durch Blutfluch verursachten Schadens als TP zurück. Blutfluch ist bis zu [64ffff]60[-]-mal stapelbar und kann nicht entfernt werden.",
+      "description": "ANG wird um [ffc800]148 + 148 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient[-] und VERT-Durchdr. um 250 erhöht, wenn die eigenen TP über 50 % liegen. Verursacht beim Angriff Blutfluch auf dem Ziel, fügt 20 Sek. lang insgesamt [ffc800]2.2% von M.ATK * 20[-] kontinuierlichen Mag. Schaden zu und gibt 10 % des durch Blutfluch verursachten Schadens als TP zurück. Blutfluch ist bis zu [64ffff]60[-]-mal stapelbar und kann nicht entfernt werden. Erhöht außerdem die eigene Heilungsrate um [64ff64]0,5[-] % pro Blutfluch-Stapel auf dem Gegner mit den meisten Stapeln.",
       "thumbnail": "heroes/Lewisia/skills/4.png"
     }
   },
@@ -78,7 +78,7 @@
     "t3": {
       "1": {
         "light": {
-          "effect": "Manakosten sind um 1 erhöht, aber Schaden ist +100 %.",
+          "effect": "Erhöht Schaden um 100 %.",
           "thumbnail": "heroes/Lewisia/perks/s1l.png"
         },
         "dark": {
@@ -133,12 +133,12 @@
     "description": "Bei TP über 50 %, ist ANG um {0} % erhöht. Falls die TP unter 50 % fallen, wird {1} % weniger Schaden erlitten.",
     "value": {
       "0": {
-        "0": "20",
-        "1": "24",
-        "2": "29",
-        "3": "35",
-        "4": "42",
-        "5": "50"
+        "0": "30",
+        "1": "36",
+        "2": "43.5",
+        "3": "52.5",
+        "4": "63",
+        "5": "75"
       },
       "1": {
         "0": "10",

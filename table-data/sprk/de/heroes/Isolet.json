@@ -26,21 +26,21 @@
     "1": {
       "name": "Flammenschlucker – Caienne",
       "cost": "2",
-      "cooldown": "10",
+      "cooldown": "7",
       "description": "Greift Frontfeinde an, fügt ihnen [ffc800]408 + 408 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 255% von P.ATK[-] Körp. Schaden zu und setzt sie unter [ff6464][Brand][-]. Verringert [64ffff]7[-] Sek. lang die Heilungsrate der Gegner im [ff6464][Brand][-] Zustand um [ff6464]25[-] %.",
       "thumbnail": "heroes/Isolet/skills/1.png"
     },
     "2": {
       "name": "Absoluter Nullpunkt – Devion",
       "cost": "3",
-      "cooldown": "20",
+      "cooldown": "15",
       "description": "Greift Frontfeinde insgesamt [64ffff]5[-]-mal an und fügt ihnen insgesamt [ffc800](161 + 161 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 102% von P.ATK) * 5[-] Körp. Schaden zu. Friert bei jedem Treffer [64ffff]3[-] Sek. lang das Ziel ein. Fügt dem Gegner im [ff6464][Brand][-] Zustand mit jedem Treffer Schaden zu, erzeugt eine [64ffff][Explosionsreaktion][-] und fügt ihnen zusätzlich [ffc800]136 + 136 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 85.7% von P.ATK[-] VERT ignorierenden Schaden zu.",
       "thumbnail": "heroes/Isolet/skills/2.png"
     },
     "3": {
       "name": "Tobender Sturm – Icarus",
       "cost": "4",
-      "cooldown": "26",
+      "cooldown": "20",
       "description": "Greift [64ffff]10[-] Sek. lang Frontfeinde insgesamt [64ffff]20[-] an. Fügt ihnen mit jedem Treffer [ffc800]98 + 98 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 58.5% von P.ATK[-] Körp. Schaden zu und verringert [64ffff]10[-] Sek. lang den ANG des Ziels um [ff6464]15[-] %. Wechselt zu [64ff64][Flammensturm][-], wenn dem Gegner im [ff6464][Brand][-] Zustand Schaden zugefügt wird. Fügt ihm pro Treffer [ffc800]196 + 196 * Stufenskalierung(Fähigkeitsstufe) * Erweckungskoeffizient + 117% von P.ATK[-] Körp. Schaden zu und gewährt [64ffff]60[-] Sek. lang pro Treffer ein Heilungsrate-Verringerungseffekt um [ff6464]1.5[-] %. Dieser Effekt kann bis zu [64ffff]30[-]-mal gestapelt werden.",
       "thumbnail": "heroes/Isolet/skills/3.png"
     },
@@ -92,7 +92,7 @@
           "thumbnail": "heroes/Isolet/perks/s2l.png"
         },
         "dark": {
-          "effect": "Erhöht den Schaden von [Explosionsreaktion] um 60 %, anstatt den Gefriereffekt zu entfernen.",
+          "effect": "Friert Gegner nicht mehr ein, erhöht dafür den Cooldown um 4 Sek. und den Schaden von [Explosionsreaktion] um 80 %.",
           "thumbnail": "heroes/Isolet/perks/s2d.png"
         }
       },
@@ -102,7 +102,7 @@
           "thumbnail": "heroes/Isolet/perks/s3l.png"
         },
         "dark": {
-          "effect": "Erhöht Schaden um 60 %.",
+          "effect": "Erhöht den Cooldown um 5 Sek. und den Schaden um 60 %.",
           "thumbnail": "heroes/Isolet/perks/s3d.png"
         }
       },
@@ -123,7 +123,7 @@
         "thumbnail": "heroes/Isolet/perks/light.png"
       },
       "dark": {
-        "effect": "Bei 1 Feind(en) erhöht sich dem Bossmonster zugefügter eigener Schaden um 50 %.\nBei mehr als 6 Verbündeten erhöht sich dem Bossmonster zugefügter Schaden aller Verbündete außer des Wirkers um 5 %.",
+        "effect": "Bei 1 Feind(en) erhöht sich dem Bossmonster zugefügter eigener Schaden um 50 %.\nBei mehr als 6 Verbündeten erhöht sich dem Bossmonster zugefügter Schaden aller Verbündete außer des Wirkers um 10 %.",
         "thumbnail": "heroes/Isolet/perks/dark.png"
       }
     }
@@ -225,8 +225,8 @@
     "uses": "5",
     "thumbnail": "heroes/Isolet/sw.png",
     "advancement": {
-      "1": "Erhöht die Wirkungsdauer der Raumbarriere um 4 Sek.",
-      "2": "Erhöht den Schaden von Isolet gegen Feinde, die keine Helden sind, um 35 % und verringert jede Sek. den Cooldown ihrer aktiven Skills um 2 Sek. während der Seelen-Wirkungsdauer."
+      "1": "Erhöht die Wirkungsdauer der Raumbarriere um 4 Sek. Verringert während der Seelen-Wirkungsdauer jede Sek. den Cooldown von Isolets aktiven Skills um 1 Sek.",
+      "2": "Erhöht während der Seelen-Wirkungsdauer den Schaden von Isolet gegen Feinde, die keine Helden sind, um 35 % und die Cooldown-Verringerung ihrer aktiven Skills auf 2 Sek. pro Sek."
     },
     "story": "Menschen, die einen Verlust erlitten haben, fällt es schwer, in das alte Leben zurückzukehren. Das Fundament, das einst die Überzeugungen und Gedanken stützte, ist nicht mehr das gleiche wie zuvor, weshalb Stück für Stück ein Teil dessen, was den Menschen ausmacht, abgetragen wird. Auch Isolet hat sich durch den Verlust verändert.\nAuf den ersten Blick fällt nichts besonderes ins Auge, aber sie hat sich verändert. Es war nicht so, dass sie eine gebrochene Persönlichkeit gehabt hätte und bösartige Dinge tat, also blieb alles beim Alten. Sie war immer noch die Isolet, die nach dem Guten und der Gerechtigkeit strebte. Aber diejenigen, die sie gut kannten, konnten die Veränderung spüren. Die Veränderung kam zusammen mit Del Terravion,\nSie wurde Mitglied von Pandora, die dem Kaiserreich feindlich gesinnt sind, und fügte Del Terravion mit Hilfe von Pandoras technomagischen Technologie ein zusätzlichen Kraftverstärker hinzu. Sie musste stark sein, um ihr Versprechen, nie wieder so machtlos zu sein, einhalten zu können. Egal wie viel mehr Blut, Flüche oder Hass auch noch folgen würden.\nDer technomagische Kraftverstärker verschlang das Herz von Del Terravion mit Sonnenlicht und entfernte die Spuren der himmelblauen Farbe. Jedes Mal, wenn an dem Stab weiter gearbeitet wurde, konnte man die schmerzerfüllten Schreie von Del Terravion hören. Isolet hörte die Schreie, jedes einzige Mal, wenn sie vor der Werkstatt Pandoras Wache hielt. Sie ist die einzige, die die ohrenbetäubenden Schreie hören konnte und für sie klangen sie wie Schreie ihres Begleiters, der jede Nacht aufs Neue in ihren Albträumen stirbt. Für sie war es ein Prozess der Selbstbestrafung, da klar war, dass sie nur verlieren konnte.\nDel Terrivon, das Relikt der Hexen, erhielt durch die technomagische Technologie, die jegliche Magie in den Schatten stellt, eine unvergleichliche Macht. Der Drache im Inneren des Stabes, der einst den Himmel mit seinen riesigen Schwingen durchflog, verlor gänzlich seine Ehre als Wächter und wurde zu einer leeren Hülle, gefesselt an einen trostlosen Mechanismus. Isolet gab ihm den Namen Gigantes."
   },
